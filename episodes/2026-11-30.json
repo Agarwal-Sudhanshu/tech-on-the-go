@@ -1,0 +1,121 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-11-30",
+  "title": "Cisco Expressway exploited, RuneScape breach, PHP end of life",
+  "description": "A Cisco Expressway flaw is being exploited, RuneScape developer Jagex confirms a breach, and over half of WordPress sites face PHP end of support by January. Also: Wireshark 4.6.10, a backdoored PHP obfuscator, a cryptography review group, and the New Balance Japan breach.",
+  "tags": [
+    "Cisco Expressway",
+    "Azure API Management",
+    "GL.iNet",
+    "RuneScape",
+    "Jagex",
+    "WordPress",
+    "PHP",
+    "Wireshark",
+    "SANS ISC",
+    "cryptography",
+    "New Balance Japan",
+    "KARTE",
+    "data breach",
+    "security news"
+  ],
+  "thumbnail_text": "Cisco Expressway Exploited",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are exploiting a Cisco Expressway flaw, RuneScape players are told to change passwords, and over half of WordPress sites face a PHP deadline. This is Tech On The Go with Sudhanshu, on Sunday, the twenty-ninth of November."
+    },
+    {
+      "kind": "story",
+      "headline": "Cisco Expressway, GL.iNet and Azure APIM attacks",
+      "tag": "Security",
+      "text": "Attackers are exploiting a critical flaw in Cisco Expressway gateways to breach organizations, according to Help Net Security, citing Russian security company F six. The same weekly roundup says attackers compromised GoodCloud, the cloud management service from G L i Net, and used it to install malware on connected routers and K V M devices. It also reports that a flaw in Azure API Management was used to steal credentials stored in customer instances, according to Microsoft. If you run Expressway or Azure API Management, check those first.",
+      "sources": [
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "RuneScape breached, players told to change passwords",
+      "tag": "Breach",
+      "text": "RuneScape and Old School RuneScape went offline on Saturday after developer Jagex detected unauthorized access to its systems, according to The Verge. Jagex later confirmed a breach that exposed millions of player email addresses, and potentially hashed passwords and authenticator information. Service has been restored. Authenticator apps used for two factor sign in were temporarily disabled, so players must use email authentication until they set up their method again. Jagex says no payment details or other sensitive data were exposed. If you play, change your password now, as Jagex recommends.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Over half of WordPress sites on PHP losing support",
+      "tag": "Tech",
+      "text": "Over half of self hosted WordPress sites run a PHP version that will be out of official support by January, according to an analysis that reached the Hacker News front page. About a third already run versions the PHP project no longer fixes. PHP eight point two reaches the end of its support on the thirty-first of December. The author says some hosts and Linux distributions still patch old versions, but a host without them may have nobody patching. Check which PHP version your host runs, and who patches it.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Wireshark 4.6.10 fixes 39 vulnerabilities",
+      "tag": "Security",
+      "text": "Wireshark four point six point ten has been released. According to the SANS Internet Storm Center, the release fixes thirty nine vulnerabilities and fourteen bugs. The notice gives no further detail on what was fixed. With that many security fixes in one release, update your Wireshark installs to this version.",
+      "sources": [
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33540"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Web PHP obfuscator found adding a backdoor",
+      "tag": "Security",
+      "text": "A web based PHP obfuscator adds a backdoor to the code it processes, according to the SANS Internet Storm Center. A reader spotted the site, called obfuscator dot tools. The SANS analysis found the output sends the full page address to a remote server, and adds a file upload feature triggered by a URL parameter, which saves files as mrz dot php. The command server looks like a compromised company website. If you ever obfuscated PHP with this tool, inspect the output for those extra lines.",
+      "sources": [
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33556"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Cryptographers form group amid AI breakthrough rumors",
+      "tag": "AI",
+      "text": "Twenty one prominent cryptographers have formed a Cryptography Incident Review Group, according to CyberScoop. The launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. Anthropic's Steve Weis was among the first to share the news. A related Hacker News post points to an M I T cryptography workshop panel titled Understanding the Anthropic results. For now the claim is unconfirmed, so it is something to watch rather than act on.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261129/p15#a261129p15"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "New Balance Japan breach exposes 3.7 million records",
+      "tag": "Breach",
+      "text": "New Balance Japan says a third party breach exposed about three point seven million customer records from its online store, according to BleepingComputer. The company traced it to KARTE, a customer analytics platform from Japanese firm PLAID. New Balance says the data does not include full names, phone numbers, card details or passwords, and that exposed email addresses were hashed. PLAID says the KARTE breach affects five hundred seventy companies in Japan. If you send customer data to KARTE, check what you share with it.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
