@@ -1,0 +1,118 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-11-29",
+  "title": "Q-Dir RAT, College Board breach, Gmail Send as change",
+  "description": "Official downloads of Q-Dir and DesktopOK were trojanized with a Python remote access trojan, and College Board confirmed a breach tied to a signup page flaw. Also: Boston Scientific's vishing breach, Gmail ending Send as for outside addresses, Anthropic's Claude Ship, AWS Account Access Manager and Azure AI Gateway going generally available.",
+  "tags": [
+    "Q-Dir",
+    "DesktopOK",
+    "AhnLab",
+    "College Board",
+    "data breach",
+    "vishing",
+    "Boston Scientific",
+    "Gmail",
+    "Cloudflare",
+    "Anthropic",
+    "Claude Ship",
+    "AWS",
+    "IAM",
+    "Azure AI Gateway",
+    "security news"
+  ],
+  "thumbnail_text": "Windows tools carry RAT",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Trojanized Q-Dir and DesktopOK installers carry a remote access trojan, College Board confirms a breach, and Gmail is ending Send as for outside addresses. This is Tech On The Go with Sudhanshu, for Sunday, the twenty ninth of November."
+    },
+    {
+      "kind": "story",
+      "headline": "Q-Dir and DesktopOK installers trojanized with Python RAT",
+      "tag": "Security",
+      "text": "Official download channels for the Windows tools Q-Dir and DesktopOK were compromised to deliver trojanized installers carrying a Python remote access trojan, according to researchers at AhnLab. The installers were signed with a certificate issued to the legitimate developer. Both new downloads and updates were affected. AhnLab says not every listed version was infected, and it published file hashes to tell clean installers from bad ones. The malware sets up a scheduled task, runs commands, transfers files and takes screenshots. AhnLab could not say how the installers were replaced. If anyone on your team recently installed or updated either tool, check that machine for odd Python environments and scheduled tasks, because removing the tool does not remove the malware.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "College Board confirms breach after password changes",
+      "tag": "Breach",
+      "text": "College Board has confirmed a data breach after students reported password changes they did not make on Thanksgiving. According to College Board, attackers reached the systems used to create accounts and submit financial aid applications through the CSS Profile. It told BleepingComputer the attackers used A I tools to find a flaw in the signup page for professional accounts. They could start password resets and see basic details such as names and email addresses. College Board says only a small portion of users is affected. New registrations and CSS Profile access are switched off for now. The reported way in was a public signup page, so account creation and password reset flows are where to look.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Boston Scientific breach tied to voice phishing",
+      "tag": "Breach",
+      "text": "Boston Scientific has confirmed that a voice phishing intrusion exposed personal and medical related data from its cloud based business applications, according to DataBreaches dot net. The company began sending breach notices to people in several states after filing a sample notice with the California Attorney General on the twenty fifth of November. The report gives few other details. It matters because the intrusion began with a phone call rather than malicious code, and it reached cloud business applications.",
+      "sources": [
+        {
+          "name": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Gmail ends Send as for outside addresses in January 2027",
+      "tag": "Tech",
+      "text": "Gmail will stop letting users send as addresses it does not host from January twenty twenty seven, according to a guide by Tom Baker that was discussed on Hacker News. Google is also removing Gmailify and fetching mail from other accounts over P O P. Forwarding into Gmail keeps working, and so does Send as for Gmail and Google Workspace addresses. The guide says this includes domain addresses forwarded by Cloudflare Email Routing, so replies would go out from the gmail address instead. It lists four options, including Cloudflare's S M T P server from a desktop mail app, or moving to a mailbox host. If you reply from a forwarded domain address through Gmail, plan a replacement before January.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic launches Claude Ship for pull request review",
+      "tag": "Dev",
+      "text": "Anthropic has introduced Claude Ship, a set of agents that review GitHub pull requests, push fixes, and approve changes a team's policy allows, according to InfoQ. It is available on Claude Team and Enterprise plans. Code Review is generally available, while PR Steward and Claude Approvals are in beta. Steward works on failing checks, merge conflicts and review feedback, and does not approve or merge. Anthropic suggests starting in observe mode. Critics quoted by InfoQ worry about agents weakening tests or approving their own work. Before enabling approvals, check your policy file's seat counts, because the author can fill a seat and one seat can mean nobody else looks.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AWS adds Account Access Manager for IAM role access",
+      "tag": "Dev",
+      "text": "AWS has introduced Account Access Manager, which assigns workforce users and groups to existing I A M roles across an organization, according to InfoQ. It keeps custom trust policies and role paths, and works with the same users and groups as IAM Identity Center. It passes individual user identity into role sessions, so actions can be tied to a person even when a role is shared. It adds its own A P I namespace and CloudTrail events. AWS also released an open source migration tool. The feature costs nothing extra in all commercial regions. If shared roles blur who did what in your audit logs, this is worth a look.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Azure AI Gateway reaches general availability",
+      "tag": "Dev",
+      "text": "Microsoft has made Azure AI Gateway generally available as a standalone service for governing access to AI models and M C P tools, according to InfoQ. Each gateway gets ten thousand free requests a month. Paid billing starts on the first of January twenty twenty seven, at five hundred dollars per gateway per month for up to ten million requests. It runs in seventeen regions. One reviewer found that linking a gateway to Foundry does not block direct calls, so private endpoints and role based access are needed to force traffic through it. If you plan to use it, note the January billing start and lock down direct model access.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and I'll see you next time."
+    }
+  ]
+}
