@@ -1,6 +1,109 @@
 {
   "episodes": [
     {
+      "date": "2026-11-30",
+      "title": "Cisco Expressway exploited, RuneScape breach, PHP end of life",
+      "description": "A Cisco Expressway flaw is being exploited, RuneScape developer Jagex confirms a breach, and over half of WordPress sites face PHP end of support by January. Also: Wireshark 4.6.10, a backdoored PHP obfuscator, a cryptography review group, and the New Balance Japan breach.",
+      "show_notes_html": "<p>A Cisco Expressway flaw is being exploited, RuneScape developer Jagex confirms a breach, and over half of WordPress sites face PHP end of support by January. Also: Wireshark 4.6.10, a backdoored PHP obfuscator, a cryptography review group, and the New Balance Japan breach.</p><p>Stories covered:</p><ul><li>Cisco Expressway, GL.iNet and Azure APIM attacks &mdash; Sources: <a href=\"https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/\">Help Net Security</a></li><li>RuneScape breached, players told to change passwords &mdash; Sources: <a href=\"https://www.theverge.com/tech/1045947/runescape-breach\">The Verge</a></li><li>Over half of WordPress sites on PHP losing support &mdash; Sources: <a href=\"https://adamgreenough.net/blog/wordpress-php-versions/\">Hacker News</a></li><li>Wireshark 4.6.10 fixes 39 vulnerabilities &mdash; Sources: <a href=\"https://isc.sans.edu/diary/rss/33540\">SANS Internet Storm Center</a></li><li>Web PHP obfuscator found adding a backdoor &mdash; Sources: <a href=\"https://isc.sans.edu/diary/rss/33556\">SANS Internet Storm Center</a></li><li>Cryptographers form group amid AI breakthrough rumors &mdash; Sources: <a href=\"https://www.techmeme.com/261129/p15#a261129p15\">Techmeme</a>, <a href=\"https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\">Hacker News</a></li><li>New Balance Japan breach exposes 3.7 million records &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/\">BleepingComputer</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Cisco Expressway, GL.iNet and Azure APIM attacks",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Help Net Security",
+              "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
+            }
+          ]
+        },
+        {
+          "headline": "RuneScape breached, players told to change passwords",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+            }
+          ]
+        },
+        {
+          "headline": "Over half of WordPress sites on PHP losing support",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
+            }
+          ]
+        },
+        {
+          "headline": "Wireshark 4.6.10 fixes 39 vulnerabilities",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33540"
+            }
+          ]
+        },
+        {
+          "headline": "Web PHP obfuscator found adding a backdoor",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33556"
+            }
+          ]
+        },
+        {
+          "headline": "Cryptographers form group amid AI breakthrough rumors",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261129/p15#a261129p15"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+            }
+          ]
+        },
+        {
+          "headline": "New Balance Japan breach exposes 3.7 million records",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Cisco Expressway",
+        "Azure API Management",
+        "GL.iNet",
+        "RuneScape",
+        "Jagex",
+        "WordPress",
+        "PHP",
+        "Wireshark",
+        "SANS ISC",
+        "cryptography",
+        "New Balance Japan",
+        "KARTE",
+        "data breach",
+        "security news"
+      ],
+      "pub_date": "2026-11-30T05:28:20+05:30",
+      "mp3": "episodes/2026-11-30.mp3",
+      "bytes": 3052809,
+      "duration": 246.98,
+      "guid": "2617a5db-dcc5-52b3-b2d5-6be91d823931"
+    },
+    {
       "date": "2026-11-29",
       "title": "Q-Dir RAT, College Board breach, Gmail Send as change",
       "description": "Official downloads of Q-Dir and DesktopOK were trojanized with a Python remote access trojan, and College Board confirmed a breach tied to a signup page flaw. Also: Boston Scientific's vishing breach, Gmail ending Send as for outside addresses, Anthropic's Claude Ship, AWS Account Access Manager and Azure AI Gateway going generally available.",

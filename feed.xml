@@ -8,7 +8,7 @@
 <language>en</language>
 <copyright>© 2026 Sudhanshu Agarwal</copyright>
 <generator>briefstudio podcast.py</generator>
-<lastBuildDate>Sun, 29 Nov 2026 08:28:35 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 23:58:21 +0000</lastBuildDate>
 <itunes:type>episodic</itunes:type>
 <itunes:author>Sudhanshu Agarwal</itunes:author>
 <itunes:summary>Your 5-minute tech catch-up.</itunes:summary>
@@ -17,6 +17,20 @@
 <image><url>https://agarwal-sudhanshu.github.io/tech-on-the-go/cover.jpg</url><title>Tech On The Go with Sudhanshu</title><link>https://agarwal-sudhanshu.github.io/tech-on-the-go/</link></image>
 <itunes:category text="Technology"/>
 <itunes:owner><itunes:name>Sudhanshu Agarwal</itunes:name><itunes:email>agarwal.sudh@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>Cisco Expressway exploited, RuneScape breach, PHP end of life</title>
+<link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-11-30</link>
+<description><![CDATA[<p>A Cisco Expressway flaw is being exploited, RuneScape developer Jagex confirms a breach, and over half of WordPress sites face PHP end of support by January. Also: Wireshark 4.6.10, a backdoored PHP obfuscator, a cryptography review group, and the New Balance Japan breach.</p><p>Stories covered:</p><ul><li>Cisco Expressway, GL.iNet and Azure APIM attacks &mdash; Sources: <a href="https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/">Help Net Security</a></li><li>RuneScape breached, players told to change passwords &mdash; Sources: <a href="https://www.theverge.com/tech/1045947/runescape-breach">The Verge</a></li><li>Over half of WordPress sites on PHP losing support &mdash; Sources: <a href="https://adamgreenough.net/blog/wordpress-php-versions/">Hacker News</a></li><li>Wireshark 4.6.10 fixes 39 vulnerabilities &mdash; Sources: <a href="https://isc.sans.edu/diary/rss/33540">SANS Internet Storm Center</a></li><li>Web PHP obfuscator found adding a backdoor &mdash; Sources: <a href="https://isc.sans.edu/diary/rss/33556">SANS Internet Storm Center</a></li><li>Cryptographers form group amid AI breakthrough rumors &mdash; Sources: <a href="https://www.techmeme.com/261129/p15#a261129p15">Techmeme</a>, <a href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3">Hacker News</a></li><li>New Balance Japan breach exposes 3.7 million records &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/">BleepingComputer</a></li></ul>]]></description>
+<content:encoded><![CDATA[<p>A Cisco Expressway flaw is being exploited, RuneScape developer Jagex confirms a breach, and over half of WordPress sites face PHP end of support by January. Also: Wireshark 4.6.10, a backdoored PHP obfuscator, a cryptography review group, and the New Balance Japan breach.</p><p>Stories covered:</p><ul><li>Cisco Expressway, GL.iNet and Azure APIM attacks &mdash; Sources: <a href="https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/">Help Net Security</a></li><li>RuneScape breached, players told to change passwords &mdash; Sources: <a href="https://www.theverge.com/tech/1045947/runescape-breach">The Verge</a></li><li>Over half of WordPress sites on PHP losing support &mdash; Sources: <a href="https://adamgreenough.net/blog/wordpress-php-versions/">Hacker News</a></li><li>Wireshark 4.6.10 fixes 39 vulnerabilities &mdash; Sources: <a href="https://isc.sans.edu/diary/rss/33540">SANS Internet Storm Center</a></li><li>Web PHP obfuscator found adding a backdoor &mdash; Sources: <a href="https://isc.sans.edu/diary/rss/33556">SANS Internet Storm Center</a></li><li>Cryptographers form group amid AI breakthrough rumors &mdash; Sources: <a href="https://www.techmeme.com/261129/p15#a261129p15">Techmeme</a>, <a href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3">Hacker News</a></li><li>New Balance Japan breach exposes 3.7 million records &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/">BleepingComputer</a></li></ul>]]></content:encoded>
+<itunes:summary>A Cisco Expressway flaw is being exploited, RuneScape developer Jagex confirms a breach, and over half of WordPress sites face PHP end of support by January. Also: Wireshark 4.6.10, a backdoored PHP obfuscator, a cryptography review group, and the New Balance Japan breach.</itunes:summary>
+<enclosure url="https://agarwal-sudhanshu.github.io/tech-on-the-go/episodes/2026-11-30.mp3" length="3052809" type="audio/mpeg"/>
+<guid isPermaLink="false">2617a5db-dcc5-52b3-b2d5-6be91d823931</guid>
+<pubDate>Mon, 30 Nov 2026 05:28:20 +0530</pubDate>
+<itunes:duration>00:04:07</itunes:duration>
+<itunes:author>Sudhanshu Agarwal</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Q-Dir RAT, College Board breach, Gmail Send as change</title>
 <link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-11-29</link>
