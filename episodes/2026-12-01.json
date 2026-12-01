@@ -1,0 +1,117 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-01",
+  "title": "React2Keys credential theft, WP Rocket flaw, Anthropic firmware bug",
+  "description": "A campaign using the React2Shell flaw harvested credentials from more than 400 organizations, and attackers are exploiting a critical WP Rocket plugin flaw. Anthropic says an unreleased model found an 18-year-old firmware bug. Also: a Google Authenticator crash on iOS 27, the Weight2Shell attack, the Turnitin breach update and OpenAI's Agent Builder shutdown.",
+  "tags": [
+    "React2Shell",
+    "Next.js",
+    "WordPress",
+    "WP Rocket",
+    "Anthropic",
+    "EDK II",
+    "Google Authenticator",
+    "iOS 27",
+    "Weight2Shell",
+    "CertiK",
+    "Turnitin",
+    "OpenAI",
+    "Agent Builder",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "React2Keys steals credentials",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A campaign called React Two Keys has stolen tens of thousands of credentials, a WP Rocket flaw is under attack, and an Anthropic model found an eighteen year old firmware bug. This is Tech On The Go with Sudhanshu, Monday, the thirtieth of November."
+    },
+    {
+      "kind": "story",
+      "headline": "React2Keys campaign harvests credentials via React2Shell",
+      "tag": "Security",
+      "text": "According to Dark Reading, an attacker automated the exploitation of the critical React Two Shell flaw in Next J S. The campaign, called React Two Keys, harvested tens of thousands of credentials. They came from cloud, A I, and C I C D systems at more than four hundred organizations. Dark Reading's summary gives no further detail. If you run Next J S, treat React Two Shell as urgent, since the stolen credentials came from cloud and pipeline systems.",
+      "sources": [
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Critical WP Rocket flaw exploited to breach WordPress sites",
+      "tag": "Breach",
+      "text": "Hackers are actively exploiting a critical flaw in the WP Rocket caching plugin for WordPress, according to BleepingComputer. It lets unauthenticated attackers run PHP code on a site. It affects versions before three point twenty-four point two, when the LazyLoad for CSS background images or Host Fonts Locally option is on. Both are off by default. The vendor released fixes on the nineteenth of November. Patchstack says attacks became automated the next week and it blocked more than twenty-five thousand malicious requests. Update to three point twenty-four point two, then review logs, because updating does not remove planted files.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic model finds 18-year-old EDK II firmware flaw",
+      "tag": "AI",
+      "text": "Anthropic says an unreleased internal model found a critical flaw in EDK II, the open-source firmware code behind most servers, according to The Next Web. The code dates to April two thousand eight. The bug lets an attacker run code while a server boots over a network, and it was rated nine point five out of ten. Anthropic says the model also wrote a patch, and Google's A I found the same flaw independently. The fix is merged, but Anthropic expects updates to take months to reach machines. Until then, isolate your server setup networks or turn off network booting.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Google Authenticator update crashes on iOS 27",
+      "tag": "Security",
+      "text": "A new Google Authenticator update is crashing on launch on iPhones running iOS twenty-seven, according to BleepingComputer. Version five point two point two is the one involved. Users cannot reach their two-factor codes, and some are locked out of accounts. More than three hundred users had reported the problem in one support thread. Google has not confirmed a cause. Restarting and reinstalling have not helped. Users are advised not to delete the app, because unsynced codes stored locally could be lost. If you manage iPhones on iOS twenty-seven, hold off on this update and confirm that people have backup codes.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Weight2Shell hides AI backdoors in hardware differences",
+      "tag": "Security",
+      "text": "Researchers at CertiK have detailed a technique called Weight Two Shell, according to The Hacker News. It makes two machines loading identical A I model weights behave differently. The cause is tiny differences in how hardware handles very small floating-point numbers. In the demonstration, the same prompt launched the Calculator app on a MacBook, but produced a normal greeting on a cloud server with an NVIDIA A one hundred. CertiK says this creates a supply-chain risk, because a backdoor could stay dormant during review. If you deploy third-party models, run behavioral audits on the exact stack where they will run.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Turnitin confirms breach exposed names and emails",
+      "tag": "Breach",
+      "text": "Turnitin has confirmed that attackers had access to certain systems between the first of October and the twenty-third of November, according to BleepingComputer. The affected systems support Similarity, SimCheck, iThenticate, and Feedback Studio. The company says exposed data is limited to names and email addresses for a subset of users. It has no indication that student papers were accessed. Turnitin says it fixed the vulnerabilities used. It will send each affected institution a formal notice by the fourteenth of December. If your school or company uses Turnitin, watch for that notice and decide how to notify users.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI shuts down Agent Builder and Evals",
+      "tag": "AI",
+      "text": "OpenAI switched off Agent Builder today, along with its Evals product, according to The Next Web. Agent Builder was the visual canvas teams used to assemble A I agents. OpenAI is pointing builders to its code-first Agents S D K, or to Workspace Agents inside ChatGPT. The article argues that the costly part of software comes after launch, and cites studies putting maintenance at more than half of lifecycle cost. If you built workflows in Agent Builder, plan now to move that logic to the Agents S D K or Workspace Agents.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/building-with-ai-after-production-procesio"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and see you tomorrow."
+    }
+  ]
+}
