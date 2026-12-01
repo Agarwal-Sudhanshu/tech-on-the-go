@@ -8,7 +8,7 @@
 <language>en</language>
 <copyright>© 2026 Sudhanshu Agarwal</copyright>
 <generator>briefstudio podcast.py</generator>
-<lastBuildDate>Sun, 29 Nov 2026 23:58:21 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:10:23 +0000</lastBuildDate>
 <itunes:type>episodic</itunes:type>
 <itunes:author>Sudhanshu Agarwal</itunes:author>
 <itunes:summary>Your 5-minute tech catch-up.</itunes:summary>
@@ -17,6 +17,20 @@
 <image><url>https://agarwal-sudhanshu.github.io/tech-on-the-go/cover.jpg</url><title>Tech On The Go with Sudhanshu</title><link>https://agarwal-sudhanshu.github.io/tech-on-the-go/</link></image>
 <itunes:category text="Technology"/>
 <itunes:owner><itunes:name>Sudhanshu Agarwal</itunes:name><itunes:email>agarwal.sudh@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>React2Keys credential theft, WP Rocket flaw, Anthropic firmware bug</title>
+<link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-01</link>
+<description><![CDATA[<p>A campaign using the React2Shell flaw harvested credentials from more than 400 organizations, and attackers are exploiting a critical WP Rocket plugin flaw. Anthropic says an unreleased model found an 18-year-old firmware bug. Also: a Google Authenticator crash on iOS 27, the Weight2Shell attack, the Turnitin breach update and OpenAI&#x27;s Agent Builder shutdown.</p><p>Stories covered:</p><ul><li>React2Keys campaign harvests credentials via React2Shell &mdash; Sources: <a href="https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell">Dark Reading</a></li><li>Critical WP Rocket flaw exploited to breach WordPress sites &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/">BleepingComputer</a></li><li>Anthropic model finds 18-year-old EDK II firmware flaw &mdash; Sources: <a href="https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii">The Next Web</a></li><li>Google Authenticator update crashes on iOS 27 &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">BleepingComputer</a></li><li>Weight2Shell hides AI backdoors in hardware differences &mdash; Sources: <a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">The Hacker News</a></li><li>Turnitin confirms breach exposed names and emails &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/">BleepingComputer</a></li><li>OpenAI shuts down Agent Builder and Evals &mdash; Sources: <a href="https://thenextweb.com/news/building-with-ai-after-production-procesio">The Next Web</a></li></ul>]]></description>
+<content:encoded><![CDATA[<p>A campaign using the React2Shell flaw harvested credentials from more than 400 organizations, and attackers are exploiting a critical WP Rocket plugin flaw. Anthropic says an unreleased model found an 18-year-old firmware bug. Also: a Google Authenticator crash on iOS 27, the Weight2Shell attack, the Turnitin breach update and OpenAI&#x27;s Agent Builder shutdown.</p><p>Stories covered:</p><ul><li>React2Keys campaign harvests credentials via React2Shell &mdash; Sources: <a href="https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell">Dark Reading</a></li><li>Critical WP Rocket flaw exploited to breach WordPress sites &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/">BleepingComputer</a></li><li>Anthropic model finds 18-year-old EDK II firmware flaw &mdash; Sources: <a href="https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii">The Next Web</a></li><li>Google Authenticator update crashes on iOS 27 &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">BleepingComputer</a></li><li>Weight2Shell hides AI backdoors in hardware differences &mdash; Sources: <a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">The Hacker News</a></li><li>Turnitin confirms breach exposed names and emails &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/">BleepingComputer</a></li><li>OpenAI shuts down Agent Builder and Evals &mdash; Sources: <a href="https://thenextweb.com/news/building-with-ai-after-production-procesio">The Next Web</a></li></ul>]]></content:encoded>
+<itunes:summary>A campaign using the React2Shell flaw harvested credentials from more than 400 organizations, and attackers are exploiting a critical WP Rocket plugin flaw. Anthropic says an unreleased model found an 18-year-old firmware bug. Also: a Google Authenticator crash on iOS 27, the Weight2Shell attack, the Turnitin breach update and OpenAI&apos;s Agent Builder shutdown.</itunes:summary>
+<enclosure url="https://agarwal-sudhanshu.github.io/tech-on-the-go/episodes/2026-12-01.mp3" length="3497716" type="audio/mpeg"/>
+<guid isPermaLink="false">5294159d-2f9d-5465-a633-f402b60ebf39</guid>
+<pubDate>Tue, 01 Dec 2026 05:40:22 +0530</pubDate>
+<itunes:duration>00:04:44</itunes:duration>
+<itunes:author>Sudhanshu Agarwal</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Cisco Expressway exploited, RuneScape breach, PHP end of life</title>
 <link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-11-30</link>
