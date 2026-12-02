@@ -1,6 +1,146 @@
 {
   "episodes": [
     {
+      "date": "2026-12-03",
+      "title": "WhatsApp logs out old iPhones; AI attacks hit an ISP and Perplexity",
+      "description": "WhatsApp starts logging out iPhone users on vulnerable iOS versions. Microsoft details an AI-assisted breach of an ISP, and Perplexity says it blocked an autonomous AI agent hunting for cloud credentials. Also: SSH bots target AI agent accounts, a card theft campaign, US warnings on AI and cryptography, and Claude on-premises at AWS.",
+      "show_notes_html": "<p>WhatsApp starts logging out iPhone users on vulnerable iOS versions. Microsoft details an AI-assisted breach of an ISP, and Perplexity says it blocked an autonomous AI agent hunting for cloud credentials. Also: SSH bots target AI agent accounts, a card theft campaign, US warnings on AI and cryptography, and Claude on-premises at AWS.</p><p>Stories covered:</p><ul><li>WhatsApp logs out iPhones on older iOS versions &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/\">BleepingComputer</a></li><li>AI pentest tool used to breach an ISP&#x27;s Linux servers &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087\">The Register Security</a>, <a href=\"https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp\">Dark Reading</a></li><li>AI agent tried to steal Perplexity cloud credentials &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/\">BleepingComputer</a>, <a href=\"https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/\">TechCrunch</a></li><li>SSH bots are guessing passwords for AI agent accounts &mdash; Sources: <a href=\"https://isc.sans.edu/diary/rss/33570\">SANS Internet Storm Center</a></li><li>Agentic attacks on payment platforms expose card data &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012\">The Register Security</a></li><li>US agencies: AI findings affect some cryptography &mdash; Sources: <a href=\"https://www.techmeme.com/261202/p33#a261202p33\">Techmeme</a>, <a href=\"https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance\">The Record</a>, <a href=\"https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095\">The Register Security</a>, <a href=\"https://www.techmeme.com/261202/p34#a261202p34\">Techmeme</a>, <a href=\"https://isc.sans.edu/diary/rss/33562\">SANS Internet Storm Center</a>, <a href=\"https://words.filippo.io/nsa-advisory/\">Hacker News</a></li><li>AWS to offer Anthropic Claude on-premises &mdash; Sources: <a href=\"https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/\">TechCrunch</a>, <a href=\"https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063\">The Register</a>, <a href=\"https://www.techmeme.com/261202/p26#a261202p26\">Techmeme</a></li></ul>",
+      "stories": [
+        {
+          "headline": "WhatsApp logs out iPhones on older iOS versions",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+            }
+          ]
+        },
+        {
+          "headline": "AI pentest tool used to breach an ISP's Linux servers",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
+            },
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
+            }
+          ]
+        },
+        {
+          "headline": "AI agent tried to steal Perplexity cloud credentials",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+            }
+          ]
+        },
+        {
+          "headline": "SSH bots are guessing passwords for AI agent accounts",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33570"
+            }
+          ]
+        },
+        {
+          "headline": "Agentic attacks on payment platforms expose card data",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
+            }
+          ]
+        },
+        {
+          "headline": "US agencies: AI findings affect some cryptography",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261202/p33#a261202p33"
+            },
+            {
+              "name": "The Record",
+              "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261202/p34#a261202p34"
+            },
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33562"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://words.filippo.io/nsa-advisory/"
+            }
+          ]
+        },
+        {
+          "headline": "AWS to offer Anthropic Claude on-premises",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+            },
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261202/p26#a261202p26"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "WhatsApp",
+        "iOS",
+        "CyberStrikeAI",
+        "Microsoft",
+        "Perplexity",
+        "Amazon Bedrock",
+        "SSH",
+        "OpenClaw",
+        "SOCRadar",
+        "post-quantum cryptography",
+        "NSA",
+        "AWS",
+        "Anthropic Claude",
+        "AI security",
+        "cybersecurity"
+      ],
+      "pub_date": "2026-12-03T04:52:49+05:30",
+      "mp3": "episodes/2026-12-03.mp3",
+      "bytes": 3484210,
+      "duration": 282.91,
+      "guid": "ebcae93c-8666-5486-8649-5651623ee631"
+    },
+    {
       "date": "2026-12-02",
       "title": "Canada AI breach, Docker key leak, Amazon's Ergo model",
       "description": "Canada confirms an AI-assisted breach of its export permit system, and a Docker Sandboxes flaw could leak AI API keys. Also: fake authenticator apps on the Microsoft Store, the AI encryption scare that fizzled, Amazon's first open-weight model, and AWS betting on DuckDB.",
