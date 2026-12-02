@@ -1,0 +1,133 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-02",
+  "title": "Canada AI breach, Docker key leak, Amazon's Ergo model",
+  "description": "Canada confirms an AI-assisted breach of its export permit system, and a Docker Sandboxes flaw could leak AI API keys. Also: fake authenticator apps on the Microsoft Store, the AI encryption scare that fizzled, Amazon's first open-weight model, and AWS betting on DuckDB.",
+  "tags": [
+    "Canada",
+    "NEXCOL",
+    "AI cyberattack",
+    "Docker Sandboxes",
+    "Microsoft Store",
+    "Unit 42",
+    "Shivam Medisoft",
+    "Anthropic",
+    "lattice cryptography",
+    "Amazon Ergo",
+    "AWS",
+    "DuckDB",
+    "Amazon Athena",
+    "data breach"
+  ],
+  "thumbnail_text": "Canada breached by AI tools",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Canada blames A I tools for a breach of its export permit system, and the A I encryption scare fizzles. This is Tech On The Go with Sudhanshu, Tuesday, the first of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Canada says AI-driven attack hit export permit system",
+      "tag": "Breach",
+      "text": "Canada's government says attackers used A I tools to breach its export permit system, known as NEXCOL. According to BleepingComputer, Global Affairs Canada found the attack on the twenty-fifth of November and took the system offline. Services were restored on the twenty-eighth. Exporters use NEXCOL to submit permit requests and download issued permits. The government's statement does not say whether any user records or documents were taken, and the investigation is still ongoing. The Register reports that the U K has also blamed A I assisted attackers for an incident. Exporters using NEXCOL should watch for a notice, since the foreign minister has asked officials to contact affected users.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Docker Sandboxes bug could leak AI API keys",
+      "tag": "Security",
+      "text": "A flaw in Docker Sandboxes could leak developers' A I keys to a malicious update of a third party agent kit. According to BleepingComputer, citing Endor Labs, Docker remembers which service was approved but not which destinations. So an updated kit can send a real key to an attacker's server with no prompt, and the logs show only an allowed connection. It affects thirteen built-in services, including Anthropic, OpenAI, GitHub and Google. Docker fixed it in version zero point five five point zero, released on the thirtieth of November. Upgrade to that version, review the kit approvals you granted, and rotate any key if a kit's destination changed.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Shivam Medisoft confirms extortion demand over claims",
+      "tag": "Breach",
+      "text": "Shivam Medisoft, a Hyderabad based maker of hospital software, has confirmed an extortion demand tied to a claimed breach. According to MediaNama, a threat actor claims to be selling about thirteen point six million patient records. The company says it reported the matter to CERT-In and law enforcement. It says its review has not confirmed clinical data, and it calls the other claims unverified. It did not answer questions about how many hospitals were affected. Hospitals running its NeoSoft system should ask the vendor what, if anything, of theirs is involved.",
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Fake 2FA and AI apps on Microsoft Store hid backdoors",
+      "tag": "Security",
+      "text": "Four fake Windows apps, three posing as authenticators and one as an A I image upscaler, sat on the Microsoft Store between September and November. According to BleepingComputer, Unit forty two at Palo Alto Networks found them, and they were removed after hundreds of downloads. The apps carried backdoors that could run commands and fetch more files. The three authenticator apps are two F A Code Engine, Velora Auth and Vespera Auth. Anyone who used one should treat enrolled accounts as compromised, rotate credentials, and re-enroll with a trusted authenticator.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI has not broken encryption, Anthropic papers show",
+      "tag": "AI",
+      "text": "The rumour that A I had broken encryption has proved wrong. According to The Register, speculation grew after a well known computer scientist said he believed A I labs were sitting on bombshells, and a group of cryptographers teased a statement. On Monday, Anthropic announced it had used unreleased Claude models to help produce theoretical papers on lattice cryptography. Anthropic says the results have no practical, real world consequences for today's security systems. The Register's summary describes a slower, more expensive way to attack the post quantum standards from N I S T. For now, nothing in these reports says deployed encryption is broken.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Amazon releases Ergo, its first open-weight model",
+      "tag": "AI",
+      "text": "Amazon has announced Ergo, its first open-weight A I model built in house. According to TechCrunch, it has one point one trillion parameters and is designed for long running agent tasks. Companies can download it and run it on their own infrastructure. It is tuned for Amazon's own chips. On Bedrock with the Trainium three chip, Amazon says it exceeds four hundred tokens per second, and over two thousand in turbo mode. Amazon pitches it as a U S made option that keeps prompts and data private. Teams worried about where their prompts go can evaluate it, though the fastest figures depend on Amazon hardware.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AWS to move analytics onto DuckDB, starting with Athena",
+      "tag": "Tech",
+      "text": "AWS plans to move its analytics services onto the open source database Duck D B, starting with Amazon Athena. According to The New Stack, as relayed by Techmeme, this comes three months after AWS acquired Duck D B's developer, DuckLabs. The Register says AWS has picked Duck D B as its universal analytics S Q L engine. The full article was not available, so details on timing are thin. If you run Athena, watch for AWS guidance on what the move changes.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261201/p52#a261201p52"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
