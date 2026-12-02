@@ -1,6 +1,121 @@
 {
   "episodes": [
     {
+      "date": "2026-12-02",
+      "title": "Canada AI breach, Docker key leak, Amazon's Ergo model",
+      "description": "Canada confirms an AI-assisted breach of its export permit system, and a Docker Sandboxes flaw could leak AI API keys. Also: fake authenticator apps on the Microsoft Store, the AI encryption scare that fizzled, Amazon's first open-weight model, and AWS betting on DuckDB.",
+      "show_notes_html": "<p>Canada confirms an AI-assisted breach of its export permit system, and a Docker Sandboxes flaw could leak AI API keys. Also: fake authenticator apps on the Microsoft Store, the AI encryption scare that fizzled, Amazon&#x27;s first open-weight model, and AWS betting on DuckDB.</p><p>Stories covered:</p><ul><li>Canada says AI-driven attack hit export permit system &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605\">The Register Security</a>, <a href=\"https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677\">The Register Security</a></li><li>Docker Sandboxes bug could leak AI API keys &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/\">BleepingComputer</a></li><li>Shivam Medisoft confirms extortion demand over claims &mdash; Sources: <a href=\"https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/\">MediaNama</a></li><li>Fake 2FA and AI apps on Microsoft Store hid backdoors &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/\">BleepingComputer</a></li><li>AI has not broken encryption, Anthropic papers show &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561\">The Register Security</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped\">The Verge</a></li><li>Amazon releases Ergo, its first open-weight model &mdash; Sources: <a href=\"https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\">TechCrunch</a></li><li>AWS to move analytics onto DuckDB, starting with Athena &mdash; Sources: <a href=\"https://www.techmeme.com/261201/p52#a261201p52\">Techmeme</a>, <a href=\"https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745\">The Register</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Canada says AI-driven attack hit export permit system",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+            }
+          ]
+        },
+        {
+          "headline": "Docker Sandboxes bug could leak AI API keys",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+            }
+          ]
+        },
+        {
+          "headline": "Shivam Medisoft confirms extortion demand over claims",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "MediaNama",
+              "url": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/"
+            }
+          ]
+        },
+        {
+          "headline": "Fake 2FA and AI apps on Microsoft Store hid backdoors",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+            }
+          ]
+        },
+        {
+          "headline": "AI has not broken encryption, Anthropic papers show",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon releases Ergo, its first open-weight model",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            }
+          ]
+        },
+        {
+          "headline": "AWS to move analytics onto DuckDB, starting with Athena",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261201/p52#a261201p52"
+            },
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Canada",
+        "NEXCOL",
+        "AI cyberattack",
+        "Docker Sandboxes",
+        "Microsoft Store",
+        "Unit 42",
+        "Shivam Medisoft",
+        "Anthropic",
+        "lattice cryptography",
+        "Amazon Ergo",
+        "AWS",
+        "DuckDB",
+        "Amazon Athena",
+        "data breach"
+      ],
+      "pub_date": "2026-12-02T05:42:23+05:30",
+      "mp3": "episodes/2026-12-02.mp3",
+      "bytes": 3566576,
+      "duration": 289.8,
+      "guid": "3d6f8c9d-3ae1-5bf1-8fe2-0af3765376f5"
+    },
+    {
       "date": "2026-12-01",
       "title": "React2Keys credential theft, WP Rocket flaw, Anthropic firmware bug",
       "description": "A campaign using the React2Shell flaw harvested credentials from more than 400 organizations, and attackers are exploiting a critical WP Rocket plugin flaw. Anthropic says an unreleased model found an 18-year-old firmware bug. Also: a Google Authenticator crash on iOS 27, the Weight2Shell attack, the Turnitin breach update and OpenAI's Agent Builder shutdown.",
