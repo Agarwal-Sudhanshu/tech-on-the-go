@@ -1,0 +1,158 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-03",
+  "title": "WhatsApp logs out old iPhones; AI attacks hit an ISP and Perplexity",
+  "description": "WhatsApp starts logging out iPhone users on vulnerable iOS versions. Microsoft details an AI-assisted breach of an ISP, and Perplexity says it blocked an autonomous AI agent hunting for cloud credentials. Also: SSH bots target AI agent accounts, a card theft campaign, US warnings on AI and cryptography, and Claude on-premises at AWS.",
+  "tags": [
+    "WhatsApp",
+    "iOS",
+    "CyberStrikeAI",
+    "Microsoft",
+    "Perplexity",
+    "Amazon Bedrock",
+    "SSH",
+    "OpenClaw",
+    "SOCRadar",
+    "post-quantum cryptography",
+    "NSA",
+    "AWS",
+    "Anthropic Claude",
+    "AI security",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "WhatsApp Logs Out Old iPhones",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "WhatsApp is logging out iPhones on older iOS versions, AI agents are breaching networks within minutes, and US officials are flagging AI findings in cryptography. This is Tech On The Go with Sudhanshu, for Wednesday, the second of December."
+    },
+    {
+      "kind": "story",
+      "headline": "WhatsApp logs out iPhones on older iOS versions",
+      "tag": "Security",
+      "text": "WhatsApp is logging out iPhone users on older iOS versions, according to BleepingComputer. WhatsApp says simply visiting a malicious website can compromise a vulnerable iPhone. Accounts showing signs of compromise are logged out until the owner updates iOS. Over the coming weeks, everyone on a vulnerable version will be required to update, even without signs of an attack. WhatsApp says the flaw is in older iPhone software, not in WhatsApp itself. Update your iPhones to the latest iOS now, and do the same for family devices.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI pentest tool used to breach an ISP's Linux servers",
+      "tag": "Breach",
+      "text": "Hackers using the penetration testing framework CyberStrikeAI breached an internet service provider's Linux servers, according to Microsoft researchers cited by BleepingComputer. The attacker queried subscriber records and planted P H P shells. From the first recovered command, it took thirteen minutes to reach three more servers. Exposed data included names, addresses and phone numbers. Microsoft says AI assisted parts of the attack, but the evidence does not show it was fully autonomous. It also found seven other intrusions with similar patterns. Patch internet-facing apps and limit service account privileges, as Microsoft recommends.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI agent tried to steal Perplexity cloud credentials",
+      "tag": "Security",
+      "text": "Perplexity says it blocked an autonomous AI hacking agent that tried to steal cloud credentials, according to BleepingComputer. The goal was access to advanced AI models through Amazon Bedrock. Perplexity says its own agent platform spotted the probing on the second of November. At its peak, the attacker sent about forty-eight thousand requests in thirteen minutes. Perplexity's investigation found the attacker's exposed server, with evidence of breaches at two other unnamed companies. Neither intrusion yielded Bedrock access. If your product fetches outside web addresses, this is the kind of probing to watch for.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "SSH bots are guessing passwords for AI agent accounts",
+      "tag": "Security",
+      "text": "Bots guessing S S H passwords are increasingly trying the usernames claude and openclaw, according to the SANS Internet Storm Center. As of the second of December, claude ranked twentieth on its list of top usernames this year. Attempts for claude jumped from about one hundred on the second of January to about thirty-two thousand the next day, and the reason is unclear. Many setup guides give the agent's account sudo access, and only two of five guides reviewed disable password logins. Look for local accounts named after AI agents, and disable password logins on them.",
+      "sources": [
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33570"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Agentic attacks on payment platforms expose card data",
+      "tag": "Breach",
+      "text": "Hundreds of thousands of payment card details were stolen in AI-enabled attacks on payment platforms, according to The Register. Security firm SOCRadar found an exposed attacker server in November holding about seven hundred forty thousand card numbers. About one hundred eighty-five thousand came with matching C V V codes. Spain and the UK were hit hardest. The attacks targeted payment processors and gateways, not the banks. SOCRadar did not check whether the cards could actually be used. It says the attacker's AI tool cost about three dollars per target. This shows how cheaply payment providers can now be probed.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "US agencies: AI findings affect some cryptography",
+      "tag": "AI",
+      "text": "The NSA, CISA and the Office of the National Cyber Director say AI companies have disclosed discoveries that affect the security of some cryptographic systems in use, according to The Record. The agencies say these do not pose an immediate and widespread threat. Separately, the NSA urged a faster move to post-quantum cryptography for national security systems, saying adversaries are already collecting encrypted data to decrypt later. If you run long-lived sensitive data, find out which cryptography your systems rely on now.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261202/p33#a261202p33"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261202/p34#a261202p34"
+        },
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33562"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://words.filippo.io/nsa-advisory/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AWS to offer Anthropic Claude on-premises",
+      "tag": "AI",
+      "text": "AWS and Anthropic say enterprise customers will be able to run Claude in their own data centers for the first time, according to TechCrunch. They announced it Tuesday at the re:Invent conference. It will be available through AWS AI Factories and Bedrock, with customers supplying power and space while Amazon manages the rest. A new service, Claude Managed Agents for Amazon Bedrock, runs agents inside the customer's AWS infrastructure. Amazon says its Nitro seven hardware keeps prompts and outputs out of reach of AWS and Anthropic. Regulated teams that could not use hosted Claude now have an option to evaluate.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261202/p26#a261202p26"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's all for today. Thanks for listening, and see you next time."
+    }
+  ]
+}
