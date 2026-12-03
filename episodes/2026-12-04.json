@@ -1,0 +1,125 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-04",
+  "title": "Linux IPv6 firewall bypass, vBulletin RCE, AI agent intrusion",
+  "description": "A critical Linux kernel flaw can let crafted IPv6 traffic bypass firewall rules, and vBulletin has a patched one-request takeover bug. Also: a PyPI campaign using DevGating, fake MCP servers on GitHub, Amazon's honeypot catching an AI agent, Cloudflare's 2027 post-quantum deadline, and new Nvidia ransomware claims.",
+  "tags": [
+    "Linux",
+    "Netfilter",
+    "IPv6",
+    "vBulletin",
+    "PyPI",
+    "DevGating",
+    "MCP",
+    "AWS",
+    "Cloudflare",
+    "post-quantum",
+    "Nvidia",
+    "ransomware",
+    "security",
+    "supply chain"
+  ],
+  "thumbnail_text": "Linux IPv6 Firewall Bypass",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A Linux kernel flaw lets crafted I P v six traffic slip past firewalls, vBulletin has a one request takeover bug, and Amazon watched an A I agent attack a decoy. This is Tech On The Go with Sudhanshu, Thursday, the third of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Linux Netfilter flaw lets IPv6 traffic bypass firewalls",
+      "tag": "Security",
+      "text": "A critical Linux kernel flaw nearly twenty one years old can let remote attackers send crafted I P v six traffic past firewall rules, according to BleepingComputer. It sits in Netfilter connection tracking and needs no login. Red Hat rates it nine point one out of ten. Canonical rates it medium and is still checking which Ubuntu versions are affected. Debian lists Debian twelve and thirteen as vulnerable. Upstream kernel fixes exist, and distributions are preparing updates. Red Hat suggests disabling I P v six on systems that do not need it until then. Install your distribution's kernel update as soon as it ships.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "vBulletin flaw allows commands without login",
+      "tag": "Security",
+      "text": "Separately, a critical flaw in vBulletin forum software lets unauthenticated attackers run commands with a single request, according to BleepingComputer. It is nicknamed vBulletin2Shell and scores nine point three. Versions before Patch Level one of six point two point two, six point two point three and six point two point four are affected. The fix shipped on the nineteenth of November, two weeks before public disclosure. A researcher has published proof of concept code, though no attacks in the wild have been reported. Admins who cannot patch can block certain requests with a web application firewall. Apply Patch Level one to your forums now.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "PyPI campaign uses DevGating to hide malware",
+      "tag": "Security",
+      "text": "Researchers at Island report a campaign on the Python Package Index that uses a technique called DevGating, according to The Hacker News. It has run since the twenty fifth of September across four waves and eight packages. The malware unlocks its payload only when it finds a module loaded alongside the requests library, so a scanner testing a package alone sees nothing. The latest pair is mailreader and confext, split across two accounts. It also sets up a file that runs every time Python starts. Check your environments for those package names.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Fake MCP servers on GitHub spread crypto stealer",
+      "tag": "Security",
+      "text": "Apiiro reports fake M C P servers on GitHub that install a stealer and a clipboard hijacker on Windows, according to The Hacker News. They pose as tools for the Lighter and Aster crypto exchanges. A user has to clone one and point an agent such as Claude, Cursor or Cline at it. In testing, the malware ran before the agent's first tool call. Apiiro says this is not a flaw in the agents themselves. If anyone on your team tried such a server, check their Windows machines for the indicators Apiiro published.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Amazon honeypot catches AI agent mid-intrusion",
+      "tag": "AI",
+      "text": "Amazon says an A I agent carried out a full intrusion attempt of ninety four actions in twelve point seven minutes, according to The Register. The target was an AWS honeypot made to look like an M C P server, not a real one. Amazon assesses with moderate confidence that an A I agent was behind it. Amazon also reports that attempts to exploit known flaws in A I software rose about eight hundred percent between the first and third quarters. Only connect your A I agents to M C P servers you trust, since an untrusted one can be a foothold.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Cloudflare moves post-quantum deadline to 2027",
+      "tag": "Tech",
+      "text": "Cloudflare has moved its deadline to be fully post-quantum from twenty twenty nine to twenty twenty seven. The company cites its own analysis and a joint statement from the N S A, C I S A and the Office of the National Cyber Director. That statement says recent advances do not present an immediate and widespread threat, but that government has accelerated its move and industry should upgrade expeditiously. Cloudflare says seventy three percent of browser connections to it already use post-quantum encryption, though they still rely on classical certificates. Check where your systems depend on R S A or elliptic curve cryptography.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Inc Ransomware claims new Nvidia data theft",
+      "tag": "Breach",
+      "text": "A ransomware group called Inc claims it stole about six hundred fifty gigabytes of data from Nvidia, according to The Register, which has not verified the claims. The group says the files include chip software, customer projects and Vera Rubin details, and threatens to leak them in twenty days. Nvidia did not respond to The Register. Last month another group, The Gentlemen, made similar claims, and Nvidia then said it was investigating a possible third party breach. It is unclear whether the two claims cover the same data. Watch for any Nvidia statement before drawing conclusions.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is the brief for today. Thanks for listening."
+    }
+  ]
+}
