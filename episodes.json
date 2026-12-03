@@ -1,6 +1,113 @@
 {
   "episodes": [
     {
+      "date": "2026-12-04",
+      "title": "Linux IPv6 firewall bypass, vBulletin RCE, AI agent intrusion",
+      "description": "A critical Linux kernel flaw can let crafted IPv6 traffic bypass firewall rules, and vBulletin has a patched one-request takeover bug. Also: a PyPI campaign using DevGating, fake MCP servers on GitHub, Amazon's honeypot catching an AI agent, Cloudflare's 2027 post-quantum deadline, and new Nvidia ransomware claims.",
+      "show_notes_html": "<p>A critical Linux kernel flaw can let crafted IPv6 traffic bypass firewall rules, and vBulletin has a patched one-request takeover bug. Also: a PyPI campaign using DevGating, fake MCP servers on GitHub, Amazon&#x27;s honeypot catching an AI agent, Cloudflare&#x27;s 2027 post-quantum deadline, and new Nvidia ransomware claims.</p><p>Stories covered:</p><ul><li>Linux Netfilter flaw lets IPv6 traffic bypass firewalls &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">BleepingComputer</a></li><li>vBulletin flaw allows commands without login &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/\">BleepingComputer</a></li><li>PyPI campaign uses DevGating to hide malware &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html\">The Hacker News</a></li><li>Fake MCP servers on GitHub spread crypto stealer &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html\">The Hacker News</a></li><li>Amazon honeypot catches AI agent mid-intrusion &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115\">The Register Security</a></li><li>Cloudflare moves post-quantum deadline to 2027 &mdash; Sources: <a href=\"https://blog.cloudflare.com/project-quantum-leap/\">Hacker News</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement\">The Verge AI</a>, <a href=\"https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346\">The Register Security</a></li><li>Inc Ransomware claims new Nvidia data theft &mdash; Sources: <a href=\"https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\">The Register Security</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Linux Netfilter flaw lets IPv6 traffic bypass firewalls",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+            }
+          ]
+        },
+        {
+          "headline": "vBulletin flaw allows commands without login",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+            }
+          ]
+        },
+        {
+          "headline": "PyPI campaign uses DevGating to hide malware",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+            }
+          ]
+        },
+        {
+          "headline": "Fake MCP servers on GitHub spread crypto stealer",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon honeypot catches AI agent mid-intrusion",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
+            }
+          ]
+        },
+        {
+          "headline": "Cloudflare moves post-quantum deadline to 2027",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/"
+            },
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+            }
+          ]
+        },
+        {
+          "headline": "Inc Ransomware claims new Nvidia data theft",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Linux",
+        "Netfilter",
+        "IPv6",
+        "vBulletin",
+        "PyPI",
+        "DevGating",
+        "MCP",
+        "AWS",
+        "Cloudflare",
+        "post-quantum",
+        "Nvidia",
+        "ransomware",
+        "security",
+        "supply chain"
+      ],
+      "pub_date": "2026-12-04T04:25:37+05:30",
+      "mp3": "episodes/2026-12-04.mp3",
+      "bytes": 3533714,
+      "duration": 287.04,
+      "guid": "f0a67408-5287-5cad-815d-957db9cf75e4"
+    },
+    {
       "date": "2026-12-03",
       "title": "WhatsApp logs out old iPhones; AI attacks hit an ISP and Perplexity",
       "description": "WhatsApp starts logging out iPhone users on vulnerable iOS versions. Microsoft details an AI-assisted breach of an ISP, and Perplexity says it blocked an autonomous AI agent hunting for cloud credentials. Also: SSH bots target AI agent accounts, a card theft campaign, US warnings on AI and cryptography, and Claude on-premises at AWS.",
