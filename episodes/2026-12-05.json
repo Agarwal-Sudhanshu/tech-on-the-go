@@ -1,0 +1,129 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-05",
+  "title": "TeamCity and Acronis flaws exploited; Chrome to drop P-256 CA keys",
+  "description": "Attackers are exploiting a critical JetBrains TeamCity flaw and an Acronis Backup plugin flaw. Chrome will stop trusting certificate authority keys using ECDSA P-256 in March 2027, and DoorDash disclosed a breach involving AI tools. The episode also covers OpenEMR attacks, a Keycloak honeypot, and new GitHub token rules.",
+  "tags": [
+    "TeamCity",
+    "JetBrains",
+    "Acronis",
+    "cPanel",
+    "Chrome",
+    "ECDSA",
+    "post-quantum",
+    "DoorDash",
+    "Keycloak",
+    "Java4Shell",
+    "OpenEMR",
+    "GitHub",
+    "OAuth",
+    "security news"
+  ],
+  "thumbnail_text": "TeamCity Flaw Under Attack",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are hijacking TeamCity build agents, Acronis backup plugins are under attack, and Chrome will drop P-256 certificate authority keys. This is Tech On The Go with Sudhanshu, Friday, the fourth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Critical TeamCity flaw exploited to hijack build agents",
+      "tag": "Security",
+      "text": "Attackers are exploiting a critical authentication bypass in JetBrains TeamCity On-Premises to try to hijack build agents, according to BleepingComputer. Security firm watchTowr says it saw attempted exploitation just one day after disclosure. The attacker must guess an agent ID, but those usually start at one. JetBrains says it has seen no active exploitation. It strongly recommends updating to versions twenty twenty-six point one point seven, twenty twenty-six point two point three, or twenty twenty-six point three. TeamCity Cloud is already fixed. Patch your on-premises servers now, and rotate credentials passed to builds if you suspect a takeover.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Acronis Backup plugin flaw exploited in the wild",
+      "tag": "Security",
+      "text": "Acronis has released hotfixes for an actively exploited flaw in its Backup plugin for cPanel, WebHost Manager and Plesk. According to Acronis, exploitation was limited and targeted, and hit the cPanel and WebHost Manager plugin. The flaw is an authorization weakness that lets remote attackers reach sensitive information. Plesk users should move to build one point eight point twelve. Users of cPanel version one point nine point four should downgrade, then upgrade to one point nine point three point one zero three one. CISA has added the flaw to its exploited list. If you run this plugin, apply the hotfix and check protection plans for unknown pre or post commands.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Chrome to distrust ECDSA P-256 CA keys in March 2027",
+      "tag": "Security",
+      "text": "Google says Chrome will stop trusting certificate authority keys that use ECDSA P-256 from the fifteenth of March, twenty twenty-seven, according to BleepingComputer. The move is part of a faster shift to post-quantum cryptography. After that date, Chrome will show a full-page warning on sites using affected certificate chains. Google says it has contacted the authorities involved and wants site operators to get replacement certificates. The announcement follows an N S A warning about undisclosed discoveries by A I companies. A joint government statement said current cryptography faces no immediate, widespread threat. Check your certificate inventory for P-256 chains and ask your certificate authority about replacements before March.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "DoorDash breach linked to automated AI tools",
+      "tag": "Breach",
+      "text": "DoorDash says attackers used automated A I tools to exploit a vulnerability and steal user data. The company says it found the activity in November. It says the attackers probed its systems between the twenty-second of October and the twenty-fifth of November. Most of the exposed data is contact information, such as names, email addresses, phone numbers and delivery addresses. For some drivers, it may also include delivery counts and referral bonus amounts. DoorDash says passwords, full bank details and payment card data were not exposed, and it has not said how many people were affected. Expect targeted phishing that uses this contact data, as DoorDash itself warns.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Keycloak honeypot sees no Java4Shell attacks, only ASUS",
+      "tag": "Security",
+      "text": "A SANS Internet Storm Center researcher exposed a vulnerable Keycloak server to the internet to watch for attacks using the Java four Shell flaw. According to SANS, he saw none. Of about thirty thousand requests, only about fifteen hundred were specific to Keycloak, and many were scans or reconnaissance. Only four requests tried to log in. The most common attack instead targeted ASUS routers, including a botnet that replicates and has nothing to do with Java. Look for forgotten ASUS routers on your network, which the researcher says are more likely to hurt you than Java four Shell.",
+      "sources": [
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33576"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Attackers exploit OpenEMR vulnerabilities",
+      "tag": "Breach",
+      "text": "According to a report cited by DataBreaches dot net, attackers are exploiting multiple bugs in unpatched versions of OpenEMR, an open source electronic medical record system. The reported goals are stealing database credentials and planting webshells. The attacks reportedly began a day after the first vulnerabilities were disclosed. The summary gives no further technical details. If you run OpenEMR, confirm it is fully patched.",
+      "sources": [
+        {
+          "name": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/04/attackers-exploit-openemr-vulnerabilities-that-cisa-kev-doesnt-even-mention/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "New GitHub Apps and OAuth apps require expiring tokens",
+      "tag": "Dev",
+      "text": "Starting the fifth of January, twenty twenty-seven, newly registered GitHub Apps and OAuth apps will support only expiring user access tokens, according to the GitHub changelog. Until now, developers could opt out and issue tokens that never expire. That option goes away on GitHub dot com and GHE dot com. User tokens for new apps expire after eight hours, and a refresh token gets a new one. Tokens issued before that date are not affected. Before registering a new app, confirm your code or authentication S D K supports the refresh token flow.",
+      "sources": [
+        {
+          "name": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
