@@ -1,6 +1,117 @@
 {
   "episodes": [
     {
+      "date": "2026-12-05",
+      "title": "TeamCity and Acronis flaws exploited; Chrome to drop P-256 CA keys",
+      "description": "Attackers are exploiting a critical JetBrains TeamCity flaw and an Acronis Backup plugin flaw. Chrome will stop trusting certificate authority keys using ECDSA P-256 in March 2027, and DoorDash disclosed a breach involving AI tools. The episode also covers OpenEMR attacks, a Keycloak honeypot, and new GitHub token rules.",
+      "show_notes_html": "<p>Attackers are exploiting a critical JetBrains TeamCity flaw and an Acronis Backup plugin flaw. Chrome will stop trusting certificate authority keys using ECDSA P-256 in March 2027, and DoorDash disclosed a breach involving AI tools. The episode also covers OpenEMR attacks, a Keycloak honeypot, and new GitHub token rules.</p><p>Stories covered:</p><ul><li>Critical TeamCity flaw exploited to hijack build agents &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/\">BleepingComputer</a></li><li>Acronis Backup plugin flaw exploited in the wild &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/\">BleepingComputer</a></li><li>Chrome to distrust ECDSA P-256 CA keys in March 2027 &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/\">BleepingComputer</a>, <a href=\"https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/\">Ars Technica</a></li><li>DoorDash breach linked to automated AI tools &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\">BleepingComputer</a>, <a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">The Verge AI</a>, <a href=\"https://therecord.media/doordash-data-breach-used-ai-tools\">The Record</a></li><li>Keycloak honeypot sees no Java4Shell attacks, only ASUS &mdash; Sources: <a href=\"https://isc.sans.edu/diary/rss/33576\">SANS Internet Storm Center</a></li><li>Attackers exploit OpenEMR vulnerabilities &mdash; Sources: <a href=\"https://databreaches.net/2026/12/04/attackers-exploit-openemr-vulnerabilities-that-cisa-kev-doesnt-even-mention/\">DataBreaches.net</a></li><li>New GitHub Apps and OAuth apps require expiring tokens &mdash; Sources: <a href=\"https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/\">GitHub Changelog</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Critical TeamCity flaw exploited to hijack build agents",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+            }
+          ]
+        },
+        {
+          "headline": "Acronis Backup plugin flaw exploited in the wild",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+            }
+          ]
+        },
+        {
+          "headline": "Chrome to distrust ECDSA P-256 CA keys in March 2027",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+            }
+          ]
+        },
+        {
+          "headline": "DoorDash breach linked to automated AI tools",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+            },
+            {
+              "name": "The Verge AI",
+              "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+            },
+            {
+              "name": "The Record",
+              "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
+            }
+          ]
+        },
+        {
+          "headline": "Keycloak honeypot sees no Java4Shell attacks, only ASUS",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33576"
+            }
+          ]
+        },
+        {
+          "headline": "Attackers exploit OpenEMR vulnerabilities",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "DataBreaches.net",
+              "url": "https://databreaches.net/2026/12/04/attackers-exploit-openemr-vulnerabilities-that-cisa-kev-doesnt-even-mention/"
+            }
+          ]
+        },
+        {
+          "headline": "New GitHub Apps and OAuth apps require expiring tokens",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "TeamCity",
+        "JetBrains",
+        "Acronis",
+        "cPanel",
+        "Chrome",
+        "ECDSA",
+        "post-quantum",
+        "DoorDash",
+        "Keycloak",
+        "Java4Shell",
+        "OpenEMR",
+        "GitHub",
+        "OAuth",
+        "security news"
+      ],
+      "pub_date": "2026-12-05T05:20:53+05:30",
+      "mp3": "episodes/2026-12-05.mp3",
+      "bytes": 3641558,
+      "duration": 296.02,
+      "guid": "15300c2b-4389-5751-af85-9e72cf3f9d61"
+    },
+    {
       "date": "2026-12-04",
       "title": "Linux IPv6 firewall bypass, vBulletin RCE, AI agent intrusion",
       "description": "A critical Linux kernel flaw can let crafted IPv6 traffic bypass firewall rules, and vBulletin has a patched one-request takeover bug. Also: a PyPI campaign using DevGating, fake MCP servers on GitHub, Amazon's honeypot catching an AI agent, Cloudflare's 2027 post-quantum deadline, and new Nvidia ransomware claims.",
