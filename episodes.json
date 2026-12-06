@@ -1,6 +1,121 @@
 {
   "episodes": [
     {
+      "date": "2026-12-06",
+      "title": "Azure API Management flaw exploited; AI labs find crypto weaknesses",
+      "description": "CISA adds three actively exploited flaws in Ping Identity PingIDM and Azure API Management to its KEV catalog. Anthropic and OpenAI say they separately found weaknesses in internet cryptography. Also: Veeam and OpenEMR attacks, a new Mixpanel breach, GL.iNet's reverse shells, an OpenSSH default key change and Mistral Vibe.",
+      "show_notes_html": "<p>CISA adds three actively exploited flaws in Ping Identity PingIDM and Azure API Management to its KEV catalog. Anthropic and OpenAI say they separately found weaknesses in internet cryptography. Also: Veeam and OpenEMR attacks, a new Mixpanel breach, GL.iNet&#x27;s reverse shells, an OpenSSH default key change and Mistral Vibe.</p><p>Stories covered:</p><ul><li>CISA flags exploited PingIDM and Azure APIM flaws &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html\">The Hacker News</a></li><li>Anthropic and OpenAI report cryptography weaknesses &mdash; Sources: <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">Anthropic</a>, <a href=\"https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\">TechCrunch</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\">The Verge</a>, <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/\">BleepingComputer</a>, <a href=\"https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html\">The Hacker News</a></li><li>Veeam and OpenEMR flaws under active attack &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html\">The Hacker News</a></li><li>Mixpanel discloses new security breach &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/\">BleepingComputer</a></li><li>OpenSSH change proposes ECDSA NISTP384 default &mdash; Sources: <a href=\"https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\">Hacker News</a></li><li>GL.iNet admits reverse shells during breach response &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/\">BleepingComputer</a></li><li>Mistral promotes Vibe coding agent &mdash; Sources: <a href=\"https://mistral.ai/products/vibe/\">Hacker News</a></li></ul>",
+      "stories": [
+        {
+          "headline": "CISA flags exploited PingIDM and Azure APIM flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic and OpenAI report cryptography weaknesses",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+            }
+          ]
+        },
+        {
+          "headline": "Veeam and OpenEMR flaws under active attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mixpanel discloses new security breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenSSH change proposes ECDSA NISTP384 default",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+            }
+          ]
+        },
+        {
+          "headline": "GL.iNet admits reverse shells during breach response",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+            }
+          ]
+        },
+        {
+          "headline": "Mistral promotes Vibe coding agent",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://mistral.ai/products/vibe/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "CISA",
+        "Azure API Management",
+        "PingIDM",
+        "Anthropic",
+        "OpenAI",
+        "cryptography",
+        "post-quantum",
+        "Veeam",
+        "OpenEMR",
+        "Mixpanel",
+        "GL.iNet",
+        "OpenSSH",
+        "Mistral Vibe",
+        "security"
+      ],
+      "pub_date": "2026-12-06T05:40:16+05:30",
+      "mp3": "episodes/2026-12-06.mp3",
+      "bytes": 3466959,
+      "duration": 281.48,
+      "guid": "9d411d96-c5b2-54fa-87f2-e738ede5b32a"
+    },
+    {
       "date": "2026-12-05",
       "title": "TeamCity and Acronis flaws exploited; Chrome to drop P-256 CA keys",
       "description": "Attackers are exploiting a critical JetBrains TeamCity flaw and an Acronis Backup plugin flaw. Chrome will stop trusting certificate authority keys using ECDSA P-256 in March 2027, and DoorDash disclosed a breach involving AI tools. The episode also covers OpenEMR attacks, a Keycloak honeypot, and new GitHub token rules.",
