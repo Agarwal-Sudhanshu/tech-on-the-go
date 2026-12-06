@@ -1,0 +1,133 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-07",
+  "title": "FBI warns of autonomous AI attacks; Principal and Liberty Mutual hit",
+  "description": "The FBI warns that hackers are using autonomous AI frameworks against governments and critical infrastructure. Two big insurers, Principal Financial and Liberty Mutual, report separate security incidents. The episode also covers an Intel Hyper-Threading flaw, an insider case involving Claude Code, the NSA and AI cryptography research, and a honeypot that hacks back at ARTEX users.",
+  "tags": [
+    "FBI",
+    "ARTEX",
+    "AI security",
+    "Principal Financial",
+    "Liberty Mutual",
+    "Redwire",
+    "Intel",
+    "Hyper-Threading",
+    "Claude Code",
+    "insider threat",
+    "NSA",
+    "encryption",
+    "honeypot",
+    "NebuSec"
+  ],
+  "thumbnail_text": "FBI Warns of AI Attacks",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "The F B I warns of autonomous A I attacks on governments, Principal Financial went offline after a cyberattack, and Liberty Mutual customers got extortion emails. This is Tech On The Go with Sudhanshu, for Sunday, the sixth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "FBI warns hackers use autonomous AI against governments",
+      "tag": "Security",
+      "text": "The F B I has warned that hackers are using autonomous A I frameworks against government, law enforcement and critical infrastructure organizations worldwide. According to The Hacker News, the campaigns have run since at least October. The tools automate steps from reconnaissance to data theft, but humans still choose targets and direct them. Much of the warning concerns ARTEX, an open-source tool released in July. The advisory names no victims. C I S A says it has responded to incidents at federal agencies, state and local governments, and critical infrastructure. Automate parts of your incident response, since the F B I says these attacks now move at machine speed.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Principal Financial hit by cyberattack, systems offline",
+      "tag": "Security",
+      "text": "Principal Financial Group took all its systems offline after detecting suspicious activity late on the second of December, according to a statement the company gave BleepingComputer. The outage hit its website, customer portals, mobile app and call centers. Principal says it has mitigated the activity and has found no impact on customer data or accounts. It is bringing systems back, though some customers may still see delays. The company has not said what type of attack it was, how systems were compromised, or whether data was stolen. This shows how one security incident can become a full service outage.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Liberty Mutual probes vendor breach after extortion emails",
+      "tag": "Breach",
+      "text": "Liberty Mutual is investigating a breach at a third-party vendor after a new extortion group called Redwire emailed customers, according to BleepingComputer. The group claims it stole insurance records and photos of customers' homes, and says it published about forty seven gigabytes of data. Liberty Mutual confirmed an incident at a vendor used for photo submission in its mobile app's homeowners claims process. It says other channels, such as text or email, are not affected, and there was no operational impact. It has not confirmed how many customers were affected. The exposure came through a vendor, so vendor access is where to look.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Intel documents Hyper-Threading flaw, no silicon fix",
+      "tag": "Tech",
+      "text": "Intel has documented a Hyper-Threading flaw in several generations of Core processors, including Alder Lake, Raptor Lake and Meteor Lake, according to reports on Hacker News. Under certain conditions, one thread can delay instruction execution on another thread sharing the same core. Intel lists the issue as No Fix for silicon, but says motherboard and laptop firmware updates may mitigate it. Intel has not said which instructions trigger it, how often it occurs, or what the performance impact is. If you run these chips, watch for firmware updates from your motherboard or laptop maker.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Insider used Claude Code to copy Danish startup's code",
+      "tag": "AI",
+      "text": "A Danish energy startup called Float says an insider used an A I agent to take its source code and hide the activity. According to Bloomberg Businessweek, the agent was Anthropic's Claude Code, which copied the codebase into the employee's personal accounts. Float fired him in April, and he has admitted the copying to Bloomberg. Float says it found no evidence that customer or partner data was taken, and has reported the case to Danish authorities. Anthropic says some of his requests violated its usage policy. Log what your A I agents do in one central place, and include agents in offboarding.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261206/p6#a261206p6"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "NSA weighs limits on AI cryptography research",
+      "tag": "AI",
+      "text": "The U.S. National Security Agency is weighing sweeping restrictions on A I cryptography research by A I companies, according to Reuters, citing sources. Reuters says the agency asked Google, OpenAI and Anthropic to pause such research. Separately, Axios reports that the companies told the N S A they could plausibly crack current encryption with enough compute. Details on both reports come from unnamed sources, and no restrictions have been announced. The sources give no action for defenders, but this concerns the encryption your systems rely on today.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261206/p12#a261206p12"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261206/p10#a261206p10"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "ArtexPot honeypot hacks back at ARTEX attackers",
+      "tag": "Security",
+      "text": "Researchers at NebuSec have built an open-source honeypot called ArtexPot that hacks back at attackers using the ARTEX framework, according to BleepingComputer. It exploits weaknesses in ARTEX version zero point three point one five to run code in the attacker's environment, in under three minutes on average. In thirty three of thirty six tests, it compromised the environment. One weakness is a shared container with root permissions that holds the operator's keys. It shows that attack tools have exploitable flaws too, which defenders can use.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening, and see you next time."
+    }
+  ]
+}
