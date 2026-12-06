@@ -1,0 +1,133 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-06",
+  "title": "Azure API Management flaw exploited; AI labs find crypto weaknesses",
+  "description": "CISA adds three actively exploited flaws in Ping Identity PingIDM and Azure API Management to its KEV catalog. Anthropic and OpenAI say they separately found weaknesses in internet cryptography. Also: Veeam and OpenEMR attacks, a new Mixpanel breach, GL.iNet's reverse shells, an OpenSSH default key change and Mistral Vibe.",
+  "tags": [
+    "CISA",
+    "Azure API Management",
+    "PingIDM",
+    "Anthropic",
+    "OpenAI",
+    "cryptography",
+    "post-quantum",
+    "Veeam",
+    "OpenEMR",
+    "Mixpanel",
+    "GL.iNet",
+    "OpenSSH",
+    "Mistral Vibe",
+    "security"
+  ],
+  "thumbnail_text": "Crypto Weaknesses Found by AI",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are exploiting flaws in Azure A P I Management and Ping I D M, Anthropic and OpenAI say they found weaknesses in internet cryptography, and Mixpanel has disclosed a new breach. This is Tech On The Go with Sudhanshu, for Saturday, the fifth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "CISA flags exploited PingIDM and Azure APIM flaws",
+      "tag": "Security",
+      "text": "CISA has added three actively exploited flaws to its Known Exploited Vulnerabilities list, affecting Ping I D M and Azure A P I Management. Federal agencies have until the seventh of December to patch. The Azure flaw lets an unauthenticated attacker perform administrative operations, including secrets management, on classic tier instances. According to The Hacker News, Norway's security authority said it was used against energy companies. Microsoft says it fixed the platform on the nineteenth of November, but that does not invalidate exposed credentials. If you run A P I Management classic, rotate the secrets stored there and any Key Vault secrets it references.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic and OpenAI report cryptography weaknesses",
+      "tag": "AI",
+      "text": "Anthropic and OpenAI say their researchers separately found weaknesses in some of the cryptography that protects the internet. According to their joint statement, the flaws are in the underlying mathematics and have always existed. The companies say the findings do not affect the N I S T post-quantum standards and are not an immediate threat to the public. Both reported the findings to the U S government. They are also moving their own systems to post-quantum cryptography in the first half of twenty twenty-seven. If you manage cryptography, check your own plan for moving to post-quantum standards.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Veeam and OpenEMR flaws under active attack",
+      "tag": "Security",
+      "text": "Attackers are exploiting flaws in Veeam Service Provider Console and Open E M R. According to the Canadian Centre for Cyber Security, two Veeam flaws patched in August are being exploited, and one can lead to remote code execution on the management server. For Open E M R, VulnCheck says it recorded more than a thousand attacks on its honeypots since the ninth of November, involving eight flaws. Attackers stole database credentials and planted web shells, in one campaign in under four minutes. Patch Veeam, update Open E M R to eight point five point zero, and check exposed instances for web shells and S S H keys.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Mixpanel discloses new security breach",
+      "tag": "Breach",
+      "text": "Mixpanel has disclosed a new security incident, according to BleepingComputer. The company says attackers exploited a vulnerability in third-party open-source software used by its web application, and a subset of customers was affected. Mixpanel patched the flaw, signed out all users, rotated internal credentials, and now accepts only service accounts for its export and query A P Is. It has not said how many customers were hit or what data was exposed. If you use Mixpanel, move export and query scripts to service accounts and watch for phishing that asks for credentials or payment.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenSSH change proposes ECDSA NISTP384 default",
+      "tag": "Tech",
+      "text": "A change titled switch default key type generated to E C D S A N I S T P three eighty-four for Open S S H is on the Hacker News front page, with about five hundred points. No article text was available, so details are thin. Going by the title, the default type for newly generated keys would change. It matters because key generation defaults affect every new Open S S H key, so watch the release notes for the details.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GL.iNet admits reverse shells during breach response",
+      "tag": "Breach",
+      "text": "GL.iNet has confirmed it opened reverse-shell connections to customer routers while responding to a November breach, according to BleepingComputer. The company says they ran between the twentieth and twenty-first of November, and it apologized for not explaining sooner. Researchers had earlier flagged the same I P address as suspicious. RemoteToHome Consulting says the connections were unencrypted, but found no evidence anyone intercepted them. The original breach came from a permission error in the GoodCloud messaging service. If you run G L i Net devices, compare reverse shell entries in your logs with that stated window, and still check for malware.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Mistral promotes Vibe coding agent",
+      "tag": "Dev",
+      "text": "Mistral is promoting Vibe, a coding agent for large codebases that its page describes as built for long-horizon tasks. The page includes a demo in which the agent works through a server-side request forgery in a preview service running on E C two, covering the fix and the logs to check. The page reached about two hundred eighty points on Hacker News. It matters if you maintain big repositories, because this is another coding agent aimed at them.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://mistral.ai/products/vibe/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
