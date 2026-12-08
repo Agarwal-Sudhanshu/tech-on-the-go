@@ -1,6 +1,130 @@
 {
   "episodes": [
     {
+      "date": "2026-12-08",
+      "title": "Exchange zero-day, HashiCorp GitHub breach, TeamViewer flaw",
+      "description": "Microsoft shares emergency mitigations for an exploited Exchange zero-day, and attackers steal release credentials from HashiCorp GitHub repositories. TeamViewer patches a maximum-severity flaw chain, and CrowdStrike details an AI-guided attack on Apereo CAS. Also: the NHN Cloud breach, the DoorDash data haul, and a new AI agent standards push.",
+      "show_notes_html": "<p>Microsoft shares emergency mitigations for an exploited Exchange zero-day, and attackers steal release credentials from HashiCorp GitHub repositories. TeamViewer patches a maximum-severity flaw chain, and CrowdStrike details an AI-guided attack on Apereo CAS. Also: the NHN Cloud breach, the DoorDash data haul, and a new AI agent standards push.</p><p>Stories covered:</p><ul><li>Microsoft warns of exploited Exchange zero-day &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998\">The Register</a></li><li>HashiCorp GitHub breach exposes release-signing keys &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969\">The Register Security</a></li><li>Max-severity TeamViewer flaw allows remote code execution &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077\">The Register Security</a></li><li>AI-guided attacker breaches Apereo CAS, steals MFA secrets &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html\">The Hacker News</a>, <a href=\"https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159\">The Register Security</a></li><li>NHN Cloud breached via NVIDIA GPU driver flaws &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/\">BleepingComputer</a></li><li>DoorDash breach data holds 273.9M email addresses &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992\">The Register Security</a>, <a href=\"https://www.techmeme.com/261207/p51#a261207p51\">Techmeme</a></li><li>OpenAI, Nvidia, Microsoft, Notion back agent standards &mdash; Sources: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\">The Verge</a>, <a href=\"https://www.techmeme.com/261207/p47#a261207p47\">Techmeme</a>, <a href=\"https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private\">The Next Web</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Microsoft warns of exploited Exchange zero-day",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+            },
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998"
+            }
+          ]
+        },
+        {
+          "headline": "HashiCorp GitHub breach exposes release-signing keys",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+            }
+          ]
+        },
+        {
+          "headline": "Max-severity TeamViewer flaw allows remote code execution",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+            }
+          ]
+        },
+        {
+          "headline": "AI-guided attacker breaches Apereo CAS, steals MFA secrets",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+            }
+          ]
+        },
+        {
+          "headline": "NHN Cloud breached via NVIDIA GPU driver flaws",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+            }
+          ]
+        },
+        {
+          "headline": "DoorDash breach data holds 273.9M email addresses",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261207/p51#a261207p51"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI, Nvidia, Microsoft, Notion back agent standards",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261207/p47#a261207p47"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Exchange Server",
+        "Microsoft",
+        "HashiCorp",
+        "Terraform",
+        "Vault",
+        "TeamViewer",
+        "Apereo CAS",
+        "CrowdStrike",
+        "NHN Cloud",
+        "NVIDIA",
+        "DoorDash",
+        "Have I Been Pwned",
+        "AI agents",
+        "cybersecurity",
+        "zero-day"
+      ],
+      "pub_date": "2026-12-08T05:48:34+05:30",
+      "mp3": "episodes/2026-12-08.mp3",
+      "bytes": 3584524,
+      "duration": 291.28,
+      "guid": "f82452a1-5f0d-56da-9d61-4d155e395c99"
+    },
+    {
       "date": "2026-12-07",
       "title": "FBI warns of autonomous AI attacks; Principal and Liberty Mutual hit",
       "description": "The FBI warns that hackers are using autonomous AI frameworks against governments and critical infrastructure. Two big insurers, Principal Financial and Liberty Mutual, report separate security incidents. The episode also covers an Intel Hyper-Threading flaw, an insider case involving Claude Code, the NSA and AI cryptography research, and a honeypot that hacks back at ARTEX users.",
