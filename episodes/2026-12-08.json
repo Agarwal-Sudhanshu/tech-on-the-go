@@ -1,0 +1,142 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-08",
+  "title": "Exchange zero-day, HashiCorp GitHub breach, TeamViewer flaw",
+  "description": "Microsoft shares emergency mitigations for an exploited Exchange zero-day, and attackers steal release credentials from HashiCorp GitHub repositories. TeamViewer patches a maximum-severity flaw chain, and CrowdStrike details an AI-guided attack on Apereo CAS. Also: the NHN Cloud breach, the DoorDash data haul, and a new AI agent standards push.",
+  "tags": [
+    "Exchange Server",
+    "Microsoft",
+    "HashiCorp",
+    "Terraform",
+    "Vault",
+    "TeamViewer",
+    "Apereo CAS",
+    "CrowdStrike",
+    "NHN Cloud",
+    "NVIDIA",
+    "DoorDash",
+    "Have I Been Pwned",
+    "AI agents",
+    "cybersecurity",
+    "zero-day"
+  ],
+  "thumbnail_text": "Exchange zero-day exploited",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Microsoft is warning of an exploited Exchange zero-day, attackers have stolen release credentials from HashiCorp's GitHub, and TeamViewer has a maximum-severity bug to patch. This is Tech On The Go with Sudhanshu, for Monday, the seventh of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Microsoft warns of exploited Exchange zero-day",
+      "tag": "Security",
+      "text": "Microsoft has shared emergency mitigations for an Exchange Server zero-day that attackers are already exploiting. According to BleepingComputer, the flaw is a spoofing bug used in cross-site scripting attacks on Outlook Web Access users. A crafted email can run JavaScript in the browser when a user opens it. It affects Exchange Server Subscription Edition. Exchange twenty sixteen and twenty nineteen are also vulnerable, but they will not get a patch. Microsoft says its Emergency Mitigation Service applies the fix automatically on Subscription Edition servers. The mitigation can break calendar printing and some inline images. Confirm the mitigation is active on your Exchange servers.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "HashiCorp GitHub breach exposes release-signing keys",
+      "tag": "Breach",
+      "text": "Attackers abused two HashiCorp bot accounts on GitHub to steal secrets, according to researchers at Aikido. On the fifth of December, the accounts pushed malicious workflows to twelve repositories, including Vault and several Terraform providers. Aikido says the haul likely includes release-signing credentials and tokens that could be used to publish malicious releases. It found no malicious code in published releases. BleepingComputer says HashiCorp and IBM have not made a public statement. Aikido advises pinning current versions and pausing automatic upgrades. Hold off on new Terraform and Vault releases until HashiCorp confirms it has rotated the exposed credentials.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Max-severity TeamViewer flaw allows remote code execution",
+      "tag": "Security",
+      "text": "TeamViewer has released a fix for a maximum-severity flaw chain that could let unauthenticated attackers run code remotely. According to The Register, the bug scores ten out of ten and affects TeamViewer Remote, Tensor, and ONE. TeamViewer says it has no sign of exploitation and is withholding technical details for now. It has also limited vulnerable devices to connections from previously established partners until they are patched. The company says that is no substitute for updating. Update every TeamViewer install now, and consider turning on automatic updates, as the vendor recommends.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI-guided attacker breaches Apereo CAS, steals MFA secrets",
+      "tag": "Security",
+      "text": "CrowdStrike says an attacker used a human-guided A I agent to breach Apereo C A S servers at three organizations. According to the report, the attacks ran between the fourth and ninth of October. The targets were a U S logistics company and two insurers. Apereo C A S is an open-source single sign-on tool. The attacker stole about nine thousand one-time password seeds, along with signing keys. CrowdStrike says evidence points to an injection flaw patched in September that has no C V E number. Check that your C A S servers carry the September fix.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "NHN Cloud breached via NVIDIA GPU driver flaws",
+      "tag": "Breach",
+      "text": "NHN Cloud, a South Korean provider, has confirmed attackers broke in by exploiting flaws in NVIDIA GPU drivers. According to BleepingComputer, the attackers breached containers in the Gwangju region, with the first attempt recorded on the twenty ninth of November. The company has not confirmed that any personal data was taken. It blocked the attacker addresses, isolated nodes, and revoked privileges believed to have leaked. It says it is notifying affected customers. The specific driver flaws have not been identified. Customers should check their logs for traffic to the two I P addresses listed in the notice.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "DoorDash breach data holds 273.9M email addresses",
+      "tag": "Breach",
+      "text": "Data from the DoorDash breach contains about two hundred seventy four million unique email addresses, according to Have I Been Pwned. DoorDash says an A I assisted attack in November exposed names, email addresses, phone numbers, and delivery addresses. It says bank details, payment cards, and passwords were not accessed. A group calling itself The Cabal claimed responsibility. According to The Register, some customers reported never receiving a notice from DoorDash. If you use DoorDash, expect phishing and do not share passwords or sign-in codes.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261207/p51#a261207p51"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI, Nvidia, Microsoft, Notion back agent standards",
+      "tag": "AI",
+      "text": "OpenAI, Nvidia, Microsoft, and Notion have announced an effort called Interoperable Context. On Monday, they committed to adopting existing standards and building new ones, so A I agents can share skills, plugins, and instructions. The group names the Model Context Protocol among current efforts, and calls them just the start. According to The Next Web, conversation histories and memories may stay private. If you build or buy agents, watch which standards these vendors adopt.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261207/p47#a261207p47"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's all for today. Thanks for listening."
+    }
+  ]
+}
