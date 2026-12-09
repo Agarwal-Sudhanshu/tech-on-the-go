@@ -1,0 +1,157 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-09",
+  "title": "Microsoft Patches 1,300 Flaws; Fortra Revokes Cobalt Strike Keys",
+  "description": "Microsoft's December Patch Tuesday brings fixes for about 1,300 flaws, including two exploited zero-days. Fortra revokes all Cobalt Strike license keys after an AI-driven incident, and a supply chain attack hits eight ExtendThemes WordPress plugins. Also: a nine-year-old Linux kernel TCP bug, insecure MCP servers, Anthropic's new cryptography safeguards and a large GitHub infostealer campaign.",
+  "tags": [
+    "Microsoft",
+    "Patch Tuesday",
+    "Fortra",
+    "Cobalt Strike",
+    "WordPress",
+    "ExtendThemes",
+    "Linux kernel",
+    "MCP",
+    "Anthropic",
+    "Claude",
+    "cryptography",
+    "GitHub",
+    "infostealer",
+    "Security"
+  ],
+  "thumbnail_text": "Microsoft Patches 1,300 Flaws",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Microsoft patches about thirteen hundred flaws, Fortra revokes every Cobalt Strike license key, and a supply chain attack hits eight WordPress plugins. This is Tech On The Go with Sudhanshu, for Tuesday, the eighth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Microsoft's December Patch Tuesday fixes about 1,300 flaws",
+      "tag": "Security",
+      "text": "Microsoft's December Patch Tuesday covers about thirteen hundred vulnerabilities, according to the SANS Internet Storm Center. Two are already being exploited, and two others were publicly disclosed. One flaw, nicknamed iis2bleed, looks trivially exploitable to pull secrets like the web config file from I I S. Another, in Azure API Management, was fixed in November, but customers must still rotate affected keys. Exchange, Office and Hyper-V also get many fixes. BleepingComputer reports a higher total than SANS. SANS says the sheer volume is the story, so spend the time patching. Patch the I I S servers first and rotate your Azure API Management keys.",
+      "sources": [
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33588"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261208/p54#a261208p54"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Fortra revokes all Cobalt Strike license keys after attack",
+      "tag": "Security",
+      "text": "Fortra has revoked all Cobalt Strike license keys and taken its download server offline after what it calls an A I-driven cybersecurity event. The server went down on the thirtieth of November. Fortra says there is no evidence that customer information or download packages were affected, and an outside incident response firm is helping investigate. It also disabled several other external-facing services. The company plans to release Cobalt Strike four point one three point one and issue new licenses by the end of the week. Existing four point one three installations keep working until their licenses expire. If you run Cobalt Strike, plan your move to four point one three point one.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "ExtendThemes plugin attack creates rogue WordPress admins",
+      "tag": "Security",
+      "text": "A supply chain attack poisoned the notification feeds of eight ExtendThemes WordPress plugins, according to BleepingComputer. The plugins have about two hundred twenty-five thousand installs combined. Wordfence says malicious notices ran JavaScript in administrators' browsers, which could create rogue admin accounts and install a fake plugin. Wordfence confirmed exploitation only for Kubio. WordPress dot org removed all eight plugins on the sixth of December, and the vendor released Kubio version two point nine point five point one. The vendor has not yet confirmed the malicious notifications are gone. If you run Kubio, check for unknown admin accounts and for four oh four requests to wp-admin slash x in your access logs.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Nine-year-old Linux kernel bug could hijack TCP traffic",
+      "tag": "Security",
+      "text": "A Linux kernel flaw present since version four point eleven, released in April twenty seventeen, could let an attacker read and hijack T C P traffic. Researcher Juan Agustin Niccolini, who found and fixed it, told The Register there is no evidence of exploitation yet. It is rated high severity. Exploitation needs a service listening on the I P v four wildcard address, not also listening on I P v six on that port, and an attacker with permission to bind the port. There is no general mitigation without side effects. Fixes are in seven point four release candidate four and several stable releases. Update the kernel first on hosts that run untrusted code.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Researchers find 100+ flaws in widely used MCP servers",
+      "tag": "Security",
+      "text": "Researchers have found more than one hundred vulnerabilities in widely used M C P servers, according to Dark Reading. The report says the flaws can let attackers manipulate A I systems and break into corporate networks. The headline blames insecure, vibe-coded servers. Only a summary of the report was available, so details are thin. If your teams run M C P servers, find out which ones are in use and review them.",
+      "sources": [
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic bars Claude from encryption-breaking research",
+      "tag": "AI",
+      "text": "Anthropic now blocks Claude from developing new or improved ways to break widely used cryptography. The updated usage policy covers attacks on today's standard algorithms, their post-quantum replacements, and secure protocol design. The safeguards apply to Claude Opus five point five, Fable five point two and Mythos five point two. It follows last week's news that unreleased models from Anthropic and OpenAI each found flaws in current cryptographic systems, which both said are not an immediate threat to the public. Anthropic says adding encryption to an app and finding bugs in cryptography code remain allowed, though some legitimate work may be blocked. If your team uses Claude for security research, check the new policy.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Mops Stealer campaign floods GitHub with 3,500 fake repos",
+      "tag": "Security",
+      "text": "A Mops Stealer campaign spent months building fake GitHub activity, then released more than thirty-five hundred malicious repositories in under a day, according to Dark Reading. Only a summary was available, so we have few details. Be careful with code you pull from unfamiliar repositories, even when they look established.",
+      "sources": [
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's all for today. Thanks for listening."
+    }
+  ]
+}
