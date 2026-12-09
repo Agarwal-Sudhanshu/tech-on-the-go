@@ -1,6 +1,145 @@
 {
   "episodes": [
     {
+      "date": "2026-12-09",
+      "title": "Microsoft Patches 1,300 Flaws; Fortra Revokes Cobalt Strike Keys",
+      "description": "Microsoft's December Patch Tuesday brings fixes for about 1,300 flaws, including two exploited zero-days. Fortra revokes all Cobalt Strike license keys after an AI-driven incident, and a supply chain attack hits eight ExtendThemes WordPress plugins. Also: a nine-year-old Linux kernel TCP bug, insecure MCP servers, Anthropic's new cryptography safeguards and a large GitHub infostealer campaign.",
+      "show_notes_html": "<p>Microsoft&#x27;s December Patch Tuesday brings fixes for about 1,300 flaws, including two exploited zero-days. Fortra revokes all Cobalt Strike license keys after an AI-driven incident, and a supply chain attack hits eight ExtendThemes WordPress plugins. Also: a nine-year-old Linux kernel TCP bug, insecure MCP servers, Anthropic&#x27;s new cryptography safeguards and a large GitHub infostealer campaign.</p><p>Stories covered:</p><ul><li>Microsoft&#x27;s December Patch Tuesday fixes about 1,300 flaws &mdash; Sources: <a href=\"https://isc.sans.edu/diary/rss/33588\">SANS Internet Storm Center</a>, <a href=\"https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419\">The Register Security</a>, <a href=\"https://www.techmeme.com/261208/p54#a261208p54\">Techmeme</a>, <a href=\"https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes\">Dark Reading</a>, <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/\">BleepingComputer</a>, <a href=\"https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/\">SecurityWeek</a></li><li>Fortra revokes all Cobalt Strike license keys after attack &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353\">The Register Security</a></li><li>ExtendThemes plugin attack creates rogue WordPress admins &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/\">BleepingComputer</a></li><li>Nine-year-old Linux kernel bug could hijack TCP traffic &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371\">The Register Security</a></li><li>Researchers find 100+ flaws in widely used MCP servers &mdash; Sources: <a href=\"https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem\">Dark Reading</a></li><li>Anthropic bars Claude from encryption-breaking research &mdash; Sources: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research\">The Verge</a>, <a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\">TechCrunch</a>, <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/\">BleepingComputer</a>, <a href=\"https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy\">The Next Web</a>, <a href=\"https://simonwillison.net/2026/Dec/8/anthropic/\">Simon Willison</a></li><li>Mops Stealer campaign floods GitHub with 3,500 fake repos &mdash; Sources: <a href=\"https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months\">Dark Reading</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Microsoft's December Patch Tuesday fixes about 1,300 flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33588"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261208/p54#a261208p54"
+            },
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+            },
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+            }
+          ]
+        },
+        {
+          "headline": "Fortra revokes all Cobalt Strike license keys after attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+            }
+          ]
+        },
+        {
+          "headline": "ExtendThemes plugin attack creates rogue WordPress admins",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+            }
+          ]
+        },
+        {
+          "headline": "Nine-year-old Linux kernel bug could hijack TCP traffic",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371"
+            }
+          ]
+        },
+        {
+          "headline": "Researchers find 100+ flaws in widely used MCP servers",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic bars Claude from encryption-breaking research",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+            },
+            {
+              "name": "Simon Willison",
+              "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+            }
+          ]
+        },
+        {
+          "headline": "Mops Stealer campaign floods GitHub with 3,500 fake repos",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "Patch Tuesday",
+        "Fortra",
+        "Cobalt Strike",
+        "WordPress",
+        "ExtendThemes",
+        "Linux kernel",
+        "MCP",
+        "Anthropic",
+        "Claude",
+        "cryptography",
+        "GitHub",
+        "infostealer",
+        "Security"
+      ],
+      "pub_date": "2026-12-09T05:31:17+05:30",
+      "mp3": "episodes/2026-12-09.mp3",
+      "bytes": 3473924,
+      "duration": 282.06,
+      "guid": "dba36f17-872f-56a3-8475-39c23f0d7bab"
+    },
+    {
       "date": "2026-12-08",
       "title": "Exchange zero-day, HashiCorp GitHub breach, TeamViewer flaw",
       "description": "Microsoft shares emergency mitigations for an exploited Exchange zero-day, and attackers steal release credentials from HashiCorp GitHub repositories. TeamViewer patches a maximum-severity flaw chain, and CrowdStrike details an AI-guided attack on Apereo CAS. Also: the NHN Cloud breach, the DoorDash data haul, and a new AI agent standards push.",
