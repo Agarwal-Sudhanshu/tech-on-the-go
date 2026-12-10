@@ -1,0 +1,130 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-11",
+  "title": "Cisco, Fortinet and Palo Alto flaws exploited; orjson unpatched",
+  "description": "Attackers are exploiting flaws in Cisco Secure Email Gateway, Fortinet FortiManager and Palo Alto Networks PAN-OS. Also covered: unpatched code execution flaws in the orjson Python library, an exposed server showing hundreds of compromised FortiGate firewalls, Claude Duet leaving research preview, and GitHub's final update on its May 2026 incident.",
+  "tags": [
+    "Cisco",
+    "Fortinet",
+    "FortiManager",
+    "FortiGate",
+    "Palo Alto Networks",
+    "PAN-OS",
+    "orjson",
+    "Python",
+    "GitHub",
+    "Nx Console",
+    "Anthropic",
+    "Claude Duet",
+    "ransomware",
+    "CISA",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "Cisco email gateway exploited",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are exploiting flaws in Cisco email gateways, Fortinet FortiManager and Palo Alto firewalls, and a popular Python library has unpatched code execution bugs. This is Tech On The Go with Sudhanshu, Thursday, the tenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Cisco Secure Email Gateway flaw under active attack",
+      "tag": "Security",
+      "text": "Cisco has warned that attackers are exploiting a flaw in its Secure Email Gateway that can give them root access without logging in. According to The Register, the bug sits in the anti-spam engine's email header parsing, and attackers hide code in S M T P headers. Any virtual or physical gateway running an anti-spam engine earlier than three point thirteen point three dash one eighteen is affected, whatever its configuration. Cisco says there is no workaround, but a patch exists and needs no restart. It also says attackers with root can hide evidence of the attack. Check the engine version on every gateway and update it.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Fortinet warns of exploited FortiManager flaw",
+      "tag": "Security",
+      "text": "Fortinet is warning that hackers are exploiting a critical authentication bypass in FortiManager and FortiAnalyzer. According to BleepingComputer, an unauthenticated attacker can run code through specially crafted H T T P or H T T P S requests. The flaw scores nine point six and affects versions seven point six point eight, eight point zero point one and eight point zero point two. Fixes are in seven point six point nine and eight point zero point three, or later. CISA has given federal agencies until the thirteenth of December. If you cannot upgrade, Fortinet suggests limiting administrative access to trusted addresses. Upgrade now and check for the indicator file Fortinet lists.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Palo Alto PAN-OS SAML flaw exploited in attacks",
+      "tag": "Security",
+      "text": "Palo Alto Networks says attackers are trying to exploit a flaw in the S A M L authentication feature of PAN O S. According to The Hacker News, an unauthenticated user can crash a firewall with a crafted S A M L response, or make unauthorized requests from the firewall to internal services. Repeated attempts force a reboot into maintenance mode. It affects PA-Series, VM-Series and Panorama with an active S A M L profile. Cloud NGFW is not affected. CISA wants federal agencies to patch by the twenty fourth of December. Find every device with an active S A M L profile and patch those first.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "orjson Python library has unpatched code execution flaws",
+      "tag": "Security",
+      "text": "Trail of Bits and OpenAI say orjson, a widely used J S O N library for Python, has unpatched flaws that can let attackers run their own code. According to The Hacker News, the bugs include memory overflows in the serializer and a cache weakness that can make an application misread a login token. The library was downloaded more than two hundred thirty million times last month. No fixed release exists, and the researchers say downgrading is not a workaround. They recommend moving to another J S O N library. Find out where orjson sits in your dependencies and plan the switch.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Exposed server reveals 238 hacked FortiGate firewalls",
+      "tag": "Breach",
+      "text": "An exposed ransomware staging server has revealed more than two hundred thirty compromised FortiGate firewalls across twenty seven countries. According to BleepingComputer, security firm SOCRadar found stolen firewall configurations, session cookies and credentials on the server. Attackers planted a backdoor admin account called forti cloud sync, and used automation stitches to restore it every day. SOCRadar could not say how the firewalls were first breached. The account names match earlier attacks on authentication bypass flaws that Fortinet patched in January twenty twenty five. Check your FortiGate devices for unknown admin accounts and for automation stitches you did not create.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic's Claude Duet agent exits research preview",
+      "tag": "AI",
+      "text": "Anthropic's Claude Duet agent is out of research preview. According to a Techmeme summary of the Claude announcement, it is available in more than one hundred fifty countries on the Pro, Max, Ultra and Team plans, with no waitlist. The summary gives no further detail. If your team is on one of those plans, you can try it today.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261210/p42#a261210p42"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitHub publishes final update on May 2026 incident",
+      "tag": "Dev",
+      "text": "GitHub has published its final review of the May incident in which an attacker copied internal repositories. According to GitHub, on the eighteenth of May a malicious version of the Nx Console extension for V S Code stole an employee's GitHub CLI token. The attacker copied about four thousand three hundred internal repositories. GitHub says no customer repositories were affected, though some internal ones held limited customer information such as names and business contacts. Affected enterprise customers were notified on the tenth of December. Confirm that Nx Console version eighteen point ninety five point zero was never installed, and rotate credentials on any machine that had it.",
+      "sources": [
+        {
+          "name": "GitHub Blog",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's all for today. Thanks for listening."
+    }
+  ]
+}
