@@ -1,6 +1,118 @@
 {
   "episodes": [
     {
+      "date": "2026-12-11",
+      "title": "Cisco, Fortinet and Palo Alto flaws exploited; orjson unpatched",
+      "description": "Attackers are exploiting flaws in Cisco Secure Email Gateway, Fortinet FortiManager and Palo Alto Networks PAN-OS. Also covered: unpatched code execution flaws in the orjson Python library, an exposed server showing hundreds of compromised FortiGate firewalls, Claude Duet leaving research preview, and GitHub's final update on its May 2026 incident.",
+      "show_notes_html": "<p>Attackers are exploiting flaws in Cisco Secure Email Gateway, Fortinet FortiManager and Palo Alto Networks PAN-OS. Also covered: unpatched code execution flaws in the orjson Python library, an exposed server showing hundreds of compromised FortiGate firewalls, Claude Duet leaving research preview, and GitHub&#x27;s final update on its May 2026 incident.</p><p>Stories covered:</p><ul><li>Cisco Secure Email Gateway flaw under active attack &mdash; Sources: <a href=\"https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861\">The Register Security</a>, <a href=\"https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html\">The Hacker News</a></li><li>Fortinet warns of exploited FortiManager flaw &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/\">BleepingComputer</a>, <a href=\"https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html\">The Hacker News</a></li><li>Palo Alto PAN-OS SAML flaw exploited in attacks &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html\">The Hacker News</a>, <a href=\"https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/\">BleepingComputer</a></li><li>orjson Python library has unpatched code execution flaws &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html\">The Hacker News</a></li><li>Exposed server reveals 238 hacked FortiGate firewalls &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/\">BleepingComputer</a></li><li>Anthropic&#x27;s Claude Duet agent exits research preview &mdash; Sources: <a href=\"https://www.techmeme.com/261210/p42#a261210p42\">Techmeme</a></li><li>GitHub publishes final update on May 2026 incident &mdash; Sources: <a href=\"https://blog.github.com/security/update-on-the-may-2026-github-security-incident/\">GitHub Blog</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Cisco Secure Email Gateway flaw under active attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+            }
+          ]
+        },
+        {
+          "headline": "Fortinet warns of exploited FortiManager flaw",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+            }
+          ]
+        },
+        {
+          "headline": "Palo Alto PAN-OS SAML flaw exploited in attacks",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+            }
+          ]
+        },
+        {
+          "headline": "orjson Python library has unpatched code execution flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+            }
+          ]
+        },
+        {
+          "headline": "Exposed server reveals 238 hacked FortiGate firewalls",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic's Claude Duet agent exits research preview",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261210/p42#a261210p42"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub publishes final update on May 2026 incident",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "GitHub Blog",
+              "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Cisco",
+        "Fortinet",
+        "FortiManager",
+        "FortiGate",
+        "Palo Alto Networks",
+        "PAN-OS",
+        "orjson",
+        "Python",
+        "GitHub",
+        "Nx Console",
+        "Anthropic",
+        "Claude Duet",
+        "ransomware",
+        "CISA",
+        "cybersecurity"
+      ],
+      "pub_date": "2026-12-11T05:23:06+05:30",
+      "mp3": "episodes/2026-12-11.mp3",
+      "bytes": 3536884,
+      "duration": 287.32,
+      "guid": "babcab4d-dc0d-50c8-9790-0b22d06c04b2"
+    },
+    {
       "date": "2026-12-10",
       "title": "NemesIIS IIS flaw under attack; HashiCorp suspends Terraform",
       "description": "A critical Microsoft IIS and .NET flaw called NemesIIS is under widespread attack, and HashiCorp has suspended HCP Terraform after a breach. Also: an Exchange zero-day without a permanent patch, a Windows Server hotpatch fix, the Latitude.sh breach, an open Chinese AI model that matches Claude Mythos 5 at hacking, and Claude's new Microsoft 365 write tools.",
