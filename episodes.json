@@ -1,6 +1,125 @@
 {
   "episodes": [
     {
+      "date": "2026-12-10",
+      "title": "NemesIIS IIS flaw under attack; HashiCorp suspends Terraform",
+      "description": "A critical Microsoft IIS and .NET flaw called NemesIIS is under widespread attack, and HashiCorp has suspended HCP Terraform after a breach. Also: an Exchange zero-day without a permanent patch, a Windows Server hotpatch fix, the Latitude.sh breach, an open Chinese AI model that matches Claude Mythos 5 at hacking, and Claude's new Microsoft 365 write tools.",
+      "show_notes_html": "<p>A critical Microsoft IIS and .NET flaw called NemesIIS is under widespread attack, and HashiCorp has suspended HCP Terraform after a breach. Also: an Exchange zero-day without a permanent patch, a Windows Server hotpatch fix, the Latitude.sh breach, an open Chinese AI model that matches Claude Mythos 5 at hacking, and Claude&#x27;s new Microsoft 365 write tools.</p><p>Stories covered:</p><ul><li>Critical NemesIIS flaw in IIS and .NET under mass attack &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704\">The Register Security</a>, <a href=\"https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation\">Dark Reading</a>, <a href=\"https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record\">The Record</a>, <a href=\"https://isc.sans.edu/diary/rss/33592\">SANS Internet Storm Center</a></li><li>Exchange zero-day still has no permanent patch &mdash; Sources: <a href=\"https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday\">The Next Web</a></li><li>HashiCorp suspends HCP Terraform after breach &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/\">BleepingComputer</a>, <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844\">Hacker News</a></li><li>Microsoft issues hotpatch to fix a failed hotpatch &mdash; Sources: <a href=\"https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494\">The Register Security</a></li><li>Latitude.sh breach led to customer server hacks &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/\">BleepingComputer</a></li><li>Open Chinese AI Kimi K3.1 Pro matches Mythos 5 at hacking &mdash; Sources: <a href=\"https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges\">The Next Web</a>, <a href=\"https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\">Hacker News</a></li><li>Claude&#x27;s Microsoft 365 write tools switched on &mdash; Sources: <a href=\"https://thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams\">The Next Web</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Critical NemesIIS flaw in IIS and .NET under mass attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+            },
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+            },
+            {
+              "name": "The Record",
+              "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+            },
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33592"
+            }
+          ]
+        },
+        {
+          "headline": "Exchange zero-day still has no permanent patch",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday"
+            }
+          ]
+        },
+        {
+          "headline": "HashiCorp suspends HCP Terraform after breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+            }
+          ]
+        },
+        {
+          "headline": "Microsoft issues hotpatch to fix a failed hotpatch",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
+            }
+          ]
+        },
+        {
+          "headline": "Latitude.sh breach led to customer server hacks",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+            }
+          ]
+        },
+        {
+          "headline": "Open Chinese AI Kimi K3.1 Pro matches Mythos 5 at hacking",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+            }
+          ]
+        },
+        {
+          "headline": "Claude's Microsoft 365 write tools switched on",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "NemesIIS",
+        "Microsoft",
+        "IIS",
+        ".NET",
+        "Exchange Server",
+        "HashiCorp",
+        "Terraform",
+        "Latitude.sh",
+        "Windows Server",
+        "Kimi K3.1 Pro",
+        "Claude",
+        "AI Security Institute",
+        "Patch Tuesday",
+        "cybersecurity"
+      ],
+      "pub_date": "2026-12-10T05:32:15+05:30",
+      "mp3": "episodes/2026-12-10.mp3",
+      "bytes": 3491437,
+      "duration": 283.51,
+      "guid": "32cd3c69-855c-5c82-b903-dec3aacb7544"
+    },
+    {
       "date": "2026-12-09",
       "title": "Microsoft Patches 1,300 Flaws; Fortra Revokes Cobalt Strike Keys",
       "description": "Microsoft's December Patch Tuesday brings fixes for about 1,300 flaws, including two exploited zero-days. Fortra revokes all Cobalt Strike license keys after an AI-driven incident, and a supply chain attack hits eight ExtendThemes WordPress plugins. Also: a nine-year-old Linux kernel TCP bug, insecure MCP servers, Anthropic's new cryptography safeguards and a large GitHub infostealer campaign.",
