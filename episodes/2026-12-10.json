@@ -1,0 +1,137 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-10",
+  "title": "NemesIIS IIS flaw under attack; HashiCorp suspends Terraform",
+  "description": "A critical Microsoft IIS and .NET flaw called NemesIIS is under widespread attack, and HashiCorp has suspended HCP Terraform after a breach. Also: an Exchange zero-day without a permanent patch, a Windows Server hotpatch fix, the Latitude.sh breach, an open Chinese AI model that matches Claude Mythos 5 at hacking, and Claude's new Microsoft 365 write tools.",
+  "tags": [
+    "NemesIIS",
+    "Microsoft",
+    "IIS",
+    ".NET",
+    "Exchange Server",
+    "HashiCorp",
+    "Terraform",
+    "Latitude.sh",
+    "Windows Server",
+    "Kimi K3.1 Pro",
+    "Claude",
+    "AI Security Institute",
+    "Patch Tuesday",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "NemesIIS flaw under attack",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A critical Microsoft web server flaw is under mass attack, HashiCorp has suspended its Terraform cloud, and an open Chinese A I model matches a top rival at hacking. This is Tech On The Go with Sudhanshu, for Wednesday, the ninth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Critical NemesIIS flaw in IIS and .NET under mass attack",
+      "tag": "Security",
+      "text": "Attackers are exploiting a critical Microsoft flaw nicknamed NemesIIS within hours of its disclosure. It affects I I S and the dot net framework, and needs no login. According to watchTowr, one crafted web request is enough. According to Huntress, it has seen about sixteen hundred compromised I I S servers across about fourteen hundred organizations. Activity includes web shells, cryptominers, and searches for A W S keys. CISA and Britain's N C S C both warned of attacks. The N C S C says patching alone will not remove attackers already inside. Patch your I I S servers now, restart them, and check for signs of compromise.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+        },
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33592"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Exchange zero-day still has no permanent patch",
+      "tag": "Security",
+      "text": "Separately, an Exchange Server zero-day under attack since Sunday still has no permanent patch, according to The Next Web. It affects Exchange Server Subscription Edition. A crafted email opened in Outlook on the web can run an attacker's script in the user's session. Microsoft's emergency mitigation breaks some features, such as printing calendars. Exchange Online is not affected. The same report says a critical Azure API Management flaw under attack cannot be patched by customers, who must rotate credentials and secrets stored in the service. Apply the Exchange mitigation now, and rotate your Azure API Management secrets.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "HashiCorp suspends HCP Terraform after breach",
+      "tag": "Breach",
+      "text": "HashiCorp has suspended its HCP Terraform cloud services after attackers gained unauthorized access, according to BleepingComputer. The company has not said when it happened, whether customer data was accessed, or how many customers are affected. Self-managed and on-premises deployments are not affected. Earlier this week, researchers at Aikido said attackers stole credentials from at least six HashiCorp repositories. HashiCorp says it found no evidence that its signing key was stolen. If you use Terraform, review your logs, pin dependencies with lock files, and hold off on automated upgrades.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Microsoft issues hotpatch to fix a failed hotpatch",
+      "tag": "Security",
+      "text": "Microsoft released an emergency Windows Server hotpatch on Tuesday, because its regular hotpatch that day failed to apply a security fix on some systems, according to The Register. The fix covers a remote code execution flaw in Windows cryptographic services. Exploitation requires administrative access inside a virtual machine. The affected servers had an out-of-band update from October installed. The new hotpatch applies to Windows Server 2025 Datacenter Azure Edition. If you run hotpatch-enabled Windows Server 2025 with that October update, confirm the new hotpatch is installed.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Latitude.sh breach led to customer server hacks",
+      "tag": "Breach",
+      "text": "Cloud provider Latitude.sh, owned by Megaport, says an attacker accessed a back-office database containing customer data, according to BleepingComputer. Of about thirteen thousand customer servers examined, twenty showed unauthorized access, and five were compromised. About three thousand more are still being analysed. Latitude reset all user authentication keys and credentials as a precaution. If you host servers there, change root passwords, check S S H keys for rogue additions, and rotate any secrets stored on the servers.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Open Chinese AI Kimi K3.1 Pro matches Mythos 5 at hacking",
+      "tag": "AI",
+      "text": "The UK's AI Security Institute says an open-weight Chinese model now attacks simulated networks as well as Anthropic's Claude Mythos 5. The model is Moonshot AI's Kimi K3.1 Pro, and the institute calls it the first openly available model at that level. Kimi refused none of the hacking tasks. It completed one small network end to end in three of ten attempts, against two for Mythos. Neither cracked the hardest range. The institute notes that once weights are published, a model cannot be recalled, so assume this capability is now available to anyone.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Claude's Microsoft 365 write tools switched on",
+      "tag": "AI",
+      "text": "Anthropic is turning on Claude's Microsoft 365 write tools for many Team and Enterprise customers, according to The Next Web. The tools send email, manage calendar events, and post Teams messages. They switch to Always ask, so each action still needs a person's approval. Blocked tools stay blocked, but tools set to Always allow can act without asking. Emails Claude sends carry an A I agent header. Admins using Claude with Microsoft 365 should review the tools in settings and block any they want off.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
