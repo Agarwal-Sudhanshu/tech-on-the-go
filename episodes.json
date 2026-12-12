@@ -1,6 +1,138 @@
 {
   "episodes": [
     {
+      "date": "2026-12-12",
+      "title": "Microsoft IIS and ASP.NET flaws exploited; Vite bug; GPT-6.3 Astra",
+      "description": "Attackers are exploiting two critical Microsoft flaws in ASP.NET and IIS, and a Vite flaw is being used to deploy Havoc. OpenAI launches GPT-6.3 Astra, Cloudflare explains the post-quantum certificate deadlines, and GitLab adds hidden agent instructions. Also: the Ryanair payment provider breach and Claude Managed Agents on Amazon Bedrock.",
+      "show_notes_html": "<p>Attackers are exploiting two critical Microsoft flaws in ASP.NET and IIS, and a Vite flaw is being used to deploy Havoc. OpenAI launches GPT-6.3 Astra, Cloudflare explains the post-quantum certificate deadlines, and GitLab adds hidden agent instructions. Also: the Ryanair payment provider breach and Claude Managed Agents on Amazon Bedrock.</p><p>Stories covered:</p><ul><li>Microsoft: ASP.NET and IIS flaws under active attack &mdash; Sources: <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/\">Microsoft Security Blog</a>, <a href=\"https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222\">The Register Security</a>, <a href=\"https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys\">Dark Reading</a>, <a href=\"https://isc.sans.edu/diary/rss/33616\">SANS Internet Storm Center</a></li><li>Critical Vite flaw used to deploy Havoc malware &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\">The Hacker News</a></li><li>OpenAI launches GPT-6.3 Astra &mdash; Sources: <a href=\"https://openai.com/index/introducing-gpt-6-3-astra\">OpenAI</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\">The Verge</a>, <a href=\"https://www.techmeme.com/261211/p29#a261211p29\">Techmeme</a>, <a href=\"https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits\">The Next Web</a>, <a href=\"https://www.techmeme.com/261211/p23#a261211p23\">Techmeme</a>, <a href=\"https://www.techmeme.com/261211/p28#a261211p28\">Techmeme</a></li><li>Cloudflare on post-quantum certificate deadlines &mdash; Sources: <a href=\"https://blog.cloudflare.com/pq-your-domain/\">Cloudflare Blog</a></li><li>GitLab adds hidden instructions for AI agents &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189\">The Register Security</a></li><li>Ryanair passenger data exposed in payment provider breach &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/\">BleepingComputer</a></li><li>Claude Managed Agents arrive on Amazon Bedrock in preview &mdash; Sources: <a href=\"https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/\">AWS Machine Learning Blog</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Microsoft: ASP.NET and IIS flaws under active attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Microsoft Security Blog",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+            },
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+            },
+            {
+              "name": "SANS Internet Storm Center",
+              "url": "https://isc.sans.edu/diary/rss/33616"
+            }
+          ]
+        },
+        {
+          "headline": "Critical Vite flaw used to deploy Havoc malware",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI launches GPT-6.3 Astra",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261211/p29#a261211p29"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261211/p23#a261211p23"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261211/p28#a261211p28"
+            }
+          ]
+        },
+        {
+          "headline": "Cloudflare on post-quantum certificate deadlines",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/pq-your-domain/"
+            }
+          ]
+        },
+        {
+          "headline": "GitLab adds hidden instructions for AI agents",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
+            }
+          ]
+        },
+        {
+          "headline": "Ryanair passenger data exposed in payment provider breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+            }
+          ]
+        },
+        {
+          "headline": "Claude Managed Agents arrive on Amazon Bedrock in preview",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "AWS Machine Learning Blog",
+              "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "IIS",
+        "ASP.NET",
+        "NemesIIS",
+        "Vite",
+        "Havoc",
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Cloudflare",
+        "post-quantum",
+        "GitLab",
+        "Ryanair",
+        "Amazon Bedrock",
+        "Claude",
+        "security"
+      ],
+      "pub_date": "2026-12-12T05:42:18+05:30",
+      "mp3": "episodes/2026-12-12.mp3",
+      "bytes": 3563523,
+      "duration": 289.53,
+      "guid": "c4b39ac6-ab1e-54a4-89a6-72413c2575fc"
+    },
+    {
       "date": "2026-12-11",
       "title": "Cisco, Fortinet and Palo Alto flaws exploited; orjson unpatched",
       "description": "Attackers are exploiting flaws in Cisco Secure Email Gateway, Fortinet FortiManager and Palo Alto Networks PAN-OS. Also covered: unpatched code execution flaws in the orjson Python library, an exposed server showing hundreds of compromised FortiGate firewalls, Claude Duet leaving research preview, and GitHub's final update on its May 2026 incident.",
