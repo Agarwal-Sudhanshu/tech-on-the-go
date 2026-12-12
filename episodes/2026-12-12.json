@@ -1,0 +1,150 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-12",
+  "title": "Microsoft IIS and ASP.NET flaws exploited; Vite bug; GPT-6.3 Astra",
+  "description": "Attackers are exploiting two critical Microsoft flaws in ASP.NET and IIS, and a Vite flaw is being used to deploy Havoc. OpenAI launches GPT-6.3 Astra, Cloudflare explains the post-quantum certificate deadlines, and GitLab adds hidden agent instructions. Also: the Ryanair payment provider breach and Claude Managed Agents on Amazon Bedrock.",
+  "tags": [
+    "Microsoft",
+    "IIS",
+    "ASP.NET",
+    "NemesIIS",
+    "Vite",
+    "Havoc",
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "Cloudflare",
+    "post-quantum",
+    "GitLab",
+    "Ryanair",
+    "Amazon Bedrock",
+    "Claude",
+    "security"
+  ],
+  "thumbnail_text": "NemesIIS IIS Flaws Exploited",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are exploiting two critical Microsoft flaws in A S P dot NET and I I S, a Vite bug is delivering Havoc malware, and OpenAI has launched GPT six point three Astra. This is Tech On The Go with Sudhanshu, for Friday, the eleventh of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Microsoft: ASP.NET and IIS flaws under active attack",
+      "tag": "Security",
+      "text": "Microsoft is tracking active attacks on two critical flaws, one in A S P dot NET and one in I I S. The A S P dot NET flaw, nicknamed Nemesis, was patched on the eighth of December. The I I S flaw was fixed in an out-of-band update on the tenth of December. According to Dark Reading, Nemesis has been used in several thousand attacks. Microsoft says an automated attack framework called ARTEX appeared in many of them. A reboot is required after patching, because restarting I I S is not enough. Patch internet-facing servers first, reboot them, and replace machine keys if you suspect compromise.",
+      "sources": [
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+        },
+        {
+          "name": "SANS Internet Storm Center",
+          "url": "https://isc.sans.edu/diary/rss/33616"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Critical Vite flaw used to deploy Havoc malware",
+      "tag": "Security",
+      "text": "Attackers are exploiting a critical flaw in Vite, the frontend build tool, to install the Havoc command and control framework. According to The Hacker News, citing Palo Alto Networks Unit 42, the bug scores nine point one and was fixed last month. Attackers target exposed Vite development servers and run commands on them. They then download a Rust loader that hides its shellcode inside a fake battery data file. The activity has not been linked to any known group. Update Vite, and check whether any development servers are reachable from the internet.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI launches GPT-6.3 Astra",
+      "tag": "AI",
+      "text": "OpenAI has launched GPT six point three Astra, its new flagship model. For the first time, it processes audio and video directly, instead of relying on transcripts and still frames. According to VentureBeat, A P I prices match the previous version, at eight dollars per million input tokens and forty dollars per million output tokens. OpenAI says serving speeds are up twenty-five percent. Artificial Analysis ranks it second on its index, one point behind Claude Fable five point two. The Next Web notes the system card puts it at OpenAI's Critical cyber threshold. If you use the A P I, you can test it against your current model at the same rates.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261211/p29#a261211p29"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261211/p23#a261211p23"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261211/p28#a261211p28"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Cloudflare on post-quantum certificate deadlines",
+      "tag": "Dev",
+      "text": "Cloudflare has published guidance on moving to post-quantum cryptography, as browser deadlines approach. On the second of December, the US government urged organizations to upgrade, after newly disclosed weaknesses in classical cryptography. Windows will distrust certificates chained to P two fifty-six C A keys on the twenty-third of February, and Chrome will reject them on the fifteenth of March. Cloudflare says it will reissue its managed certificates by the fifteenth of January. If you upload your own certificate to Cloudflare, you may need to replace it by the twenty-third of February. Check your certificate inventory for those uploaded certificates.",
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/pq-your-domain/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitLab adds hidden instructions for AI agents",
+      "tag": "Security",
+      "text": "GitLab is adding hidden text to issues that tells AI agents what to do. According to The Register, every issue in GitLab nineteen point two and later directs agents to read certain files and to use GitLab's command line tool. Three French developers found it after their coding agent flagged the text as suspicious. A GitLab engineering manager has since softened the wording. But the prompt remains, and there is still no instance-wide opt-out. The report also describes an Nginx workaround that strips the text. If you connect AI agents to a self-hosted GitLab, treat issue content as untrusted input.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Ryanair passenger data exposed in payment provider breach",
+      "tag": "Breach",
+      "text": "Ryanair says a breach at its payment provider, APEXX, exposed the personal data of about five hundred thousand passengers. According to BleepingComputer, an unauthorized party accessed APEXX's database on or around the third of December. The data includes names, contact details, and booking references. Ryanair says no payment information was taken and its own systems were not affected. It has paused payments through APEXX and limited some online booking changes. APEXX says the incident is contained. The exposure came through a supplier, so review which third-party providers hold your customers' data.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Claude Managed Agents arrive on Amazon Bedrock in preview",
+      "tag": "AI",
+      "text": "AWS has announced a preview of Claude Managed Agents for Amazon Bedrock. According to the AWS Machine Learning Blog, AWS runs the agent loop and keeps session state as a managed service. Tools run in an environment you control, access is governed by I A M, and usage is billed through your AWS account. You can steer or interrupt an agent while it runs. Teams building agents on Bedrock can skip writing their own loop and sandbox code, though this is still a preview.",
+      "sources": [
+        {
+          "name": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening."
+    }
+  ]
+}
