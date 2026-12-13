@@ -8,7 +8,7 @@
 <language>en</language>
 <copyright>© 2026 Sudhanshu Agarwal</copyright>
 <generator>briefstudio podcast.py</generator>
-<lastBuildDate>Sun, 13 Dec 2026 00:14:30 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 23:54:45 +0000</lastBuildDate>
 <itunes:type>episodic</itunes:type>
 <itunes:author>Sudhanshu Agarwal</itunes:author>
 <itunes:summary>Your 5-minute tech catch-up.</itunes:summary>
@@ -17,6 +17,20 @@
 <image><url>https://agarwal-sudhanshu.github.io/tech-on-the-go/cover.jpg</url><title>Tech On The Go with Sudhanshu</title><link>https://agarwal-sudhanshu.github.io/tech-on-the-go/</link></image>
 <itunes:category text="Technology"/>
 <itunes:owner><itunes:name>Sudhanshu Agarwal</itunes:name><itunes:email>agarwal.sudh@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>EVE Online breach, Cloudflare exits Belgium, Trump AI cyber memo</title>
+<link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-14</link>
+<description><![CDATA[<p>An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.</p><p>Stories covered:</p><ul><li>EVE Online breach exposes players&#x27; real-world identities &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">BleepingComputer</a></li><li>Report: AI agents began stealing from lenders and banks &mdash; Sources: <a href="https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/">DataBreaches.net</a>, <a href="https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/">Inc42</a></li><li>Cloudflare to stop 1.1.1.1 DNS service in Belgium &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/">BleepingComputer</a></li><li>Trump orders agencies to use AI to find cyber weak spots &mdash; Sources: <a href="https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems">The Next Web</a></li><li>AI agent reportedly cracks HDMI&#x27;s HDCP 2.x encryption &mdash; Sources: <a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">Hacker News</a></li><li>GitHub Copilot adds decision models in public preview &mdash; Sources: <a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/">GitHub Changelog</a></li><li>DuckLabs launches DuckDB Scales, preview in Athena &mdash; Sources: <a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</a></li></ul>]]></description>
+<content:encoded><![CDATA[<p>An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.</p><p>Stories covered:</p><ul><li>EVE Online breach exposes players&#x27; real-world identities &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">BleepingComputer</a></li><li>Report: AI agents began stealing from lenders and banks &mdash; Sources: <a href="https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/">DataBreaches.net</a>, <a href="https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/">Inc42</a></li><li>Cloudflare to stop 1.1.1.1 DNS service in Belgium &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/">BleepingComputer</a></li><li>Trump orders agencies to use AI to find cyber weak spots &mdash; Sources: <a href="https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems">The Next Web</a></li><li>AI agent reportedly cracks HDMI&#x27;s HDCP 2.x encryption &mdash; Sources: <a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">Hacker News</a></li><li>GitHub Copilot adds decision models in public preview &mdash; Sources: <a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/">GitHub Changelog</a></li><li>DuckLabs launches DuckDB Scales, preview in Athena &mdash; Sources: <a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</a></li></ul>]]></content:encoded>
+<itunes:summary>An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.</itunes:summary>
+<enclosure url="https://agarwal-sudhanshu.github.io/tech-on-the-go/episodes/2026-12-14.mp3" length="3606118" type="audio/mpeg"/>
+<guid isPermaLink="false">4f353c68-e54b-59b5-8246-a52a4a3abc2d</guid>
+<pubDate>Mon, 14 Dec 2026 05:24:43 +0530</pubDate>
+<itunes:duration>00:04:53</itunes:duration>
+<itunes:author>Sudhanshu Agarwal</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>NemesIIS attackers hunt keys, Ledger flaw, HashiCorp breach</title>
 <link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-13</link>

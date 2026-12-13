@@ -1,6 +1,109 @@
 {
   "episodes": [
     {
+      "date": "2026-12-14",
+      "title": "EVE Online breach, Cloudflare exits Belgium, Trump AI cyber memo",
+      "description": "An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.",
+      "show_notes_html": "<p>An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.</p><p>Stories covered:</p><ul><li>EVE Online breach exposes players&#x27; real-world identities &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/\">BleepingComputer</a></li><li>Report: AI agents began stealing from lenders and banks &mdash; Sources: <a href=\"https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/\">DataBreaches.net</a>, <a href=\"https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/\">Inc42</a></li><li>Cloudflare to stop 1.1.1.1 DNS service in Belgium &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/\">BleepingComputer</a></li><li>Trump orders agencies to use AI to find cyber weak spots &mdash; Sources: <a href=\"https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems\">The Next Web</a></li><li>AI agent reportedly cracks HDMI&#x27;s HDCP 2.x encryption &mdash; Sources: <a href=\"https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\">Hacker News</a></li><li>GitHub Copilot adds decision models in public preview &mdash; Sources: <a href=\"https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/\">GitHub Changelog</a></li><li>DuckLabs launches DuckDB Scales, preview in Athena &mdash; Sources: <a href=\"https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global\">InfoQ</a></li></ul>",
+      "stories": [
+        {
+          "headline": "EVE Online breach exposes players' real-world identities",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+            }
+          ]
+        },
+        {
+          "headline": "Report: AI agents began stealing from lenders and banks",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "DataBreaches.net",
+              "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/"
+            },
+            {
+              "name": "Inc42",
+              "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/"
+            }
+          ]
+        },
+        {
+          "headline": "Cloudflare to stop 1.1.1.1 DNS service in Belgium",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+            }
+          ]
+        },
+        {
+          "headline": "Trump orders agencies to use AI to find cyber weak spots",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+            }
+          ]
+        },
+        {
+          "headline": "AI agent reportedly cracks HDMI's HDCP 2.x encryption",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Copilot adds decision models in public preview",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+            }
+          ]
+        },
+        {
+          "headline": "DuckLabs launches DuckDB Scales, preview in Athena",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "InfoQ",
+              "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "EVE Online",
+        "data breach",
+        "Cloudflare",
+        "1.1.1.1",
+        "DNS",
+        "Belgium",
+        "NSPM-19",
+        "AI security",
+        "GitHub Copilot",
+        "DuckDB",
+        "Amazon Athena",
+        "HDCP",
+        "cybersecurity",
+        "AI agents"
+      ],
+      "pub_date": "2026-12-14T05:24:43+05:30",
+      "mp3": "episodes/2026-12-14.mp3",
+      "bytes": 3606118,
+      "duration": 293.07,
+      "guid": "4f353c68-e54b-59b5-8246-a52a4a3abc2d"
+    },
+    {
       "date": "2026-12-13",
       "title": "NemesIIS attackers hunt keys, Ledger flaw, HashiCorp breach",
       "description": "Attackers using the ARTEX AI framework hunt for secrets on servers hit through the NemesIIS flaw. Ledger tells some Taproot users to move funds, and HashiCorp confirms customers were affected by its HCP Terraform breach. Also: the ShadowWraith backdoor, India's SIM binding rules, video games as AI attack traps, and Discord's Rust client.",
