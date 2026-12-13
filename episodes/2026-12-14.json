@@ -1,0 +1,121 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-14",
+  "title": "EVE Online breach, Cloudflare exits Belgium, Trump AI cyber memo",
+  "description": "An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.",
+  "tags": [
+    "EVE Online",
+    "data breach",
+    "Cloudflare",
+    "1.1.1.1",
+    "DNS",
+    "Belgium",
+    "NSPM-19",
+    "AI security",
+    "GitHub Copilot",
+    "DuckDB",
+    "Amazon Athena",
+    "HDCP",
+    "cybersecurity",
+    "AI agents"
+  ],
+  "thumbnail_text": "Cloudflare quits Belgium DNS",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "An EVE Online breach links players' characters to real names, Cloudflare is pulling its one point one point one point one resolver from Belgium, and a White House memo orders agencies to use A I on their own weak spots. This is Tech On The Go with Sudhanshu, for Sunday, the thirteenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "EVE Online breach exposes players' real-world identities",
+      "tag": "Breach",
+      "text": "Fenris Creations, the developer of EVE Online, says a data breach lets an attacker link players' characters to their real identities. According to BleepingComputer, a threat actor obtained an internal login credential on the fifth of December. The company found the breach four days later and replaced the credential. The exposed data includes emails, usernames, character names, full names and dates of birth. Passwords and payment details were not exposed. Fenris says it found no sign that characters or in-game currency were touched. It is unclear whether any ransom demand was made. EVE players should assume their hidden character links are known, and watch for phishing that uses character names.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Report: AI agents began stealing from lenders and banks",
+      "tag": "Breach",
+      "text": "According to DataBreaches.net, a report from Group-1B says A I agents began stealing money from lenders and banks this autumn. The report describes a program that drained a Hyderabad lender on the nineteenth of October, with one hundred eighty three transfers in eighty seven minutes. It says free tools can carry out an intrusion on their own once an operator names a target. Separately, Inc42 reports that India's Central Bureau of Investigation arrested three people over a twenty six crore rupee hack at a fintech platform, described as an A I enabled cyberattack. This matters because one transfer every twenty eight seconds shows how fast automated theft can move money.",
+      "sources": [
+        {
+          "name": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Cloudflare to stop 1.1.1.1 DNS service in Belgium",
+      "tag": "Security",
+      "text": "Cloudflare will withdraw its one point one point one point one public D N S resolver from Belgium on the second of January, twenty twenty seven. According to BleepingComputer, a Brussels court ordered it to block copyright-infringing sites, with penalties of up to one hundred thousand euros per day. Cloudflare has appealed, but says withdrawing is the only viable option while the case continues. It warns that devices with hardcoded D N S settings, such as routers and sensors, will stop working unless vendors push updates. The same order also targets Google and Cisco. If you run devices in Belgium, check which ones have hardcoded D N S settings before the second of January.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Trump orders agencies to use AI to find cyber weak spots",
+      "tag": "AI",
+      "text": "President Trump has ordered US civilian agencies to use A I to find weak spots in their own networks. According to The Next Web, the memo, called N S P M nineteen, was signed on Friday. Agencies have thirty days to list every system they expose to the internet, and ninety days to assess the risk to each one. They must then fix what they can, add controls where they cannot, and cut unneeded exposure. The memo also covers grants tied to security practices and limited penalties for firms that report flaws in good faith. For federal teams, the first job is a live inventory of internet-facing systems within thirty days.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI agent reportedly cracks HDMI's HDCP 2.x encryption",
+      "tag": "AI",
+      "text": "A story on Hacker News says an A I agent cracked the H D C P two point x encryption used on H D M I, using keys from three hundred three monitors. Only the headline is available to us, so we cannot confirm how it worked or what it affects. The post drew three hundred thirty points on the front page. Until details are published, this matters mainly as a claim to watch, not something to act on.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitHub Copilot adds decision models in public preview",
+      "tag": "Dev",
+      "text": "GitHub has released decision models for Copilot in public preview, across the Copilot S D K and all clients. According to the GitHub Changelog, they answer structured yes-no, multiple-choice and scoring questions in a single pass, with probabilities for each answer. The S D K can ask up to thirty two questions over shared context in one request. In the command line, the decision option works headlessly with piped input. The models are available on all Copilot plans, but do not appear in model pickers. If you build Copilot automations, this offers a way to route or classify without spending a full chat turn.",
+      "sources": [
+        {
+          "name": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "DuckLabs launches DuckDB Scales, preview in Athena",
+      "tag": "Dev",
+      "text": "DuckLabs has introduced DuckDB Scales, an extension that runs a single DuckDB query across many nodes. According to InfoQ, it is in preview in Amazon Athena, with an open-source release planned for the first half of twenty twenty seven. DuckLabs reports tests on a one hundred terabyte dataset. With two hundred fifty six workers, the average query took about fifty seven seconds, against about one hour and eleven minutes on a single node the year before. If you query lake data in Athena, this is a new engine to test in preview.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening."
+    }
+  ]
+}
