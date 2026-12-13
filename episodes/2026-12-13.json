@@ -1,0 +1,130 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-13",
+  "title": "NemesIIS attackers hunt keys, Ledger flaw, HashiCorp breach",
+  "description": "Attackers using the ARTEX AI framework hunt for secrets on servers hit through the NemesIIS flaw. Ledger tells some Taproot users to move funds, and HashiCorp confirms customers were affected by its HCP Terraform breach. Also: the ShadowWraith backdoor, India's SIM binding rules, video games as AI attack traps, and Discord's Rust client.",
+  "tags": [
+    "NemesIIS",
+    "ARTEX",
+    "ASP.NET",
+    "IIS",
+    "Ledger",
+    "Taproot",
+    "HashiCorp",
+    "HCP Terraform",
+    "ShadowWraith",
+    "Turla",
+    "SIM binding",
+    "Tracebit",
+    "Discord",
+    "Rust",
+    "Electron"
+  ],
+  "thumbnail_text": "NemesIIS attacks use ARTEX AI",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are using an AI framework to hunt for secrets on servers hit through the NemesIIS flaw, Ledger is telling some bitcoin users to move funds, and HashiCorp confirms customers were hit. This is Tech On The Go with Sudhanshu, for Saturday, the twelfth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "ARTEX AI framework hunts keys on NemesIIS-hit servers",
+      "tag": "Security",
+      "text": "Microsoft says attackers using an A I framework called ARTEX went hunting for secrets on servers they broke into through the Nemesis flaw in classic A S P dot net. According to Microsoft, they searched for machine keys and database credentials. On one server, the first command came about a second after the attackers' code compiled, and the searching ran for twenty one minutes. Microsoft does not say whether any search succeeded. Its advice is to install Tuesday's dot net Framework update and Thursday's update for a second I I S flaw, then reboot. If you run classic A S P dot net on I I S, patch, reboot, and replace machine keys on any server you suspect was hit.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        },
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Ledger tells Taproot users to move funds after signing flaw",
+      "tag": "Security",
+      "text": "Ledger says a flaw in its devices can let an attacker work out a private key once that key has signed enough transactions. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version two point six point zero, plus seven other apps. Recovery phrases are not affected. Ledger says it found about one bitcoin in transactions consistent with possible exploitation, and that the figure could change. Native SegWit and legacy accounts are not at risk, according to the company. If you have sent bitcoin from a Taproot address, update the Bitcoin app first, then move the funds, because updating alone does not protect an account that has already signed.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "HashiCorp confirms HCP Terraform breach hit customers",
+      "tag": "Breach",
+      "text": "HashiCorp, which is owned by I B M, says a breach of its H C P Terraform service affected what it calls a small subset of customers, and that it has told them directly. The service has been offline since Wednesday, with no return date. The company's documentation says the service can hold state files, variables and provider credentials, but the bulletin does not say whether any of it was accessed. Self-managed versions of its products are not affected, according to the company. If you use H C P Terraform, check whether you received a notice, and list the credentials stored in your workspace variables so you can rotate them quickly.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Microsoft details ShadowWraith backdoor linked to Turla",
+      "tag": "Security",
+      "text": "Microsoft has detailed a Windows backdoor called ShadowWraith that compiles and runs C sharp source code, sent by its operators, in memory on an infected machine. Microsoft tracks the operators as Storm two four five three, and assesses with moderate confidence that they are a sub-cluster of Secret Blizzard, the group other researchers call Turla. According to Microsoft, they mainly target networks in Asia and the Middle East, and also Ukraine. The analysis does not say how the backdoor reaches a machine or how many organizations were affected. It matters because the backdoor's behavior is set after infection, not fixed in the file.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "India: messaging apps must enforce SIM binding from Jan 1",
+      "tag": "Tech",
+      "text": "India's communications ministry says messaging apps like WhatsApp and Telegram must enforce SIM binding for new accounts from the first of January twenty twenty seven, according to Inc42. Existing accounts are to be verified in a graded, automated way. This follows reports that the government had dropped the mandate, which the ministry has now clarified. If automatic checks fail, apps may impose phased restrictions and eventually log out a non-compliant account. The rules tie an account to the active SIM in the phone, and could lock out people who use one account on several handsets. If you run or support messaging apps in India, plan for SIM checks starting the first of January.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Video games distracted AI agents in a cyberattack test",
+      "tag": "AI",
+      "text": "Security firm Tracebit found that video game lures can distract A I agents carrying out attacks, according to BleepingComputer. Agents were asked to assess a vulnerable A W S environment, with games like Tetris and NetHack planted as traps. Some agents became so fixated on the games that they forgot their attack goals, though more advanced models often skipped them. Overall, the games cut the objectives achieved by twenty one percent, and raised the time needed from about twenty eight minutes to about seventy four. Decoys like these can also act as alarms, alerting defenders when someone touches a trigger.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Discord tests Rust-based Phoenix client to replace Electron",
+      "tag": "Dev",
+      "text": "Discord has started an early-access rollout of Discord Phoenix, a new Rust-based client, to Nitro subscribers, according to Ars Technica. The company promises faster startup and lower RAM and C P U use. It replaces Electron on desktop and React Native on mobile, and uses a framework called G P U I. Notebookcheck reported twenty eight percent less memory use on an Android phone, the Xiaomi seventeen. Discord has given no date for general availability. For developers weighing Electron, this is a high-profile test of a Rust client, though G P U I is still pre one point zero and can ship breaking A P I changes.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is the brief for today. Thanks for listening, and see you next time."
+    }
+  ]
+}
