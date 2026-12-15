@@ -1,0 +1,122 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-16",
+  "title": "Trend Micro breach, iOS hotd0g zero-day, Hostile Harbor phishing",
+  "description": "Trend Micro confirms a breach through the NemesIIS flaw in Microsoft IIS, a researcher publishes an iOS zero-day called hotd0g, and the Hostile Harbor phishing kit takes over Microsoft 365 accounts. Also: a supply chain attack on Bex, OpenAI's AI-assisted NGINX exploit research, the DEUTZ SerDia update hijack, and Gemini's free computer use.",
+  "tags": [
+    "Trend Micro",
+    "NemesIIS",
+    "Microsoft IIS",
+    "iOS",
+    "zero-day",
+    "hotd0g",
+    "Microsoft 365",
+    "phishing",
+    "supply chain attack",
+    "GitHub Actions",
+    "OpenAI",
+    "NGINX",
+    "DEUTZ",
+    "Gemini",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "Trend Micro Breached via IIS",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Trend Micro has confirmed a breach through the Nemesis flaw in Microsoft I I S, an iPhone zero-day called hotdog is now public, and a phishing kit is taking over Microsoft 365 accounts in seconds. This is Tech On The Go with Sudhanshu, for Tuesday, the fifteenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Trend Micro confirms breach via NemesIIS flaw",
+      "tag": "Breach",
+      "text": "Trend Micro has confirmed a data breach after attackers exploited the Nemesis flaw in Microsoft I I S. According to BleepingComputer, they stole partner portal data from one server in Japan, including names, email addresses and login passwords. Trend Micro says it reset the affected passwords and has seen no unauthorized logins. It has not said how many customers were hit, or how the passwords were stored. Microsoft patched the flaw on the eighth of December, and attacks began within hours. If you use the Trend Micro partner portal, change any reused passwords and watch for phishing that impersonates Trend Micro.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Researcher publishes hotd0g iOS zero-day",
+      "tag": "Security",
+      "text": "A researcher has published an iPhone and iPad zero-day called hotdog. According to CyberInsider, it lets a malicious app read and change data that belongs to other apps. The researcher says it works on iOS twenty seven point three release candidate, and that Apple was told in July. Hacker News reports the researcher released it after getting no response from Apple. The sources mention no fix, so mobile device teams should watch for an Apple update.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261215/p38#a261215p38"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/lostfnm/hotd0g"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Hostile Harbor kit hijacks 2,800 Microsoft 365 accounts",
+      "tag": "Security",
+      "text": "A phishing kit called Hostile Harbor has taken over more than two thousand eight hundred Microsoft 365 accounts across about two hundred sixty five organizations, according to BleepingComputer. Researchers at Huntress say it relays logins, then registers an attacker-controlled authenticator called no device. That keeps access even after a password reset. One follow-on sign-in came just eighteen seconds after the first. Huntress recommends phishing-resistant multi-factor authentication, such as security keys and passkeys. Check your tenant for unexpected authenticator registrations.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Bex repository attack leaks secrets in GitHub logs",
+      "tag": "Security",
+      "text": "Attackers abused the repository of the open source Bex deployment platform to leak secrets through public build logs, according to The Hacker News. Researchers at Socket and StepSecurity say malicious commits went straight to the main branch with no review, over nearly two and a half hours. The changes printed production credentials and Kubernetes secrets into public GitHub Actions logs. StepSecurity says the third stage probably failed. Socket says any secret reachable by an affected workflow should be treated as exposed, so search your C I logs for E X F I L B sixty four.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI: AI made a hard NGINX flaw reliably exploitable",
+      "tag": "AI",
+      "text": "OpenAI says an AI model can make some hard-to-exploit flaws reliably exploitable. In its tests against an NGINX H T T P two vulnerability, G P T six Cyber achieved code execution in every trial, where a conventional exploit consistently failed. OpenAI calls the method dynamic weird machine programming, in which the model adapts its payload to the live target. OpenAI recommends adding AI-assisted testing to vulnerability triage, and raising C V S S scores where the evidence supports it. Revisit any bug you ranked as too hard to exploit.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "DEUTZ SerDia updates hijacked to push infostealer",
+      "tag": "Security",
+      "text": "A supply chain attack on the update servers for DEUTZ SerDia, engine diagnostic software, delivered an infostealer to more than one thousand devices across hundreds of enterprises, according to Microsoft. Microsoft says the attackers used an agentic framework likely derived from ARTEX. They pushed seven versions of the credential script in one hour and forty three minutes. The malware targets browser passwords, S S H keys and cloud credentials. Microsoft advises isolating affected devices and disabling the updater until a verified release is available. If you run SerDia, rotate those credentials.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Gemini computer use now free in four countries",
+      "tag": "AI",
+      "text": "Google has made Gemini's computer use free for English-language users in the United States, India, Japan and South Korea, according to 9to5Google. It was previously paid only. Google is also adding Apple app integrations, as part of updates to the Gemini app on Mac and Windows. The report gives few other details. If your team is in those countries, you can now try computer use without a paid plan.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261215/p39#a261215p39"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening."
+    }
+  ]
+}
