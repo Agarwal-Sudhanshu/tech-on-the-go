@@ -1,0 +1,122 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-15",
+  "title": "NemesIIS ransomware attacks, SoftSeal phishing, Mailbird malware",
+  "description": "Attackers are using Microsoft's NemesIIS flaw to deploy ransomware and to compromise US government systems. A Microsoft 365 flaw called SoftSeal let phishers spoof more than one hundred brands, and Mailbird's installer was tampered with. We also cover the npm token change, the Popup Maker plugin attack, a Microsoft 365 outage and OpenAI's Skydive.",
+  "tags": [
+    "NemesIIS",
+    "Microsoft",
+    "ransomware",
+    "Exchange",
+    "SoftSeal",
+    "phishing",
+    "Mailbird",
+    "supply chain",
+    "npm",
+    "WordPress",
+    "Popup Maker",
+    "Microsoft 365 outage",
+    "OpenAI",
+    "Skydive",
+    "Security"
+  ],
+  "thumbnail_text": "NemesIIS Ransomware Attacks",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "NemesIIS attacks now reach US government systems and ransomware, a Microsoft three sixty five flaw spoofed over one hundred brands, and Mailbird's installer was tampered with. This is Tech On The Go with Sudhanshu, for Monday, the fourteenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "NemesIIS flaw now used to deploy ransomware",
+      "tag": "Security",
+      "text": "Attackers are now using Microsoft's NemesIIS flaw to deploy ransomware. According to Palo Alto Networks' Unit 42, one attacker hit an unpatched Exchange server it ran as a honeypot, and encryption can start within seconds. Separately, SOCRadar says an exposed attacker server showed apparent compromises at nearly eighty organizations, including federal and state bodies. Those figures come from the attacker's own records and are not independently verified. Microsoft patched the flaw, which has a severity score of nine point eight, in last week's Patch Tuesday. Install that update first on any exposed Exchange or I I S server.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "SoftSeal flaw let phishers spoof 100+ brands",
+      "tag": "Security",
+      "text": "Attackers abused a Microsoft three sixty five flaw, called SoftSeal, to send phishing emails that passed authentication checks. According to Guardio, the campaign began in October and impersonated one hundred and one brands, including GitHub, Cisco and UBS. Guardio estimates about ten million emails were sent. Microsoft deployed a fix on the sixth of December and says customers need take no action. Guardio says the malicious tenants have been taken down. Microsoft still recommends signing outbound mail with D K I M and moving D M A R C to quarantine or reject once your legitimate mail sources are authenticated.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Official Mailbird installer compromised to push malware",
+      "tag": "Security",
+      "text": "An official Windows installer for the Mailbird email client was modified to carry malware. According to BleepingComputer, citing the vendor, only Mailbird Next version four point three eight point two was affected, and not every install of it. Both direct downloads and in-app updates were potentially affected. The malware gave attackers a way to access machines, but the company cannot confirm it was abused. Mailbird advises upgrading to four point three nine point one, running a full scan, and changing passwords from a trusted device. If you run the affected version, update now and then change your passwords.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "npm to end direct publishing with bypass-2FA tokens",
+      "tag": "Dev",
+      "text": "npm plans to end direct publishing with access tokens that bypass two factor authentication. According to the GitHub changelog, the target date is the twenty eighth of February, twenty twenty seven. On that day, npm will automatically expire all such tokens that have direct publishing access. Maintainers can switch to trusted publishing for C I workflows. Alternatively, they can use a new bypass token for staged publishing, where a maintainer approves each release with two factor authentication. Direct publishing with two factor authentication stays available. Check your pipelines for bypass tokens before that date.",
+      "sources": [
+        {
+          "name": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Popup Maker plugin feed poisoned to backdoor WordPress sites",
+      "tag": "Security",
+      "text": "Attackers poisoned the notification feed of the Popup Maker WordPress plugin to run malicious code. According to Wordfence, versions one point one seven point one through one point two four point zero were affected. The code ran when an administrator opened a dashboard page showing the notice, then installed a rogue plugin disguised as W P Uploads Manager. That plugin can add hidden administrator accounts. According to WordPress dot org, about three hundred thousand sites are exposed. Update to one point two five point zero from outside the dashboard, then check for rogue plugins and admin accounts, because updating does not remove them.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "New Microsoft 365 outage hits Teams and SharePoint",
+      "tag": "Outage",
+      "text": "Microsoft is investigating a new outage hitting Microsoft three sixty five services, including Teams. According to TechCrunch, most reports come from Europe. Affected services include SharePoint Online, OneDrive for Business, Office for the web and the admin center. Microsoft says the problem affects the Azure Front Door routing layer in West Europe, and it is rerouting requests, which is allowing some recovery. The root cause is still under investigation. Outlook was not listed as affected at the time. If your users are in Europe, watch the Microsoft three sixty five status page.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI launches Skydive voice-controlled computer use",
+      "tag": "AI",
+      "text": "OpenAI has launched Skydive, a feature in the desktop ChatGPT app that lets you control your computer by voice. OpenAI says it works seventeen times faster than its existing Voice offering. According to TechCrunch, it is available to Pro users and uses a lot of tokens. The hundred dollar plan gets about five hours a week, and the five hundred dollar plan about twenty five hours. Axios reports it is for Pro and Business Premium users on macOS. If you are on a Pro plan, plan around those weekly hours before relying on it.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261214/p44#a261214p44"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening."
+    }
+  ]
+}
