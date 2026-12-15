@@ -1,6 +1,110 @@
 {
   "episodes": [
     {
+      "date": "2026-12-15",
+      "title": "NemesIIS ransomware attacks, SoftSeal phishing, Mailbird malware",
+      "description": "Attackers are using Microsoft's NemesIIS flaw to deploy ransomware and to compromise US government systems. A Microsoft 365 flaw called SoftSeal let phishers spoof more than one hundred brands, and Mailbird's installer was tampered with. We also cover the npm token change, the Popup Maker plugin attack, a Microsoft 365 outage and OpenAI's Skydive.",
+      "show_notes_html": "<p>Attackers are using Microsoft&#x27;s NemesIIS flaw to deploy ransomware and to compromise US government systems. A Microsoft 365 flaw called SoftSeal let phishers spoof more than one hundred brands, and Mailbird&#x27;s installer was tampered with. We also cover the npm token change, the Popup Maker plugin attack, a Microsoft 365 outage and OpenAI&#x27;s Skydive.</p><p>Stories covered:</p><ul><li>NemesIIS flaw now used to deploy ransomware &mdash; Sources: <a href=\"https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408\">The Register Security</a></li><li>SoftSeal flaw let phishers spoof 100+ brands &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/\">BleepingComputer</a></li><li>Official Mailbird installer compromised to push malware &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/\">BleepingComputer</a></li><li>npm to end direct publishing with bypass-2FA tokens &mdash; Sources: <a href=\"https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/\">GitHub Changelog</a></li><li>Popup Maker plugin feed poisoned to backdoor WordPress sites &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/\">BleepingComputer</a></li><li>New Microsoft 365 outage hits Teams and SharePoint &mdash; Sources: <a href=\"https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/\">TechCrunch</a></li><li>OpenAI launches Skydive voice-controlled computer use &mdash; Sources: <a href=\"https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\">TechCrunch</a>, <a href=\"https://www.techmeme.com/261214/p44#a261214p44\">Techmeme</a></li></ul>",
+      "stories": [
+        {
+          "headline": "NemesIIS flaw now used to deploy ransomware",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+            }
+          ]
+        },
+        {
+          "headline": "SoftSeal flaw let phishers spoof 100+ brands",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+            }
+          ]
+        },
+        {
+          "headline": "Official Mailbird installer compromised to push malware",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+            }
+          ]
+        },
+        {
+          "headline": "npm to end direct publishing with bypass-2FA tokens",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+            }
+          ]
+        },
+        {
+          "headline": "Popup Maker plugin feed poisoned to backdoor WordPress sites",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+            }
+          ]
+        },
+        {
+          "headline": "New Microsoft 365 outage hits Teams and SharePoint",
+          "tag": "Outage",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI launches Skydive voice-controlled computer use",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261214/p44#a261214p44"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "NemesIIS",
+        "Microsoft",
+        "ransomware",
+        "Exchange",
+        "SoftSeal",
+        "phishing",
+        "Mailbird",
+        "supply chain",
+        "npm",
+        "WordPress",
+        "Popup Maker",
+        "Microsoft 365 outage",
+        "OpenAI",
+        "Skydive",
+        "Security"
+      ],
+      "pub_date": "2026-12-15T05:41:59+05:30",
+      "mp3": "episodes/2026-12-15.mp3",
+      "bytes": 3578889,
+      "duration": 290.8,
+      "guid": "5b17dbc1-b42e-55ca-bea1-537c6a5d4e4d"
+    },
+    {
       "date": "2026-12-14",
       "title": "EVE Online breach, Cloudflare exits Belgium, Trump AI cyber memo",
       "description": "An EVE Online breach exposes links between player characters and real identities, and Cloudflare will pull its 1.1.1.1 DNS resolver from Belgium on January 2, 2027. Also: a White House memo tells agencies to use AI to find their own weak spots, plus new Copilot decision models and DuckDB Scales in Athena.",
