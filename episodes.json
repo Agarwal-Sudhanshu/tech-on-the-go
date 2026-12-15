@@ -1,6 +1,110 @@
 {
   "episodes": [
     {
+      "date": "2026-12-16",
+      "title": "Trend Micro breach, iOS hotd0g zero-day, Hostile Harbor phishing",
+      "description": "Trend Micro confirms a breach through the NemesIIS flaw in Microsoft IIS, a researcher publishes an iOS zero-day called hotd0g, and the Hostile Harbor phishing kit takes over Microsoft 365 accounts. Also: a supply chain attack on Bex, OpenAI's AI-assisted NGINX exploit research, the DEUTZ SerDia update hijack, and Gemini's free computer use.",
+      "show_notes_html": "<p>Trend Micro confirms a breach through the NemesIIS flaw in Microsoft IIS, a researcher publishes an iOS zero-day called hotd0g, and the Hostile Harbor phishing kit takes over Microsoft 365 accounts. Also: a supply chain attack on Bex, OpenAI&#x27;s AI-assisted NGINX exploit research, the DEUTZ SerDia update hijack, and Gemini&#x27;s free computer use.</p><p>Stories covered:</p><ul><li>Trend Micro confirms breach via NemesIIS flaw &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/\">BleepingComputer</a></li><li>Researcher publishes hotd0g iOS zero-day &mdash; Sources: <a href=\"https://www.techmeme.com/261215/p38#a261215p38\">Techmeme</a>, <a href=\"https://github.com/lostfnm/hotd0g\">Hacker News</a></li><li>Hostile Harbor kit hijacks 2,800 Microsoft 365 accounts &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/\">BleepingComputer</a></li><li>Bex repository attack leaks secrets in GitHub logs &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html\">The Hacker News</a></li><li>OpenAI: AI made a hard NGINX flaw reliably exploitable &mdash; Sources: <a href=\"https://openai.com/index/dynamic-weird-machine-programming\">OpenAI</a></li><li>DEUTZ SerDia updates hijacked to push infostealer &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/\">BleepingComputer</a></li><li>Gemini computer use now free in four countries &mdash; Sources: <a href=\"https://www.techmeme.com/261215/p39#a261215p39\">Techmeme</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Trend Micro confirms breach via NemesIIS flaw",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+            }
+          ]
+        },
+        {
+          "headline": "Researcher publishes hotd0g iOS zero-day",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261215/p38#a261215p38"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://github.com/lostfnm/hotd0g"
+            }
+          ]
+        },
+        {
+          "headline": "Hostile Harbor kit hijacks 2,800 Microsoft 365 accounts",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+            }
+          ]
+        },
+        {
+          "headline": "Bex repository attack leaks secrets in GitHub logs",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI: AI made a hard NGINX flaw reliably exploitable",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/dynamic-weird-machine-programming"
+            }
+          ]
+        },
+        {
+          "headline": "DEUTZ SerDia updates hijacked to push infostealer",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+            }
+          ]
+        },
+        {
+          "headline": "Gemini computer use now free in four countries",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261215/p39#a261215p39"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Trend Micro",
+        "NemesIIS",
+        "Microsoft IIS",
+        "iOS",
+        "zero-day",
+        "hotd0g",
+        "Microsoft 365",
+        "phishing",
+        "supply chain attack",
+        "GitHub Actions",
+        "OpenAI",
+        "NGINX",
+        "DEUTZ",
+        "Gemini",
+        "cybersecurity"
+      ],
+      "pub_date": "2026-12-16T02:47:28+05:30",
+      "mp3": "episodes/2026-12-16.mp3",
+      "bytes": 3325913,
+      "duration": 269.72,
+      "guid": "883fcfb3-60d1-5627-a4c6-cdf2f222b3a6"
+    },
+    {
       "date": "2026-12-15",
       "title": "NemesIIS ransomware attacks, SoftSeal phishing, Mailbird malware",
       "description": "Attackers are using Microsoft's NemesIIS flaw to deploy ransomware and to compromise US government systems. A Microsoft 365 flaw called SoftSeal let phishers spoof more than one hundred brands, and Mailbird's installer was tampered with. We also cover the npm token change, the Popup Maker plugin attack, a Microsoft 365 outage and OpenAI's Skydive.",
