@@ -1,0 +1,133 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-17",
+  "title": "Cisco ASA Zero-Day, VMware vCenter and FortiWeb Flaws Exploited",
+  "description": "Cisco, VMware and Fortinet products are under active attack, and a new Linux kernel exploit called Dirty Wrap has gone public. The episode also covers a breach of the Julia language CI systems, a 24-year-old Oracle Database flaw, and Google's new Gemini Titanium cyber model.",
+  "tags": [
+    "Cisco",
+    "ASA",
+    "FTD",
+    "VMware",
+    "vCenter",
+    "FortiWeb",
+    "Fortinet",
+    "Linux",
+    "Dirty Wrap",
+    "Oracle",
+    "Julia",
+    "Gemini Titanium",
+    "CISA",
+    "vulnerabilities"
+  ],
+  "thumbnail_text": "Cisco Firewall Flaw Exploited",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Cisco firewalls and VMware vCenter are both under active attack, and a new Linux root exploit is public. This is Tech On The Go with Sudhanshu, for Wednesday, the sixteenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Cisco warns of max severity ASA and FTD flaw under attack",
+      "tag": "Security",
+      "text": "Cisco has warned of a maximum severity flaw in its Secure Firewall A S A and F T D software that is being actively exploited. The score is ten out of ten. According to Cisco, an attacker with no login can send crafted H T T P requests to the V P N web server and run code as root, or crash the device. Devices with I K E version two remote access V P N or S S L V P N enabled are affected. Cisco says there are no workarounds and has not shared who is behind the attacks. Check which firewalls have those V P N features on, and upgrade to a fixed release.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "CISA flags exploited VMware vCenter and ONLYOFFICE flaws",
+      "tag": "Security",
+      "text": "CISA has added two actively exploited flaws, in VMware vCenter Server and ONLYOFFICE Workspace, to its known exploited list. The vCenter bug is an authentication bypass with a score of nine point eight, and Broadcom says there is no workaround. According to Hive Pro, an attacker used it in Japan five days after disclosure and created a rogue single sign-on administrator account. Federal agencies must patch by the eighteenth of December. According to Barricadecyber, the ONLYOFFICE flaw has been exploited since at least early October. It is fixed in version twelve point nine point zero. Patch internet-facing vCenter servers first, then update ONLYOFFICE.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "FortiWeb flaw exploited to create rogue admin accounts",
+      "tag": "Security",
+      "text": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass to create backdoor administrator accounts. Fortinet patched the flaw on the ninth of December. According to Lava Security, attacks began on the fifteenth, after a public proof of concept appeared. On a honeypot, an attacker stole a full configuration backup, including password hashes and T L S private keys. Lava Security warns that patching does not remove accounts attackers already created. After updating, review FortiWeb for unknown administrator accounts, and if compromised, rotate stored credentials and reissue certificates.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Linux 'Dirty Wrap' flaw gives root, public exploit out",
+      "tag": "Security",
+      "text": "A Linux kernel flaw called Dirty Wrap lets an unprivileged local user gain root, and a public exploit is available. According to The Hacker News, it sits in k T L S, the kernel's T L S code, and worked on six major distribution families by default. A researcher also reported escaping a default Docker container on Ubuntu where the k T L S module was already loaded. It needs code already running on the machine, and no attacks have been reported. Fixed kernels have shipped, though Debian bookworm was still marked vulnerable. Prioritize shared servers, build runners and container hosts, and install your distributor's fixed kernel.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Julia language CI breached, AWS keys and tokens stolen",
+      "tag": "Breach",
+      "text": "Attackers stole live secrets from the systems that build and ship the Julia programming language, according to the project's maintainers. They include four A W S keys and two PyPI publishing tokens. The maintainers say the access has been mitigated, users need not act, and checks found no tampered artifacts. They cannot rule out theft of package server access logs. This is the second compromise this year. A sealing key exposed in May was reused for wider secrets and leaked again. If you run C I, check that one sealing key is not shared across projects.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Oracle24Shell: 24-year-old Oracle Database flaw fixed",
+      "tag": "Security",
+      "text": "Oracle has fixed a critical flaw, dubbed Oracle24Shell, that sat in Oracle Database for twenty four years. Oracle fixed it yesterday. According to Xint, which found it, an attacker with no database account can send a malformed request to the X M L D B component and run commands as the oracle service account. It scores nine point eight and is reachable by default on ports eighty eighty or fifteen twenty one. Previdian notes there is no working public exploit yet. Oracle advises upgrading to nineteen point thirty three or twenty three point twenty six point four. Apply the December update, or restrict port fifteen twenty one meanwhile.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Google launches Gemini Titanium cyber defense model",
+      "tag": "AI",
+      "text": "Google has introduced Gemini Titanium, a model built for cyber defense. It is limited to approved partners through a new vetted tier called Fairwind Beacon. Google says Chrome's team used it to find one hundred forty previously unknown vulnerabilities. According to Google, Wiz used it to go from first clue to a full cloud access bypass in fifteen minutes. According to The Next Web, it costs six dollars per million input tokens and is not planned as a mainstream product. Security teams that want access will need to be approved as partners.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's all for today. Thanks for listening."
+    }
+  ]
+}
