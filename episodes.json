@@ -1,6 +1,121 @@
 {
   "episodes": [
     {
+      "date": "2026-12-17",
+      "title": "Cisco ASA Zero-Day, VMware vCenter and FortiWeb Flaws Exploited",
+      "description": "Cisco, VMware and Fortinet products are under active attack, and a new Linux kernel exploit called Dirty Wrap has gone public. The episode also covers a breach of the Julia language CI systems, a 24-year-old Oracle Database flaw, and Google's new Gemini Titanium cyber model.",
+      "show_notes_html": "<p>Cisco, VMware and Fortinet products are under active attack, and a new Linux kernel exploit called Dirty Wrap has gone public. The episode also covers a breach of the Julia language CI systems, a 24-year-old Oracle Database flaw, and Google&#x27;s new Gemini Titanium cyber model.</p><p>Stories covered:</p><ul><li>Cisco warns of max severity ASA and FTD flaw under attack &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/\">BleepingComputer</a>, <a href=\"https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html\">The Hacker News</a></li><li>CISA flags exploited VMware vCenter and ONLYOFFICE flaws &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/\">BleepingComputer</a></li><li>FortiWeb flaw exploited to create rogue admin accounts &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/\">BleepingComputer</a>, <a href=\"https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/\">Help Net Security</a></li><li>Linux &#x27;Dirty Wrap&#x27; flaw gives root, public exploit out &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html\">The Hacker News</a></li><li>Julia language CI breached, AWS keys and tokens stolen &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/hackers-breach-julia-programming.html\">The Hacker News</a></li><li>Oracle24Shell: 24-year-old Oracle Database flaw fixed &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/\">BleepingComputer</a></li><li>Google launches Gemini Titanium cyber defense model &mdash; Sources: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">Google AI Blog</a>, <a href=\"https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/\">TechCrunch</a>, <a href=\"https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon\">The Next Web</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Cisco warns of max severity ASA and FTD flaw under attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+            }
+          ]
+        },
+        {
+          "headline": "CISA flags exploited VMware vCenter and ONLYOFFICE flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+            }
+          ]
+        },
+        {
+          "headline": "FortiWeb flaw exploited to create rogue admin accounts",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+            },
+            {
+              "name": "Help Net Security",
+              "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/"
+            }
+          ]
+        },
+        {
+          "headline": "Linux 'Dirty Wrap' flaw gives root, public exploit out",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+            }
+          ]
+        },
+        {
+          "headline": "Julia language CI breached, AWS keys and tokens stolen",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+            }
+          ]
+        },
+        {
+          "headline": "Oracle24Shell: 24-year-old Oracle Database flaw fixed",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+            }
+          ]
+        },
+        {
+          "headline": "Google launches Gemini Titanium cyber defense model",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Google AI Blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Cisco",
+        "ASA",
+        "FTD",
+        "VMware",
+        "vCenter",
+        "FortiWeb",
+        "Fortinet",
+        "Linux",
+        "Dirty Wrap",
+        "Oracle",
+        "Julia",
+        "Gemini Titanium",
+        "CISA",
+        "vulnerabilities"
+      ],
+      "pub_date": "2026-12-17T05:19:52+05:30",
+      "mp3": "episodes/2026-12-17.mp3",
+      "bytes": 3560006,
+      "duration": 289.25,
+      "guid": "4ae93255-20e6-528d-8508-4020f141b462"
+    },
+    {
       "date": "2026-12-16",
       "title": "Trend Micro breach, iOS hotd0g zero-day, Hostile Harbor phishing",
       "description": "Trend Micro confirms a breach through the NemesIIS flaw in Microsoft IIS, a researcher publishes an iOS zero-day called hotd0g, and the Hostile Harbor phishing kit takes over Microsoft 365 accounts. Also: a supply chain attack on Bex, OpenAI's AI-assisted NGINX exploit research, the DEUTZ SerDia update hijack, and Gemini's free computer use.",
