@@ -1,6 +1,116 @@
 {
   "episodes": [
     {
+      "date": "2026-12-18",
+      "title": "Fortinet flaw exploited, Node.js 26 bug, Redis breach",
+      "description": "A critical Fortinet authentication bypass is being exploited, Node.js 26 has a critical JSON.parse flaw, and Redis disclosed a breach of its development systems. Also covered: PHP security updates, a Keycloak bypass report, Exchange Online's SMTP Basic Auth deadline, and a WeChat zero-click exploit tied to spyware maker Candiru.",
+      "show_notes_html": "<p>A critical Fortinet authentication bypass is being exploited, Node.js 26 has a critical JSON.parse flaw, and Redis disclosed a breach of its development systems. Also covered: PHP security updates, a Keycloak bypass report, Exchange Online&#x27;s SMTP Basic Auth deadline, and a WeChat zero-click exploit tied to spyware maker Candiru.</p><p>Stories covered:</p><ul><li>Critical Fortinet authentication bypass under attack &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115\">The Register Security</a></li><li>Node.js 26 JSON.parse flaw allows crashes and possible RCE &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html\">The Hacker News</a>, <a href=\"https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0\">Node.js Blog</a></li><li>PHP updates fix five critical flaws &mdash; Sources: <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">SecurityWeek</a></li><li>Keycloak authentication bypass and account takeover report &mdash; Sources: <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-127227\">Hacker News</a></li><li>Redis breach exposes credentials and database backups &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186\">The Register Security</a></li><li>Exchange Online to block SMTP Basic Auth from late January &mdash; Sources: <a href=\"https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272\">The Register Security</a></li><li>Candiru used AI to build WeChat zero-click exploit &mdash; Sources: <a href=\"https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501\">The Register Security</a>, <a href=\"https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat\">The Record</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Critical Fortinet authentication bypass under attack",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+            }
+          ]
+        },
+        {
+          "headline": "Node.js 26 JSON.parse flaw allows crashes and possible RCE",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+            },
+            {
+              "name": "Node.js Blog",
+              "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0"
+            }
+          ]
+        },
+        {
+          "headline": "PHP updates fix five critical flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+            }
+          ]
+        },
+        {
+          "headline": "Keycloak authentication bypass and account takeover report",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+            }
+          ]
+        },
+        {
+          "headline": "Redis breach exposes credentials and database backups",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+            }
+          ]
+        },
+        {
+          "headline": "Exchange Online to block SMTP Basic Auth from late January",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
+            }
+          ]
+        },
+        {
+          "headline": "Candiru used AI to build WeChat zero-click exploit",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+            },
+            {
+              "name": "The Record",
+              "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Fortinet",
+        "Node.js",
+        "Redis",
+        "PHP",
+        "Keycloak",
+        "Exchange Online",
+        "SMTP",
+        "WeChat",
+        "Candiru",
+        "Citizen Lab",
+        "supply chain",
+        "vulnerability",
+        "security"
+      ],
+      "pub_date": "2026-12-18T05:17:27+05:30",
+      "mp3": "episodes/2026-12-18.mp3",
+      "bytes": 2984208,
+      "duration": 241.26,
+      "guid": "dfbbe0c5-18ef-59c2-a28e-4185e6019d1c"
+    },
+    {
       "date": "2026-12-17",
       "title": "Cisco ASA Zero-Day, VMware vCenter and FortiWeb Flaws Exploited",
       "description": "Cisco, VMware and Fortinet products are under active attack, and a new Linux kernel exploit called Dirty Wrap has gone public. The episode also covers a breach of the Julia language CI systems, a 24-year-old Oracle Database flaw, and Google's new Gemini Titanium cyber model.",
