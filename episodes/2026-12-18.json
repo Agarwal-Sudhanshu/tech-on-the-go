@@ -1,0 +1,128 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-18",
+  "title": "Fortinet flaw exploited, Node.js 26 bug, Redis breach",
+  "description": "A critical Fortinet authentication bypass is being exploited, Node.js 26 has a critical JSON.parse flaw, and Redis disclosed a breach of its development systems. Also covered: PHP security updates, a Keycloak bypass report, Exchange Online's SMTP Basic Auth deadline, and a WeChat zero-click exploit tied to spyware maker Candiru.",
+  "tags": [
+    "Fortinet",
+    "Node.js",
+    "Redis",
+    "PHP",
+    "Keycloak",
+    "Exchange Online",
+    "SMTP",
+    "WeChat",
+    "Candiru",
+    "Citizen Lab",
+    "supply chain",
+    "vulnerability",
+    "security"
+  ],
+  "thumbnail_text": "Fortinet flaw under attack",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A critical Fortinet authentication bypass is under attack, Node twenty six has a critical J S O N flaw, and Redis has disclosed a breach of its development systems. This is Tech On The Go with Sudhanshu, Thursday, the seventeenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Critical Fortinet authentication bypass under attack",
+      "tag": "Security",
+      "text": "A critical authentication bypass flaw in Fortinet products is being exploited, according to The Register. The vendor disclosed the flaw last week. Six days later, researchers spotted exploitation in the wild. The report summary does not say which products are affected or what the fix is, so details are thin for now. Check Fortinet's advisory to see whether any product you run is affected.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Node.js 26 JSON.parse flaw allows crashes and possible RCE",
+      "tag": "Security",
+      "text": "The Node.js project has disclosed a critical flaw in J S O N dot parse in Node twenty six. According to The Hacker News, a remote attacker who can send J S O N to an application can crash it, with no login needed. One privately reported exploit also ran code on the server, but it needed specific conditions, and nginx in front stopped it in the project's test. Node twenty two and twenty four are not affected. There is no public sign of attacks. Upgrade any Node twenty six below twenty six point fifteen point one, then restart every Node process.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        },
+        {
+          "name": "Node.js Blog",
+          "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "PHP updates fix five critical flaws",
+      "tag": "Security",
+      "text": "New PHP releases fix five critical security defects, three high-severity issues and seven moderate flaws, according to SecurityWeek. The headline says the critical ones allow code execution. The material we have does not list versions or technical details. So this one stays short. Check which PHP versions your servers run and apply the new releases.",
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Keycloak authentication bypass and account takeover report",
+      "tag": "Security",
+      "text": "A Keycloak authentication bypass and account takeover vulnerability is drawing attention on the Hacker News front page. That is all the source gives us. We have no details on affected versions or fixes. If you run Keycloak for single sign on, look at the project's security advisories today.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Redis breach exposes credentials and database backups",
+      "tag": "Breach",
+      "text": "Redis has disclosed that attackers got into its development and software release infrastructure, according to BleepingComputer. The first compromise was on the thirteenth of December. The next day, the attacker used stolen GitHub tokens to add malicious workflows to repositories. Redis says the attacker took about eight megabytes of backups from twenty six small customer databases. It has found no tampering with software packages or container images so far, and it has replaced its package signing key. If you install Redis from the official A P T or R P M repositories, remove the old trusted key and configure the new one.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Exchange Online to block SMTP Basic Auth from late January",
+      "tag": "Tech",
+      "text": "Microsoft will begin disabling Basic Authentication for S M T P AUTH in Exchange Online toward the end of January twenty twenty seven, according to The Register. Applications and devices that still use it could lose mail flow. Administrators can exempt up to fifty mailboxes until the thirty first of March twenty twenty seven, using a Microsoft self-service tool. Microsoft recommends moving to OAuth. Open the S M T P AUTH Clients Submission report in the Exchange Admin Center now to find accounts still using Basic Authentication.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Candiru used AI to build WeChat zero-click exploit",
+      "tag": "Security",
+      "text": "Citizen Lab says spyware vendor Candiru used A I tools to develop a zero-click attack on WeChat for Android. Citizen Lab calls it BadFriend. The researchers call it the first public signal that spyware firms use commercial models to build attack chains. The chain used six bugs. Citizen Lab reported them to Tencent on the first of October. Tencent says the impact was limited, a full fix is in place, and users need take no action. The Record reports the server looked like a development and testing system. For WeChat users on Android, Tencent says no action is needed.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening, and see you next time."
+    }
+  ]
+}
