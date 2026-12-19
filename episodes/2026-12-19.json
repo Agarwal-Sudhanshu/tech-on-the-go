@@ -1,0 +1,132 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-19",
+  "title": "SonicWall SMA1000 attack, VMware flaws, Mitel exploits",
+  "description": "SonicWall warns of a critical SMA1000 flaw under suspected attack, VMware patches three critical code execution bugs, and Mitel confirms attacks on eight flaws. Also: a 1Password extension leak and breach postmortem, Microsoft's earlier post-quantum deadline, and OpenAI's GPT-Live-1.2.",
+  "tags": [
+    "SonicWall",
+    "SMA1000",
+    "VMware",
+    "Mitel",
+    "1Password",
+    "Microsoft",
+    "post-quantum cryptography",
+    "OpenAI",
+    "GPT-Live",
+    "ChatGPT",
+    "vulnerabilities",
+    "cybersecurity",
+    "IT news"
+  ],
+  "thumbnail_text": "SonicWall SMA1000 Under Attack",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "SonicWall warns of a critical flaw under suspected attack, VMware patches three code execution bugs, and Mitel confirms attacks on eight flaws. This is Tech On The Go with Sudhanshu, for Friday, the eighteenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "SonicWall warns of SMA1000 flaw targeted in attacks",
+      "tag": "Security",
+      "text": "SonicWall has patched a critical authentication bypass in its S M A one thousand appliances and says attacks may be under way. The flaw sits in the management console A P I. It could let an unauthenticated attacker take over the operating system when the management interface and S S H are reachable. SonicWall says it has seen suspected exploitation attempts, but customer impact is unconfirmed. The fix is version twelve point four point three, build zero four zero five two. Shadowserver counts nearly four hundred exposed appliances. If you cannot patch yet, restrict the management interface and block inbound S S H.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Three critical VMware flaws allow code execution on host",
+      "tag": "Security",
+      "text": "VMware has disclosed three critical flaws that let an attacker run code on the host, according to The Register. The worst is a virtual machine escape in the virtual graphics device, and it only affects machines with three D graphics enabled. It hits ESX, Cloud Foundation, Workstation and Fusion. The other two affect only Workstation and Fusion. All three are rated nine point three. VMware also fixed a Kubernetes flaw rated nine point nine in several vSphere products. Turning off three D graphics needs a guest reboot. Patch, or disable three D graphics on machines you cannot patch yet.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Mitel confirms attacks on eight MiCollab and MiVoice flaws",
+      "tag": "Security",
+      "text": "Mitel has confirmed that attackers are exploiting eight flaws in MiCollab and MiVoice Business Solution Virtual Instance, according to The Hacker News. This came days after Mitel released an updated hardening script. The most severe exploited bug, rated nine point nine, is a file upload flaw in the MiCollab client service. Another, rated nine point zero, lets an unauthenticated attacker run commands in the conferencing component. Mitel also patched other flaws, some rated ten, and says none of those have been exploited. If you run these products, apply Mitel's updated hardening script now.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "1Password extension side-channel could leak vault data",
+      "tag": "Breach",
+      "text": "A flaw in the one Password browser extension could leak saved details to any website, according to BleepingComputer. Researcher Oren Yomtov of Terra says a page can measure the height of the autofill menu and guess saved data one character at a time. He says it can recover names, email addresses and parts of card numbers in fifteen to thirty seconds. Card digits and names are now fixed, but he says email addresses still leak on default settings. BleepingComputer's own tests did not reproduce the leak. Turn off email and username suggestions in autofill, as the researcher recommends.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "1Password retires corporate Linux after fake job breach",
+      "tag": "Breach",
+      "text": "Separately, one Password says a fake job interview led to the theft of customer data. According to The Register, a developer ran a malicious coding exercise on a personal computer on the fourteenth of November. The attacker moved to the developer's corporate Linux machine, took a GitHub token, and got code running in production. It was live for twenty four minutes. Stolen data includes names, email addresses and account metadata. One Password says it found no evidence that encrypted vaults were accessed. It is retiring corporate Linux devices. Check that tagging a release goes through the same review as merging code.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Microsoft moves post-quantum deadline to end of 2027",
+      "tag": "Tech",
+      "text": "Microsoft has moved up its deadline for post quantum cryptography in critical products and services from twenty twenty nine to the end of twenty twenty seven. According to The Next Web, citing Bloomberg, Microsoft fears AI could find a critical weakness in today's encryption before quantum computers can break it. According to CyberScoop, Microsoft is also joining a Linux Foundation alliance to standardize the switch. Its security blog says a tool called MDASH now detects cryptography in source code. Start by finding where your code uses cryptography.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261218/p33#a261218p33"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+        },
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+        },
+        {
+          "name": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+      "tag": "AI",
+      "text": "OpenAI has released GPT Live one point two, a voice model that can listen, speak and see at the same time. In ChatGPT, it supports live video and screen sharing on iOS and Android. It is the default voice model for Plus, Pro, Business and Enterprise users, and a version called Quip serves Free and Go users. Developers can use it in the OpenAI A P I, including video, along with ten new voices. If you build voice features, test the new model in the A P I.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
