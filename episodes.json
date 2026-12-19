@@ -1,6 +1,120 @@
 {
   "episodes": [
     {
+      "date": "2026-12-19",
+      "title": "SonicWall SMA1000 attack, VMware flaws, Mitel exploits",
+      "description": "SonicWall warns of a critical SMA1000 flaw under suspected attack, VMware patches three critical code execution bugs, and Mitel confirms attacks on eight flaws. Also: a 1Password extension leak and breach postmortem, Microsoft's earlier post-quantum deadline, and OpenAI's GPT-Live-1.2.",
+      "show_notes_html": "<p>SonicWall warns of a critical SMA1000 flaw under suspected attack, VMware patches three critical code execution bugs, and Mitel confirms attacks on eight flaws. Also: a 1Password extension leak and breach postmortem, Microsoft&#x27;s earlier post-quantum deadline, and OpenAI&#x27;s GPT-Live-1.2.</p><p>Stories covered:</p><ul><li>SonicWall warns of SMA1000 flaw targeted in attacks &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/\">BleepingComputer</a></li><li>Three critical VMware flaws allow code execution on host &mdash; Sources: <a href=\"https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592\">The Register Security</a></li><li>Mitel confirms attacks on eight MiCollab and MiVoice flaws &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html\">The Hacker News</a></li><li>1Password extension side-channel could leak vault data &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/\">BleepingComputer</a></li><li>1Password retires corporate Linux after fake job breach &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">The Register Security</a></li><li>Microsoft moves post-quantum deadline to end of 2027 &mdash; Sources: <a href=\"https://www.techmeme.com/261218/p33#a261218p33\">Techmeme</a>, <a href=\"https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking\">The Next Web</a>, <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Microsoft Security Blog</a>, <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/\">Microsoft Security Blog</a></li><li>OpenAI launches GPT-Live-1.2 with full-duplex video &mdash; Sources: <a href=\"https://openai.com/index/introducing-gpt-live-1-2\">OpenAI</a>, <a href=\"https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\">TechCrunch</a></li></ul>",
+      "stories": [
+        {
+          "headline": "SonicWall warns of SMA1000 flaw targeted in attacks",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+            }
+          ]
+        },
+        {
+          "headline": "Three critical VMware flaws allow code execution on host",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+            }
+          ]
+        },
+        {
+          "headline": "Mitel confirms attacks on eight MiCollab and MiVoice flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+            }
+          ]
+        },
+        {
+          "headline": "1Password extension side-channel could leak vault data",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+            }
+          ]
+        },
+        {
+          "headline": "1Password retires corporate Linux after fake job breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+            }
+          ]
+        },
+        {
+          "headline": "Microsoft moves post-quantum deadline to end of 2027",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261218/p33#a261218p33"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+            },
+            {
+              "name": "Microsoft Security Blog",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+            },
+            {
+              "name": "Microsoft Security Blog",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "SonicWall",
+        "SMA1000",
+        "VMware",
+        "Mitel",
+        "1Password",
+        "Microsoft",
+        "post-quantum cryptography",
+        "OpenAI",
+        "GPT-Live",
+        "ChatGPT",
+        "vulnerabilities",
+        "cybersecurity",
+        "IT news"
+      ],
+      "pub_date": "2026-12-19T05:39:25+05:30",
+      "mp3": "episodes/2026-12-19.mp3",
+      "bytes": 3488850,
+      "duration": 283.32,
+      "guid": "3d0c8bc6-c961-55e9-b61b-85ca83573cc7"
+    },
+    {
       "date": "2026-12-18",
       "title": "Fortinet flaw exploited, Node.js 26 bug, Redis breach",
       "description": "A critical Fortinet authentication bypass is being exploited, Node.js 26 has a critical JSON.parse flaw, and Redis disclosed a breach of its development systems. Also covered: PHP security updates, a Keycloak bypass report, Exchange Online's SMTP Basic Auth deadline, and a WeChat zero-click exploit tied to spyware maker Candiru.",
