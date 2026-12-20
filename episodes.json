@@ -1,6 +1,121 @@
 {
   "episodes": [
     {
+      "date": "2026-12-20",
+      "title": "Acronis plugin flaws exploited, State Dept systems offline",
+      "description": "CISA adds two exploited Acronis cPanel plugin flaws to its catalog, and the US State Department takes some systems offline amid a Windows worm. Also: fake GitHub fixes push malware, a Linux kernel flaw reachable without Multipath TCP, GitHub Apps federation, a Bank of Maharashtra incident and Claude restrictions.",
+      "show_notes_html": "<p>CISA adds two exploited Acronis cPanel plugin flaws to its catalog, and the US State Department takes some systems offline amid a Windows worm. Also: fake GitHub fixes push malware, a Linux kernel flaw reachable without Multipath TCP, GitHub Apps federation, a Bank of Maharashtra incident and Claude restrictions.</p><p>Stories covered:</p><ul><li>CISA flags two exploited Acronis cPanel plugin flaws &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html\">The Hacker News</a>, <a href=\"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/\">SecurityWeek</a></li><li>State Department takes systems offline after incident &mdash; Sources: <a href=\"https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/\">Ars Technica</a></li><li>Fake fixes on GitHub issues push malware &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/\">BleepingComputer</a></li><li>Linux kernel TCP flaw reachable without Multipath TCP &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html\">The Hacker News</a></li><li>GitHub Apps can now trust Actions workflows &mdash; Sources: <a href=\"https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/\">GitHub Changelog</a></li><li>Bank of Maharashtra reports cybersecurity incident &mdash; Sources: <a href=\"https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/\">Inc42</a></li><li>Developers question Claude limits on research code &mdash; Sources: <a href=\"https://news.ycombinator.com/item?id=50968353\">Hacker News</a>, <a href=\"https://twitter.com/mark_k/status/2134189805395120497\">Hacker News</a>, <a href=\"https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/\">TechCrunch</a>, <a href=\"https://www.techmeme.com/261219/p12#a261219p12\">Techmeme</a></li></ul>",
+      "stories": [
+        {
+          "headline": "CISA flags two exploited Acronis cPanel plugin flaws",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+            },
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+            }
+          ]
+        },
+        {
+          "headline": "State Department takes systems offline after incident",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+            }
+          ]
+        },
+        {
+          "headline": "Fake fixes on GitHub issues push malware",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+            }
+          ]
+        },
+        {
+          "headline": "Linux kernel TCP flaw reachable without Multipath TCP",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Apps can now trust Actions workflows",
+          "tag": "Dev",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+            }
+          ]
+        },
+        {
+          "headline": "Bank of Maharashtra reports cybersecurity incident",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "Inc42",
+              "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/"
+            }
+          ]
+        },
+        {
+          "headline": "Developers question Claude limits on research code",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50968353"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://twitter.com/mark_k/status/2134189805395120497"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261219/p12#a261219p12"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Acronis",
+        "cPanel",
+        "CISA",
+        "State Department",
+        "NemesIIS",
+        "Windows",
+        "GitHub",
+        "Linux kernel",
+        "Claude Code",
+        "Codex",
+        "Bank of Maharashtra",
+        "Anthropic",
+        "Security",
+        "IIS"
+      ],
+      "pub_date": "2026-12-20T05:43:34+05:30",
+      "mp3": "episodes/2026-12-20.mp3",
+      "bytes": 3698907,
+      "duration": 300.81,
+      "guid": "0a1057e0-2b2a-5427-b8ba-ed75986989f2"
+    },
+    {
       "date": "2026-12-19",
       "title": "SonicWall SMA1000 attack, VMware flaws, Mitel exploits",
       "description": "SonicWall warns of a critical SMA1000 flaw under suspected attack, VMware patches three critical code execution bugs, and Mitel confirms attacks on eight flaws. Also: a 1Password extension leak and breach postmortem, Microsoft's earlier post-quantum deadline, and OpenAI's GPT-Live-1.2.",
