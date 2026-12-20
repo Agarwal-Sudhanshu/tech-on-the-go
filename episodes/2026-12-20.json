@@ -1,0 +1,133 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-20",
+  "title": "Acronis plugin flaws exploited, State Dept systems offline",
+  "description": "CISA adds two exploited Acronis cPanel plugin flaws to its catalog, and the US State Department takes some systems offline amid a Windows worm. Also: fake GitHub fixes push malware, a Linux kernel flaw reachable without Multipath TCP, GitHub Apps federation, a Bank of Maharashtra incident and Claude restrictions.",
+  "tags": [
+    "Acronis",
+    "cPanel",
+    "CISA",
+    "State Department",
+    "NemesIIS",
+    "Windows",
+    "GitHub",
+    "Linux kernel",
+    "Claude Code",
+    "Codex",
+    "Bank of Maharashtra",
+    "Anthropic",
+    "Security",
+    "IIS"
+  ],
+  "thumbnail_text": "Acronis Flaws Exploited",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Attackers are exploiting Acronis backup plugin flaws, the State Department has pulled some systems offline, and fake fixes on GitHub are pushing malware. This is Tech On The Go with Sudhanshu, for Saturday, the nineteenth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "CISA flags two exploited Acronis cPanel plugin flaws",
+      "tag": "Security",
+      "text": "CISA has added two high-severity flaws in the Acronis Backup plugin for cPanel and WebHost Manager to its Known Exploited Vulnerabilities catalog. According to The Hacker News, both allow local privilege escalation on Linux, in builds before one point nine point three point one zero three nine. SecurityWeek reports Acronis describes limited, targeted attacks. How they are exploited, and by whom, is not known. Acronis has since released further fixes in one point nine point three hotfix six. Federal agencies are told to patch by the first of January. If you run cPanel hosts with this plugin, update to hotfix six.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "State Department takes systems offline after incident",
+      "tag": "Tech",
+      "text": "The US State Department has taken some systems offline after an undisclosed potential security incident. According to an internal memo obtained by Reuters, its Cyber Incident Response Team is investigating. An official told reporters there were no major operational impacts, and data does not appear to have been improperly accessed. The department has not said whether this is linked to NemesIIS, a critical Windows flaw affecting I I S web servers running ASP.NET. Microsoft patched it on the eighth of December and says a worm is exploiting it. Patching alone does not remove malware already in place, so check exposed I I S servers for compromise.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Fake fixes on GitHub issues push malware",
+      "tag": "Security",
+      "text": "Attackers are replying to GitHub bug reports with fake fixes that install malware. According to BleepingComputer, the comments appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among others. A researcher counted fifty malicious comments across forty-five repositories. Each reply is tailored to its issue and tells the user to paste a PowerShell command. That command downloads a loader, and BleepingComputer has not yet identified the final payload. In at least one case, the person who reported the bug appears to have run it. If anyone on your team ran such a command, treat that device as compromised and rotate credentials and tokens from a clean machine.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Linux kernel TCP flaw reachable without Multipath TCP",
+      "tag": "Security",
+      "text": "Google Project Zero researcher Jann Horn has shown a critical Linux kernel flaw can be triggered over a single ordinary TCP connection. According to The Hacker News, this means switching off Multipath TCP does not put a server out of reach. The test used a modified kernel with a two hundred millisecond delay, and the report does not claim practical attacks. The bug dates to kernel four point four and is rated nine point eight. Red Hat says its Enterprise Linux is still vulnerable even with Multipath TCP disabled. A fix has existed since October, so confirm your servers run a patched kernel.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitHub Apps can now trust Actions workflows",
+      "tag": "Dev",
+      "text": "GitHub Apps now support workload federation for GitHub Actions workflows, in public preview. A trusted workflow can exchange its OpenID Connect token for a short-lived installation token, so you no longer store the app's private key in Actions secrets. You create a policy on the app, then use create-github-app-token version three point five point zero or later. Each app can have up to ten policies, and each trusts one workflow file on one branch. The preview covers only private apps used within their own organization. Once migrated, remove the stored private key from your Actions secrets.",
+      "sources": [
+        {
+          "name": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Bank of Maharashtra reports cybersecurity incident",
+      "tag": "Breach",
+      "text": "Bank of Maharashtra has disclosed a cybersecurity incident to the stock exchanges. According to Inc42, the disclosure came on the nineteenth of December. The bank says preliminary findings suggest no material impact on operations, and it is carrying out a detailed assessment. It has not said what kind of incident this was, which systems were affected, or whether customer or employee data was involved. Inc42 notes recent disruptions at other banks, but sees no indication they are connected. With so little disclosed, anyone supporting systems that connect to this bank should watch for its next update.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Developers question Claude limits on research code",
+      "tag": "AI",
+      "text": "Developers are debating new limits on what Anthropic's Claude will help with. A Hacker News post claiming Opus five point five refuses biology-adjacent code reached the front page, and so did a second post criticizing Anthropic. TechCrunch asks whether the restrictions are about safety or about hampering competitors, and quotes Anthropic saying it expects the approach to be unpopular. Techmeme points to commentary on a plan to block Claude from language model pretraining research. Details are thin here. It matters because if you use Claude for research code, you may hit refusals.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261219/p12#a261219p12"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
