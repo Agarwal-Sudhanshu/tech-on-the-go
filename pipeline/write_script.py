@@ -312,7 +312,7 @@ OUTPUT: one JSON object:
  "description": "2 or 3 plain-text sentences summarising the episode",
  "tags": ["8 to 15 short lowercase-or-proper tags relevant to the stories"],
  "thumbnail": "3 to 5 words, at most 30 characters, the single biggest story as a punchy factual label for the video thumbnail, normal writing, no full stop",
- "intro": "two sentences, about 30 words. FIRST sentence: no greeting; go straight into the top two or three stories as a fast factual teaser, biggest first, so the opening seconds give a reason to keep listening. SECOND sentence: name the show as '%(spoken)s' and give the day and date spoken naturally: %(date)s",
+ "intro": "ONE sentence, about 20 to 25 words: no greeting, no show name, no date; go straight into the top two or three stories as a fast factual teaser, biggest first, so the opening seconds give a reason to keep listening. (The show name and date are added after it automatically.)",
  "stories": [
    {"id": "<the story id above>", "headline": "at most 60 characters, plain on-screen headline, normal writing (not phonetic)", "tag": "one of AI, Security, Outage, Breach, Dev, Tech", "text": "the spoken text for this story", "source_ids": ["<ids of the story and of any related reports this text draws on>"]}
  ],
@@ -493,7 +493,12 @@ def main():
     obj = ask_json(SCRIPT_SYSTEM, prompt, lambda o: validate_script(o, pack_ids, n, target, k))
     log("stage 2 done in %.0fs" % (time.time() - t2))
 
-    segments = [{"kind": "intro", "text": obj["intro"].strip()}]
+    # Show name and date are added in code: the model has repeatedly "corrected" the date to the
+    # day the news was published (the day before the episode).
+    teaser = obj["intro"].strip()
+    if not teaser.endswith((".", "!", "?")):
+        teaser += "."
+    segments = [{"kind": "intro", "text": "%s This is %s, for %s." % (teaser, spoken_channel, dphrase)}]
     for s in obj["stories"]:
         srcs, seen = [], set()
         for sid in s["source_ids"]:
