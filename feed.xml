@@ -8,7 +8,7 @@
 <language>en</language>
 <copyright>© 2026 Sudhanshu Agarwal</copyright>
 <generator>briefstudio podcast.py</generator>
-<lastBuildDate>Sun, 20 Dec 2026 00:13:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:05:38 +0000</lastBuildDate>
 <itunes:type>episodic</itunes:type>
 <itunes:author>Sudhanshu Agarwal</itunes:author>
 <itunes:summary>Your 5-minute tech catch-up.</itunes:summary>
@@ -17,6 +17,20 @@
 <image><url>https://agarwal-sudhanshu.github.io/tech-on-the-go/cover.jpg</url><title>Tech On The Go with Sudhanshu</title><link>https://agarwal-sudhanshu.github.io/tech-on-the-go/</link></image>
 <itunes:category text="Technology"/>
 <itunes:owner><itunes:name>Sudhanshu Agarwal</itunes:name><itunes:email>agarwal.sudh@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>Gemini chat title leak, Anthropic pretraining block, Artex hacker tool</title>
+<link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-21</link>
+<description><![CDATA[<p>A researcher found Gemini streamed other people&#x27;s chat titles. Anthropic&#x27;s pretraining research block draws backlash from Nvidia and Musk, and a Chinese researcher&#x27;s Artex tool became popular with hackers. Also: viral GPT six point three Astra clips, Bun one point five, Quest Diagnostics and GitHub Copilot Fusion.</p><p>Stories covered:</p><ul><li>Researcher: Gemini streamed other users&#x27; chat titles &mdash; Sources: <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News</a></li><li>Anthropic&#x27;s pretraining research block draws backlash &mdash; Sources: <a href="https://www.techmeme.com/261220/p18#a261220p18">Techmeme</a>, <a href="https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence">The Next Web</a>, <a href="https://github.com/LEXUGE/robotic">Hacker News</a></li><li>Artex security tool became a hacker favorite &mdash; Sources: <a href="https://www.techmeme.com/261220/p20#a261220p20">Techmeme</a></li><li>Viral clips test GPT-6.3 Astra&#x27;s privacy limits &mdash; Sources: <a href="https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents">The Next Web</a></li><li>Bun 1.5 adds compiler, cuts Claude Code use 40% &mdash; Sources: <a href="https://www.techmeme.com/261220/p16#a261220p16">Techmeme</a></li><li>Quest Diagnostics breach exposed about 2.45M people &mdash; Sources: <a href="https://www.techmeme.com/261220/p12#a261220p12">Techmeme</a></li><li>GitHub Copilot Fusion picks models turn by turn &mdash; Sources: <a href="https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</a></li></ul>]]></description>
+<content:encoded><![CDATA[<p>A researcher found Gemini streamed other people&#x27;s chat titles. Anthropic&#x27;s pretraining research block draws backlash from Nvidia and Musk, and a Chinese researcher&#x27;s Artex tool became popular with hackers. Also: viral GPT six point three Astra clips, Bun one point five, Quest Diagnostics and GitHub Copilot Fusion.</p><p>Stories covered:</p><ul><li>Researcher: Gemini streamed other users&#x27; chat titles &mdash; Sources: <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News</a></li><li>Anthropic&#x27;s pretraining research block draws backlash &mdash; Sources: <a href="https://www.techmeme.com/261220/p18#a261220p18">Techmeme</a>, <a href="https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence">The Next Web</a>, <a href="https://github.com/LEXUGE/robotic">Hacker News</a></li><li>Artex security tool became a hacker favorite &mdash; Sources: <a href="https://www.techmeme.com/261220/p20#a261220p20">Techmeme</a></li><li>Viral clips test GPT-6.3 Astra&#x27;s privacy limits &mdash; Sources: <a href="https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents">The Next Web</a></li><li>Bun 1.5 adds compiler, cuts Claude Code use 40% &mdash; Sources: <a href="https://www.techmeme.com/261220/p16#a261220p16">Techmeme</a></li><li>Quest Diagnostics breach exposed about 2.45M people &mdash; Sources: <a href="https://www.techmeme.com/261220/p12#a261220p12">Techmeme</a></li><li>GitHub Copilot Fusion picks models turn by turn &mdash; Sources: <a href="https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</a></li></ul>]]></content:encoded>
+<itunes:summary>A researcher found Gemini streamed other people&apos;s chat titles. Anthropic&apos;s pretraining research block draws backlash from Nvidia and Musk, and a Chinese researcher&apos;s Artex tool became popular with hackers. Also: viral GPT six point three Astra clips, Bun one point five, Quest Diagnostics and GitHub Copilot Fusion.</itunes:summary>
+<enclosure url="https://agarwal-sudhanshu.github.io/tech-on-the-go/episodes/2026-12-21.mp3" length="3157558" type="audio/mpeg"/>
+<guid isPermaLink="false">58a28d36-b212-5a0a-aa19-e18fd26bca50</guid>
+<pubDate>Mon, 21 Dec 2026 05:35:37 +0530</pubDate>
+<itunes:duration>00:04:16</itunes:duration>
+<itunes:author>Sudhanshu Agarwal</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Acronis plugin flaws exploited, State Dept systems offline</title>
 <link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-20</link>
