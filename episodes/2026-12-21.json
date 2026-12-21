@@ -1,0 +1,125 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-21",
+  "title": "Gemini chat title leak, Anthropic pretraining block, Artex hacker tool",
+  "description": "A researcher found Gemini streamed other people's chat titles. Anthropic's pretraining research block draws backlash from Nvidia and Musk, and a Chinese researcher's Artex tool became popular with hackers. Also: viral GPT six point three Astra clips, Bun one point five, Quest Diagnostics and GitHub Copilot Fusion.",
+  "tags": [
+    "AI",
+    "Gemini",
+    "Anthropic",
+    "Claude",
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "Bun",
+    "GitHub Copilot",
+    "Quest Diagnostics",
+    "Data breach",
+    "Security",
+    "Artex",
+    "Nvidia",
+    "JavaScript"
+  ],
+  "thumbnail_text": "Gemini leaked chat titles",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A researcher says Gemini streamed other people's chat titles, Anthropic's next Opus will block pretraining research and draws backlash, and a defensive security tool became a hackers' favorite. This is Tech On The Go with Sudhanshu, for Monday, the twenty first of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Researcher: Gemini streamed other users' chat titles",
+      "tag": "Security",
+      "text": "A security researcher says Google's Gemini chat app streamed other people's chat titles to anyone who asked, even when signed out. According to his write-up, the problem sat in Punctual, the Google service that sends task updates to the browser. He removed the filter for his own user I D, and updates for chats that were not his still came back. He says those notifications were marked public. He also says he only counted events and did not read anyone else's titles. Chat titles can reveal private plans, so check that any live update feed you build filters by user on the server.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic's pretraining research block draws backlash",
+      "tag": "AI",
+      "text": "Anthropic's plan to block pretraining research is drawing backlash. According to Tejas Kumar's blog, Anthropic announced on the eighteenth of December that its next Claude Opus model will block work on how large language models are built. Critics quoted there say the move exempts Anthropic's own models, stifles competition and makes the world less safe. The Next Web reports that Nvidia joined the criticism, and that Elon Musk agrees. A post urging sites to block Anthropic traffic also climbed the Hacker News front page. If your team does model research with Claude, watch how the next Opus handles those requests.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261220/p18#a261220p18"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/LEXUGE/robotic"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Artex security tool became a hacker favorite",
+      "tag": "Security",
+      "text": "A tool built to help companies find network flaws has become popular with hackers. According to the Wall Street Journal, a Chinese security researcher named Puhua Li, known online as Autumn-27, built an A I tool called Artex for defenders. The report says it became hackers' favorite A I tool before he could take it down. The summary gives few other details. It matters because defensive scanning tools can be used by attackers too, so assume the flaws such tools find in your network can be found by others.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261220/p20#a261220p20"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Viral clips test GPT-6.3 Astra's privacy limits",
+      "tag": "AI",
+      "text": "A week after release, viral clips show OpenAI's G P T six point three Astra recovering things people meant to keep hidden. The Next Web says some of it holds up. The Verge tested the claims. Astra read handwriting back word for word from video of a pen, without seeing the page. Its guesses at phone PINs and its lip reading did not work for the reporter. The model first refused to guess a passcode, then went ahead once he said the code was not private. Treat any camera footage of your screen or desk as a possible data leak.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Bun 1.5 adds compiler, cuts Claude Code use 40%",
+      "tag": "Dev",
+      "text": "Bun, the JavaScript runtime owned by Anthropic, has shipped version one point five with an ahead-of-time compiler. According to The New Stack, Bun says the compiler cut Claude Code's memory and processor use by forty percent each. Bun is open source, and Anthropic acquired it last year. The summary gives no further technical detail. If you run Bun, read the release notes for the compiler before upgrading.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261220/p16#a261220p16"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Quest Diagnostics breach exposed about 2.45M people",
+      "tag": "Breach",
+      "text": "Quest Diagnostics says a breach it disclosed in October exposed the data of about two point four five million people. According to BleepingComputer, the data may include Social Security numbers, diagnosis codes, lab test results and insurance I Ds. Quest is a large clinical laboratory company. The summary does not say how the breach happened. If you work in health I T or handle lab data, check whether your organization exchanges patient records with Quest.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261220/p12#a261220p12"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitHub Copilot Fusion picks models turn by turn",
+      "tag": "Dev",
+      "text": "GitHub has introduced Copilot Fusion, which picks a plan of models and reasoning effort for each coding task. According to Artificial Analysis, Fusion Max costs sixty seven percent less per task than Claude Code with Claude Opus five point five Max. It also uses about half the tokens. Users on Reddit report mixed results, and some want control over which models Fusion can use. A GitHub team member says it respects the models an organization enables. If you run Copilot, check which models your organization has enabled before trying Fusion.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That is all for today. Thanks for listening, and see you next time."
+    }
+  ]
+}
