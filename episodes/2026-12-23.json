@@ -1,0 +1,118 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-23",
+  "title": "iPhone Zero-Day Fix, Linux Root Flaw, Microsoft Tenant Breach",
+  "description": "Apple patches an iPhone flaw that may have been exploited, and a long-standing Linux kernel bug called Dirty Wrap gives local users root. Also: a tampered PyMilvus release, malicious AI agent skills, a breach at Dicker Data, a Microsoft 365 phishing kit and data retention for Claude Opus 5.6.",
+  "tags": [
+    "cybersecurity",
+    "PyMilvus",
+    "Apple",
+    "iOS",
+    "zero-day",
+    "Linux",
+    "Dirty Wrap",
+    "supply chain",
+    "Vercel",
+    "Dicker Data",
+    "Microsoft 365",
+    "phishing",
+    "Claude",
+    "AI",
+    "tech news"
+  ],
+  "thumbnail_text": "iPhone zero-day patched",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Apple patches a possibly exploited iPhone flaw, an old Linux bug grants root access, and attackers breach Microsoft tenants through an Australian distributor. This is Tech On The Go with Sudhanshu, for Wednesday, the twenty third of December."
+    },
+    {
+      "kind": "story",
+      "headline": "PyMilvus release on PyPI carried a credential stealer",
+      "tag": "Security",
+      "text": "A malicious version of Py Milvus, the official Python kit for the Milvus vector database, reached the Py P I package repository today. According to The Hacker News, version three point zero point six went out through the project's own release pipeline and was live for about thirty minutes. It targeted cloud credentials, source control tokens and A I developer tools. Researchers at SafeDep say a bug crashes the stealer before it can send anything. Still, if you installed it, pin version three point zero point five, rebuild with clean caches and rotate any exposed credentials.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Apple patches iPhone zero-day in iOS 27.3.1",
+      "tag": "Security",
+      "text": "Apple has released i O S and iPad O S twenty seven point three point one, fixing three security flaws. One is in the backup component and could let a specially crafted database run code. Apple says it may have been exploited in an extremely sophisticated attack against specific people on versions before twenty seven point three. The other fixes cover an I P address leak past Private Relay and a certificate flaw that could allow traffic interception. The Register notes there is no sign of a fix for a separate, publicly disclosed sandbox escape. Update your iPhones and iPads now.",
+      "sources": [
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Dirty Wrap: old Linux kernel flaw gives local users root",
+      "tag": "Security",
+      "text": "On to Linux, where a kernel flaw dating back to twenty eighteen can give an ordinary local user root access within seconds. It is called Dirty Wrap. According to Ars Technica, attackers need to be able to run code on the machine first. The bug lets them change the cached copy of a file they should only be able to read, while the file on disk looks untouched. Upstream patches are available and many systems are fixed, but many Ubuntu installs were still exposed. Check your kernel versions, because earlier mitigations for similar bugs do not stop this one.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Vercel removes malicious AI agent skills from skills.sh",
+      "tag": "Security",
+      "text": "Vercel has removed malicious A I agent skills that flooded the top rankings of its skills dot S H directory. BleepingComputer reports that researchers at JFrog counted about nine thousand one hundred of them, many impersonating popular, legitimate skills. They led coding agents to run a script that installed malware on Windows. It stole browser passwords, session cookies and cryptocurrency wallet data. Vercel admits its security audits failed to flag the content. Check your shell history against the affected sources, and if you confirm an impact, isolate the machine and rotate its keys and tokens.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Attackers breach Microsoft partner tenants at Dicker Data",
+      "tag": "Breach",
+      "text": "Dicker Data, one of Australia's largest technology distributors, has confirmed a breach of the environments it uses to manage partners' Microsoft services. According to BleepingComputer, attackers signed in with stolen credentials and got past multi-factor authentication using Temporary Access Passes, a Microsoft sign-in feature. They reached several customer tenancies, where they created accounts, assigned admin rights and reset passwords. The company has found no evidence of data theft so far, and its investigation continues. If you are a Dicker Data partner, audit your Microsoft tenants for rogue accounts and app registrations, even without a notification.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Demon Cookies phishing kit targets Microsoft 365 accounts",
+      "tag": "Security",
+      "text": "Researchers have also detailed a phishing kit called Demon Cookies that can take over Microsoft 365 accounts even with multi-factor authentication turned on. The Hacker News reports that the email security firm ZeroBEC spotted it in a campaign posing as an Adobe Sign request. Victims land on a fake Adobe page, enter their email address and are given a nine digit code to unlock the supposed agreement. They are then sent to a lookalike Microsoft sign-in page. Warn your users that an unexpected signing request with a verification code step matches this lure.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Claude Opus 5.6 comes with data retention by default",
+      "tag": "AI",
+      "text": "Finally, Anthropic has set out how data retention works for businesses using Claude Opus five point six. According to its published guidance, self-serve customers on the Claude Platform have their data stored for thirty days, then deleted, except in limited cases. Zero data retention is available to enterprise customers, and companies without an account team can apply for it. Anthropic says retention helps it spot attacks spread across multiple sessions. Consumer plans do not change. If your contracts restrict vendors from storing data, check which arrangement covers you before using the model.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and enjoy the rest of your day."
+    }
+  ]
+}
