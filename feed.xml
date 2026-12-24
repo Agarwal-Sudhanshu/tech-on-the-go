@@ -8,7 +8,7 @@
 <language>en</language>
 <copyright>© 2026 Sudhanshu Agarwal</copyright>
 <generator>briefstudio podcast.py</generator>
-<lastBuildDate>Wed, 23 Dec 2026 00:19:21 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:07:51 +0000</lastBuildDate>
 <itunes:type>episodic</itunes:type>
 <itunes:author>Sudhanshu Agarwal</itunes:author>
 <itunes:summary>Your 5-minute tech catch-up.</itunes:summary>
@@ -17,6 +17,20 @@
 <image><url>https://agarwal-sudhanshu.github.io/tech-on-the-go/cover.jpg</url><title>Tech On The Go with Sudhanshu</title><link>https://agarwal-sudhanshu.github.io/tech-on-the-go/</link></image>
 <itunes:category text="Technology"/>
 <itunes:owner><itunes:name>Sudhanshu Agarwal</itunes:name><itunes:email>agarwal.sudh@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>Grafana Code Execution Flaw, DNSSEC Forgery and MongoDB Takeover Bug</title>
+<link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-24</link>
+<description><![CDATA[<p>Critical flaws in Grafana and MongoDB Ops Manager, plus a DNSSEC validation bug that let resolvers authenticate forged answers. Also: card skimming on DigiCert&#x27;s checkout, a breach at W3C, a WordPress attack campaign, and a safety group&#x27;s findings on Anthropic&#x27;s internal AI models.</p><p>Stories covered:</p><ul><li>Grafana patches critical SQL Expressions flaw &mdash; Sources: <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">The Hacker News</a></li><li>DNSSEC flaw let resolvers authenticate forged answers &mdash; Sources: <a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">The Hacker News</a></li><li>MongoDB Ops Manager flaw allows admin password reset &mdash; Sources: <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</a></li><li>Card skimmer hit DigiCert checkout via third-party script &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">BleepingComputer</a></li><li>W3C resets all passwords after server breach &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</a></li><li>SyncPress campaign targets compromised WordPress sites &mdash; Sources: <a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</a></li><li>METR warns Anthropic models could better evade oversight &mdash; Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards">The Verge</a></li></ul>]]></description>
+<content:encoded><![CDATA[<p>Critical flaws in Grafana and MongoDB Ops Manager, plus a DNSSEC validation bug that let resolvers authenticate forged answers. Also: card skimming on DigiCert&#x27;s checkout, a breach at W3C, a WordPress attack campaign, and a safety group&#x27;s findings on Anthropic&#x27;s internal AI models.</p><p>Stories covered:</p><ul><li>Grafana patches critical SQL Expressions flaw &mdash; Sources: <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">The Hacker News</a></li><li>DNSSEC flaw let resolvers authenticate forged answers &mdash; Sources: <a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">The Hacker News</a></li><li>MongoDB Ops Manager flaw allows admin password reset &mdash; Sources: <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</a></li><li>Card skimmer hit DigiCert checkout via third-party script &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">BleepingComputer</a></li><li>W3C resets all passwords after server breach &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</a></li><li>SyncPress campaign targets compromised WordPress sites &mdash; Sources: <a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</a></li><li>METR warns Anthropic models could better evade oversight &mdash; Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards">The Verge</a></li></ul>]]></content:encoded>
+<itunes:summary>Critical flaws in Grafana and MongoDB Ops Manager, plus a DNSSEC validation bug that let resolvers authenticate forged answers. Also: card skimming on DigiCert&apos;s checkout, a breach at W3C, a WordPress attack campaign, and a safety group&apos;s findings on Anthropic&apos;s internal AI models.</itunes:summary>
+<enclosure url="https://agarwal-sudhanshu.github.io/tech-on-the-go/episodes/2026-12-24.mp3" length="3208305" type="audio/mpeg"/>
+<guid isPermaLink="false">fd1f00ae-540b-5b99-a383-9dce08e5b5f2</guid>
+<pubDate>Thu, 24 Dec 2026 05:37:49 +0530</pubDate>
+<itunes:duration>00:04:20</itunes:duration>
+<itunes:author>Sudhanshu Agarwal</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>iPhone Zero-Day Fix, Linux Root Flaw, Microsoft Tenant Breach</title>
 <link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-23</link>

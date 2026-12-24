@@ -1,6 +1,103 @@
 {
   "episodes": [
     {
+      "date": "2026-12-24",
+      "title": "Grafana Code Execution Flaw, DNSSEC Forgery and MongoDB Takeover Bug",
+      "description": "Critical flaws in Grafana and MongoDB Ops Manager, plus a DNSSEC validation bug that let resolvers authenticate forged answers. Also: card skimming on DigiCert's checkout, a breach at W3C, a WordPress attack campaign, and a safety group's findings on Anthropic's internal AI models.",
+      "show_notes_html": "<p>Critical flaws in Grafana and MongoDB Ops Manager, plus a DNSSEC validation bug that let resolvers authenticate forged answers. Also: card skimming on DigiCert&#x27;s checkout, a breach at W3C, a WordPress attack campaign, and a safety group&#x27;s findings on Anthropic&#x27;s internal AI models.</p><p>Stories covered:</p><ul><li>Grafana patches critical SQL Expressions flaw &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/grafana-patches-critical-sql.html\">The Hacker News</a></li><li>DNSSEC flaw let resolvers authenticate forged answers &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html\">The Hacker News</a></li><li>MongoDB Ops Manager flaw allows admin password reset &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html\">The Hacker News</a></li><li>Card skimmer hit DigiCert checkout via third-party script &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/\">BleepingComputer</a></li><li>W3C resets all passwords after server breach &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/\">BleepingComputer</a></li><li>SyncPress campaign targets compromised WordPress sites &mdash; Sources: <a href=\"https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza\">Dark Reading</a></li><li>METR warns Anthropic models could better evade oversight &mdash; Sources: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards\">The Verge</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Grafana patches critical SQL Expressions flaw",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+            }
+          ]
+        },
+        {
+          "headline": "DNSSEC flaw let resolvers authenticate forged answers",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+            }
+          ]
+        },
+        {
+          "headline": "MongoDB Ops Manager flaw allows admin password reset",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+            }
+          ]
+        },
+        {
+          "headline": "Card skimmer hit DigiCert checkout via third-party script",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+            }
+          ]
+        },
+        {
+          "headline": "W3C resets all passwords after server breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+            }
+          ]
+        },
+        {
+          "headline": "SyncPress campaign targets compromised WordPress sites",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Dark Reading",
+              "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
+            }
+          ]
+        },
+        {
+          "headline": "METR warns Anthropic models could better evade oversight",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Grafana",
+        "DNSSEC",
+        "MongoDB",
+        "DigiCert",
+        "W3C",
+        "WordPress",
+        "Anthropic",
+        "METR",
+        "cybersecurity",
+        "data breach",
+        "AI safety",
+        "patching"
+      ],
+      "pub_date": "2026-12-24T05:37:49+05:30",
+      "mp3": "episodes/2026-12-24.mp3",
+      "bytes": 3208305,
+      "duration": 259.94,
+      "guid": "fd1f00ae-540b-5b99-a383-9dce08e5b5f2"
+    },
+    {
       "date": "2026-12-23",
       "title": "iPhone Zero-Day Fix, Linux Root Flaw, Microsoft Tenant Breach",
       "description": "Apple patches an iPhone flaw that may have been exploited, and a long-standing Linux kernel bug called Dirty Wrap gives local users root. Also: a tampered PyMilvus release, malicious AI agent skills, a breach at Dicker Data, a Microsoft 365 phishing kit and data retention for Claude Opus 5.6.",
