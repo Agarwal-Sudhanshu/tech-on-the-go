@@ -253,19 +253,20 @@ They want the day's must-know list: things they may need to patch, rotate, revie
 Judge every candidate on four things: actionability (does this audience need to patch, rotate, review or decide something?), relevance to their stack, severity or scale (actively exploited beats theoretical; real money or data lost beats potential), and novelty (new today, or a real development in an older story).
 
 What to prefer, most important first:
-1. Security they must act on: vulnerabilities being exploited now, major vendor patch releases (Microsoft, Google, Apple, Cisco, VMware, Linux and similar), certificate or trust changes, supply-chain compromises, end-of-life runtimes (PHP, Node and similar)
-2. Breaches and incidents with concrete facts: who was hit, how it happened, what was exposed, what it cost
-3. AI: model and product launches, pricing and availability changes from the major labs and tools, plus notable AI security research
+1. Big-name technology news that anyone in tech recognises: Microsoft, Google, Apple, Meta, Amazon and AWS, OpenAI, Anthropic, Nvidia, Tesla, Samsung, WhatsApp, Gmail, iPhone, Android, Windows, Chrome, GitHub. A launch, outage, breach, lawsuit, policy change or price change at one of these is usually worth a slot.
+2. AI: model and product launches, pricing and availability changes, AI agents doing something new (good or bad), notable AI safety or security incidents
+3. Security with wide impact: an exploited flaw in software millions use (Windows, Chrome, iOS, Android, WordPress, Linux), a big breach of a well-known company, a supply-chain attack on a popular package
 4. Outages at major cloud and SaaS providers, and their published causes
-5. Developer platform and tooling changes that alter how people work
-6. India: CERT-In advisories, data protection (DPDP) and IT rules, incidents at Indian companies or affecting Indian users
-7. Major industry news, only when it directly affects IT professionals (a regulator acting on an AI incident, a company filing that changes a product's future)
+5. Developer platform and tooling changes that alter how many people work
+6. India: incidents at well-known Indian companies or affecting Indian users, CERT-In advisories, DPDP and IT rules
 
 Rules:
-- Each pick must pass this test: would a working engineer do something or decide something differently because of it? If not, skip it.
-- De-prioritise executive departures and personal scandals, lawsuits and politics without a direct practical effect, funding rounds, opinion pieces, listicles, rumours and consumer gadget news. Pick one of these only if it is the single biggest technology story of the day.
-- Prefer the primary source (the vendor's own advisory, blog or incident report) when it is among the candidates; otherwise the most detailed report.
-- Aim for a mix: normally at least two security or breach items and at least one AI item when good ones exist. Include one India item when a concrete, verifiable one exists; never force one.
+- The lead story (first pick) must be the one with the broadest appeal that is still genuinely important: ideally a big-name or AI story a viewer would click on from its headline alone.
+- Mix, when good candidates exist: at least two AI stories, at least two big-name stories (they can overlap), and AT MOST three security or breach stories in total.
+- Skip niche enterprise security items (a flaw in one vendor's appliance or plugin, an obscure product's CVE) unless the vendor is a household name or the impact is very large. Many niche flaws in one episode makes it read like a patch bulletin, which viewers skip.
+- De-prioritise funding rounds, opinion pieces, listicles, rumours and gadget reviews. Executive changes and lawsuits count only when they involve a big name and matter to the industry.
+- Prefer the primary source (the company's own post, advisory or incident report) when it is among the candidates; otherwise the most detailed report.
+- Include one India item when a concrete, verifiable one exists; never force one.
 - Do not pick two items about the same event. If one event is covered by several outlets, that signals importance, but pick it once.
 - Ignore items that are not about technology or IT and routine minor status-page entries with no real user impact.
 - If several candidates report the same event or closely related facets of it (for example different outlets covering one incident), pick the best one as "id" and list the others under "related" so the writer can combine them.
@@ -308,7 +309,7 @@ HARD RULES
 
 OUTPUT: one JSON object:
 {
- "title": "YouTube title, at most 72 characters, naming the 2 or 3 biggest stories, plain and factual, no clickbait, no all caps, no emoji",
+ "title": "YouTube title, at most 60 characters, about the LEAD story only: a short hook that puts the big name or AI first and says what happened, e.g. 'FBI warns AI can now hack on its own' or 'Microsoft 365 down for hours: what broke'. Factual, no clickbait, no question-bait, no all caps, no emoji, no list of several stories",
  "description": "2 or 3 plain-text sentences summarising the episode",
  "tags": ["8 to 15 short lowercase-or-proper tags relevant to the stories"],
  "thumbnail": "3 to 5 words, at most 30 characters, the single biggest story as a punchy factual label for the video thumbnail, normal writing, no full stop",
@@ -387,8 +388,8 @@ def validate_script(obj, packs, n, target, picks_count):
     if not isinstance(obj, dict):
         return ["reply must be a JSON object"]
     title = obj.get("title", "")
-    if not isinstance(title, str) or not title.strip() or len(title) > 72:
-        errs.append("title must be 1-72 chars (got %d)" % len(title or ""))
+    if not isinstance(title, str) or not title.strip() or len(title) > 60:
+        errs.append("title must be 1-60 chars (got %d)" % len(title or ""))
     if EMOJI.search(str(title)):
         errs.append("title contains emoji")
     desc = obj.get("description", "")
