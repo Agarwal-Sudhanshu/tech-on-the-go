@@ -1,6 +1,121 @@
 {
   "episodes": [
     {
+      "date": "2026-12-25",
+      "title": "Meta ordered to halt smart glasses sales in Netherlands",
+      "description": "A Dutch court orders Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Also: Nvidia's AI model ambitions, an unpatched Windows SMB flaw, and attacks on PaperCut print servers.",
+      "show_notes_html": "<p>A Dutch court orders Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Also: Nvidia&#x27;s AI model ambitions, an unpatched Windows SMB flaw, and attacks on PaperCut print servers.</p><p>Stories covered:</p><ul><li>Dutch court orders Meta to stop selling smart glasses &mdash; Sources: <a href=\"https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands\">The Verge</a>, <a href=\"https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/\">TechCrunch</a>, <a href=\"https://www.techmeme.com/261224/p16#a261224p16\">Techmeme</a></li><li>Jensen Huang: Nvidia will be a frontier AI model company &mdash; Sources: <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">Hacker News</a></li><li>Unpatched Windows SMB flaw: Microsoft shares mitigations &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/\">BleepingComputer</a>, <a href=\"https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418\">The Register Security</a></li><li>India proposes interoperability for messaging apps &mdash; Sources: <a href=\"https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/\">Inc42</a></li><li>Sam Altman proposes a new federal AI safety agency &mdash; Sources: <a href=\"https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/\">TechCrunch</a></li><li>PaperCut servers hit by AI-assisted zero-day attacks &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/\">BleepingComputer</a>, <a href=\"https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html\">The Hacker News</a></li><li>Report: backdoor in upstream anacron since December 2025 &mdash; Sources: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">Hacker News</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Dutch court orders Meta to stop selling smart glasses",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261224/p16#a261224p16"
+            }
+          ]
+        },
+        {
+          "headline": "Jensen Huang: Nvidia will be a frontier AI model company",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+            }
+          ]
+        },
+        {
+          "headline": "Unpatched Windows SMB flaw: Microsoft shares mitigations",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+            },
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+            }
+          ]
+        },
+        {
+          "headline": "India proposes interoperability for messaging apps",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Inc42",
+              "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/"
+            }
+          ]
+        },
+        {
+          "headline": "Sam Altman proposes a new federal AI safety agency",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            }
+          ]
+        },
+        {
+          "headline": "PaperCut servers hit by AI-assisted zero-day attacks",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+            }
+          ]
+        },
+        {
+          "headline": "Report: backdoor in upstream anacron since December 2025",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Meta",
+        "smart glasses",
+        "GDPR",
+        "Nvidia",
+        "AI",
+        "Windows SMB",
+        "Samba",
+        "PaperCut",
+        "OpenAI",
+        "Sam Altman",
+        "MeitY",
+        "interoperability",
+        "anacron",
+        "cybersecurity"
+      ],
+      "pub_date": "2026-12-25T05:21:08+05:30",
+      "mp3": "episodes/2026-12-25.mp3",
+      "bytes": 3489712,
+      "duration": 283.4,
+      "guid": "70b93110-dcb6-5f8e-a51b-66ae94f79f39"
+    },
+    {
       "date": "2026-12-24",
       "title": "Grafana Code Execution Flaw, DNSSEC Forgery and MongoDB Takeover Bug",
       "description": "Critical flaws in Grafana and MongoDB Ops Manager, plus a DNSSEC validation bug that let resolvers authenticate forged answers. Also: card skimming on DigiCert's checkout, a breach at W3C, a WordPress attack campaign, and a safety group's findings on Anthropic's internal AI models.",
