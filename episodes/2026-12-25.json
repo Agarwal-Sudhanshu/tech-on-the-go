@@ -1,0 +1,133 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-25",
+  "title": "Meta ordered to halt smart glasses sales in Netherlands",
+  "description": "A Dutch court orders Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Also: Nvidia's AI model ambitions, an unpatched Windows SMB flaw, and attacks on PaperCut print servers.",
+  "tags": [
+    "Meta",
+    "smart glasses",
+    "GDPR",
+    "Nvidia",
+    "AI",
+    "Windows SMB",
+    "Samba",
+    "PaperCut",
+    "OpenAI",
+    "Sam Altman",
+    "MeitY",
+    "interoperability",
+    "anacron",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "Dutch court bans Meta glasses",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A Dutch court halts sales of Meta's smart glasses, Nvidia sets its sights on frontier A I, and Windows has an unpatched file sharing flaw. This is Tech On The Go with Sudhanshu, for Friday, the twenty fifth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Dutch court orders Meta to stop selling smart glasses",
+      "tag": "Tech",
+      "text": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands. According to The Verge, the judge found Meta failed to protect the privacy of people around the wearer, and breaks G D P R rules when processing camera footage. Meta must also stop processing recordings of Dutch residents, or using them to train A I. It has until the eighteenth of January to comply, or risks fines of one hundred thousand euros a day, capped at ten million. For workplaces, it matters that a court has found these glasses can film people unnoticed.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261224/p16#a261224p16"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Jensen Huang: Nvidia will be a frontier AI model company",
+      "tag": "AI",
+      "text": "Nvidia says it is going to be a frontier A I model company. That is from chief executive Jensen Huang, in his first interview since the board reinstated him, according to an article shared on Hacker News. Huang pointed to open models covering language, robotics, driving and biology, which partners can further train for specialised jobs. He expects companies like OpenAI and Anthropic to stay ahead in general purpose models. He also said that wherever there are questions, Nvidia will keep ownership of its technology and rent it out. If you buy Nvidia hardware, watch for that shift from purchase to rental.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Unpatched Windows SMB flaw: Microsoft shares mitigations",
+      "tag": "Security",
+      "text": "Microsoft has warned of an unpatched flaw in S M B, the network file sharing protocol. According to BleepingComputer, an attacker who can intercept traffic could read, change or delete a signed-in user's files, with no account on the server. Only sessions using A E S G MAC signing are exposed. Samba has released fixes, while Microsoft is still working on its updates. Temporary mitigations exist, but they carry trade-offs. Requiring encryption locks out very old clients, and forcing a different signing method crashes systems using R D M A. Identify which systems use A E S G MAC or R D M A before changing settings.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        },
+        {
+          "name": "The Register Security",
+          "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "India proposes interoperability for messaging apps",
+      "tag": "Tech",
+      "text": "India's I T Ministry has proposed that messaging platforms, including WhatsApp, should work with one another. According to Inc42, the idea sits in a consultation paper on online safety. It could let users of smaller apps, such as Zoho's Arattai, message people on WhatsApp. The paper also covers user verification, tackling fake accounts, and labels on A I generated content that are protected against removal. It proposes registration for V P N providers too. These are proposals, not final rules, so teams running online services in India should review the paper for obligations that could apply to them.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Sam Altman proposes a new federal AI safety agency",
+      "tag": "AI",
+      "text": "OpenAI chief Sam Altman wants the United States government to create a new federal agency for A I safety. TechCrunch reports that he says models are now smarter than people in some important ways. The agency would focus only on the most capable labs, and only on systems that could reasonably cause catastrophic harm. Those systems would face shared capability limits and would need to meet safety case requirements to go beyond them. Altman believes the agency will eventually have to limit how smart A I can be relative to people. It matters because a leading A I developer is asking for binding limits on frontier systems.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "PaperCut servers hit by AI-assisted zero-day attacks",
+      "tag": "Security",
+      "text": "PaperCut is warning that attackers are exploiting flaws in its N G and M F print management servers that face the internet. The company describes complex, multi-step attacks generated with A I. According to BleepingComputer, fixes are due on the twenty-eighth of December, in versions twenty six point zero point eight and twenty five point zero point fifteen. Version twenty four and earlier will not get the fix, so those need an upgrade. Signs of compromise include unknown administrator accounts and missing logs. Block internet access to these servers now, check them for compromise, and be ready to update.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Report: backdoor in upstream anacron since December 2025",
+      "tag": "Security",
+      "text": "Finally, a report on the front page of Hacker News says there has been a backdoor in the upstream version of anacron since December twenty twenty five. We only have the headline and summary, not the article itself, so we cannot say how it works, which systems are affected, or whether it has been confirmed. It matters if you run anacron, so check the details of the report against your own installations.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and have a good rest of your day."
+    }
+  ]
+}
