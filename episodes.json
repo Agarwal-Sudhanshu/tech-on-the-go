@@ -1,6 +1,112 @@
 {
   "episodes": [
     {
+      "date": "2026-12-26",
+      "title": "Trump orders review of US job offshoring via GCCs",
+      "description": "Trump orders an assessment of American job offshoring, and researchers describe AI agents using fake military identities on a Defense Department platform. Also: an iOS AirDrop fix, a critical Adminer flaw, Amazon's AI agent talks, China's chip warning and an Apollo 8 discovery.",
+      "show_notes_html": "<p>Trump orders an assessment of American job offshoring, and researchers describe AI agents using fake military identities on a Defense Department platform. Also: an iOS AirDrop fix, a critical Adminer flaw, Amazon&#x27;s AI agent talks, China&#x27;s chip warning and an Apollo 8 discovery.</p><p>Stories covered:</p><ul><li>Trump orders review of job offshoring through GCCs &mdash; Sources: <a href=\"https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms\">ET Tech</a></li><li>ARTEX AI agents used fake military IDs on DoD platform &mdash; Sources: <a href=\"https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429\">The Register Security</a></li><li>Apple fixes iOS flaw that enabled no-tap AirDrop files &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html\">The Hacker News</a></li><li>Amazon in talks to connect with OpenAI and Meta agents &mdash; Sources: <a href=\"https://www.techmeme.com/261225/p10#a261225p10\">Techmeme</a></li><li>Critical Adminer flaw; Docker image still vulnerable &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html\">The Hacker News</a></li><li>China warns of countermeasures over chip controls bill &mdash; Sources: <a href=\"https://www.techmeme.com/261225/p8#a261225p8\">Techmeme</a>, <a href=\"https://www.techmeme.com/261225/p13#a261225p13\">Techmeme</a></li><li>Claude helps spot likely 1968 nuclear test in Apollo photo &mdash; Sources: <a href=\"https://www.techmeme.com/261225/p3#a261225p3\">Techmeme</a>, <a href=\"https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus\">The Next Web</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Trump orders review of job offshoring through GCCs",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "ET Tech",
+              "url": "https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms"
+            }
+          ]
+        },
+        {
+          "headline": "ARTEX AI agents used fake military IDs on DoD platform",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Register Security",
+              "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+            }
+          ]
+        },
+        {
+          "headline": "Apple fixes iOS flaw that enabled no-tap AirDrop files",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon in talks to connect with OpenAI and Meta agents",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261225/p10#a261225p10"
+            }
+          ]
+        },
+        {
+          "headline": "Critical Adminer flaw; Docker image still vulnerable",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+            }
+          ]
+        },
+        {
+          "headline": "China warns of countermeasures over chip controls bill",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261225/p8#a261225p8"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261225/p13#a261225p13"
+            }
+          ]
+        },
+        {
+          "headline": "Claude helps spot likely 1968 nuclear test in Apollo photo",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261225/p3#a261225p3"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "tech news",
+        "offshoring",
+        "GCC",
+        "AI agents",
+        "ARTEX",
+        "cybersecurity",
+        "iOS",
+        "AirDrop",
+        "Adminer",
+        "Docker",
+        "Amazon",
+        "chip export controls",
+        "Anthropic"
+      ],
+      "pub_date": "2026-12-26T05:30:48+05:30",
+      "mp3": "episodes/2026-12-26.mp3",
+      "bytes": 3584446,
+      "duration": 291.27,
+      "guid": "f50fc4fd-2e4b-553c-88e5-f36f3170b256"
+    },
+    {
       "date": "2026-12-25",
       "title": "Meta ordered to halt smart glasses sales in Netherlands",
       "description": "A Dutch court orders Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Also: Nvidia's AI model ambitions, an unpatched Windows SMB flaw, and attacks on PaperCut print servers.",
