@@ -1,6 +1,135 @@
 {
   "episodes": [
     {
+      "date": "2026-12-28",
+      "title": "Google moves to stop Gemini helping break encryption",
+      "description": "Google is adding safeguards so Gemini can't help break widely used cryptography, and Trump says he won't sign a chip export bill but will let it move forward. Also: reported AI-driven attacks on Chinese payment firms, a Claude session incident, and unauthorized access to some Mistral sandboxes.",
+      "show_notes_html": "<p>Google is adding safeguards so Gemini can&#x27;t help break widely used cryptography, and Trump says he won&#x27;t sign a chip export bill but will let it move forward. Also: reported AI-driven attacks on Chinese payment firms, a Claude session incident, and unauthorized access to some Mistral sandboxes.</p><p>Stories covered:</p><ul><li>Google adds Gemini safeguards against breaking encryption &mdash; Sources: <a href=\"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\">Google DeepMind</a>, <a href=\"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\">TechCrunch</a>, <a href=\"https://www.techmeme.com/261227/p9#a261227p9\">Techmeme</a></li><li>Trump won&#x27;t sign chip export bill but will let it advance &mdash; Sources: <a href=\"https://www.techmeme.com/261227/p13#a261227p13\">Techmeme</a>, <a href=\"https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\">TechCrunch</a>, <a href=\"https://www.techmeme.com/261227/p12#a261227p12\">Techmeme</a></li><li>AI attacks hit Chinese payments and a US health system &mdash; Sources: <a href=\"https://www.techmeme.com/261227/p5#a261227p5\">Techmeme</a>, <a href=\"https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/\">TechCrunch</a>, <a href=\"https://www.techmeme.com/261227/p10#a261227p10\">Techmeme</a>, <a href=\"https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/\">DataBreaches.net</a>, <a href=\"https://www.techmeme.com/261227/p7#a261227p7\">Techmeme</a></li><li>Claude cloud sessions restored, but check your files &mdash; Sources: <a href=\"https://status.claude.com/incidents/vvbkfxvwkx5m\">Claude Status</a></li><li>Mistral says third party accessed some Vibe sandboxes &mdash; Sources: <a href=\"https://www.techmeme.com/261227/p14#a261227p14\">Techmeme</a></li><li>Rajasthan takes about 120 government websites offline &mdash; Sources: <a href=\"https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/\">DataBreaches.net</a></li><li>Top ARC-AGI-3 score reaches 100% with GPT-6 Astra &mdash; Sources: <a href=\"https://www.techmeme.com/261227/p6#a261227p6\">Techmeme</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Google adds Gemini safeguards against breaking encryption",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p9#a261227p9"
+            }
+          ]
+        },
+        {
+          "headline": "Trump won't sign chip export bill but will let it advance",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p13#a261227p13"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p12#a261227p12"
+            }
+          ]
+        },
+        {
+          "headline": "AI attacks hit Chinese payments and a US health system",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p5#a261227p5"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p10#a261227p10"
+            },
+            {
+              "name": "DataBreaches.net",
+              "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p7#a261227p7"
+            }
+          ]
+        },
+        {
+          "headline": "Claude cloud sessions restored, but check your files",
+          "tag": "Outage",
+          "sources": [
+            {
+              "name": "Claude Status",
+              "url": "https://status.claude.com/incidents/vvbkfxvwkx5m"
+            }
+          ]
+        },
+        {
+          "headline": "Mistral says third party accessed some Vibe sandboxes",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p14#a261227p14"
+            }
+          ]
+        },
+        {
+          "headline": "Rajasthan takes about 120 government websites offline",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "DataBreaches.net",
+              "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/"
+            }
+          ]
+        },
+        {
+          "headline": "Top ARC-AGI-3 score reaches 100% with GPT-6 Astra",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261227/p6#a261227p6"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "AI",
+        "cybersecurity",
+        "Google Gemini",
+        "cryptography",
+        "chip exports",
+        "China",
+        "ARTEX",
+        "Claude Code",
+        "Mistral",
+        "Rajasthan",
+        "ARC-AGI-3",
+        "tech news"
+      ],
+      "pub_date": "2026-12-28T05:33:44+05:30",
+      "mp3": "episodes/2026-12-28.mp3",
+      "bytes": 2950631,
+      "duration": 238.46,
+      "guid": "9345046c-5ae6-5571-a23a-75dc5afc1ca1"
+    },
+    {
       "date": "2026-12-27",
       "title": "AI chatbots drop safe medical advice under pushback",
       "description": "A study finds leading AI chatbots often abandon safe medical advice when users push back. Also: Coinbase confirms a Christmas Day exploit, Blackboard goes offline over a security incident, new AWS storage options, and Cloudflare's year in review.",
