@@ -1,0 +1,147 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-28",
+  "title": "Google moves to stop Gemini helping break encryption",
+  "description": "Google is adding safeguards so Gemini can't help break widely used cryptography, and Trump says he won't sign a chip export bill but will let it move forward. Also: reported AI-driven attacks on Chinese payment firms, a Claude session incident, and unauthorized access to some Mistral sandboxes.",
+  "tags": [
+    "AI",
+    "cybersecurity",
+    "Google Gemini",
+    "cryptography",
+    "chip exports",
+    "China",
+    "ARTEX",
+    "Claude Code",
+    "Mistral",
+    "Rajasthan",
+    "ARC-AGI-3",
+    "tech news"
+  ],
+  "thumbnail_text": "Gemini encryption guardrails",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Google moves to stop Gemini helping break encryption, Trump won't sign a chip export bill, and hackers reportedly turn A I on payment firms. This is Tech On The Go with Sudhanshu, for Monday, the twenty eighth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Google adds Gemini safeguards against breaking encryption",
+      "tag": "AI",
+      "text": "Google is adding safeguards to stop its Gemini models from helping to break widely used cryptography. According to Google DeepMind, the measures are rolling out for Gemini Carbon and Gemini Neon. The company's policy will also explicitly prohibit that kind of use. TechCrunch notes that restricting what an A I model can do in the name of safety can be a fraught decision for tech companies. This matters because modern cryptography underpins the security of the internet your systems run on.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p9#a261227p9"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Trump won't sign chip export bill but will let it advance",
+      "tag": "Tech",
+      "text": "President Trump says he will not sign a bill limiting exports of advanced chips to China, but will let it move forward. According to CNN, he says it does serious damage to relations between the two countries. The bill passed unanimously, and he had previously pledged to sign it. Axios, citing sources, reports that a message sent on his behalf warned Republican lawmakers the bill makes a Chinese attack on Taiwan inevitable. TechCrunch reports the message also warned the controls could end in a world war. If your work depends on advanced chip sales to China, keep this bill on your watch list.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p13#a261227p13"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p12#a261227p12"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI attacks hit Chinese payments and a US health system",
+      "tag": "Security",
+      "text": "Hackers used A I tools to attack settlement accounts linked to more than fifty Chinese payment institutions. That is according to Caixin, as reported by Bloomberg, which says one company lost several million yuan. Separately, Florida's Orlando Health has confirmed that an attack using an A I hacking tool called ARTEX disrupted its systems. It began taking systems offline on the twentieth of December, and BleepingComputer reports staff turned to pen and paper. The Financial Times reports some banks are now using ARTEX to test their own defences, so it is a tool your security team should know by name.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p5#a261227p5"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p10#a261227p10"
+        },
+        {
+          "name": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p7#a261227p7"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Claude cloud sessions restored, but check your files",
+      "tag": "Outage",
+      "text": "Anthropic's status page says a problem that left some Claude Code on the web and Claude Cowork sessions unresponsive is resolved. However, some files in cloud sessions may be missing or damaged. The window to check is ten forty to eleven thirty U T C on the twenty seventh of December. That covers sessions, chats and project threads used in that time. If files look wrong, continue in a new session, and do not delete or archive the old one. So if you used either service in that window, check those files now.",
+      "sources": [
+        {
+          "name": "Claude Status",
+          "url": "https://status.claude.com/incidents/vvbkfxvwkx5m"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Mistral says third party accessed some Vibe sandboxes",
+      "tag": "Security",
+      "text": "Mistral has told users that an unidentified third party accessed some of its Vibe sandboxes, according to Bloomberg. The affected sandboxes were created on the third and fourth of November. The access potentially exposed source code, files and session histories. If you used Vibe on those dates, review what code and files your sandboxes held.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p14#a261227p14"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Rajasthan takes about 120 government websites offline",
+      "tag": "Security",
+      "text": "In India, the state of Rajasthan has taken around one hundred and twenty government websites offline as a precaution over a possible cyber attack. According to a report from NDTV, carried by DataBreaches.net, several sites remained severely disrupted for a third day in a row. It matters because government functions in the state are seeing a major breakdown, even with the attack still described as possible.",
+      "sources": [
+        {
+          "name": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Top ARC-AGI-3 score reaches 100% with GPT-6 Astra",
+      "tag": "AI",
+      "text": "Finally, the top score on an A I benchmark called ARC A G I three has reached one hundred percent with the release of G P T six Astra. That is according to the New York Times. The test is a set of puzzle games created by researcher François Chollet to measure the problem solving skills of A I agents. When it was unveiled in March, the high score was just half of one percent. It matters because scores on this test of A I agents went from near zero to full marks within a year.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261227/p6#a261227p6"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening."
+    }
+  ]
+}
