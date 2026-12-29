@@ -1,0 +1,120 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-29",
+  "title": "Anthropic pulls Claude app system scanner after backlash",
+  "description": "Anthropic has disabled a data-collecting scanner in Claude Desktop, and Ansible Galaxy is offline after a confirmed security incident. Also: Microsoft's SMTP basic authentication cutoff, iPhone app previews in Codex, attacks on Indian banks, India's AI consultation and OpenSSH 10.7.",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "privacy",
+    "Ansible Galaxy",
+    "supply chain security",
+    "Exchange Online",
+    "OAuth",
+    "OpenAI Codex",
+    "iOS development",
+    "Indian banks",
+    "AI regulation",
+    "OpenSSH",
+    "cybersecurity"
+  ],
+  "thumbnail_text": "Claude app scanner pulled",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Anthropic pulls a system scanner from its Claude desktop app, Ansible Galaxy goes offline after a breach, and Microsoft sets an email sign-in deadline. This is Tech On The Go with Sudhanshu, for Tuesday, the twenty ninth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic removes Claude Desktop system scanner",
+      "tag": "Security",
+      "text": "Anthropic has disabled a system scanner in its Claude Desktop app for Windows and Mac, according to BleepingComputer. A researcher found the undocumented module, called Umber Finch. It could collect more than one hundred twenty data points, including device identifiers, network settings and security software. Anthropic staff member Addy Osmani said it was a test on some accounts, meant to catch account farms and people reselling access. He said it did not read users' chats, and the test has ended. A project tracking the issue says version twenty point thirty one fifty five point two no longer includes it, so check which version your machines run.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Ansible Galaxy offline after security breach",
+      "tag": "Breach",
+      "text": "Ansible Galaxy, a public library of automation code, is offline after a security incident. The team behind it has confirmed the incident, changed its credentials and ended all user sessions. Security firm Lava says an attacker got in on the seventh of December, using a previously unknown flaw. Nobody has yet said whether any downloadable code was changed. According to The Next Web, Lava advises listing every collection downloaded since that date, including copies from automatic builds and internal mirrors. Compare each one with a trusted version, and if you find an unexplained mismatch, treat the systems that ran it as potentially compromised.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Exchange Online to disable SMTP basic auth by default",
+      "tag": "Security",
+      "text": "Microsoft will start turning off S M T P basic authentication in Exchange Online by default in late January. That's according to BleepingComputer. This older sign-in method is exposed to password theft and password guessing attacks. Existing customers will have an option to turn it back on for a time. A self-service exemption covers up to fifty mailboxes until the thirty first of March. New customers will have modern O Auth sign-in as the only supported method. Microsoft warns that mail blocked by this planned change will not qualify for urgent escalation, so move any apps still using basic sign-in to O Auth now.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenAI's Codex previews iPhone apps in the browser",
+      "tag": "AI",
+      "text": "OpenAI's Codex can now build iPhone and iPad apps in the cloud and preview them live in a browser. You don't need to set up X code, Apple's development tool. According to The Next Web, you describe the app in a prompt, tap through the preview and ask for changes. Projects can start from scratch or from a GitHub repository. The feature is open to Chat G P T Plus, Pro and Business users who have Codex Cloud access. For your planning, installing the finished app on an iPhone still requires a Mac with X code.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Axis Bank and Saraswat Bank report cyberattacks",
+      "tag": "AI",
+      "text": "Two Indian banks have reported fresh cyber incidents, in what MediaNama describes as A I cyberattacks. Axis Bank says it has taken precautionary steps, with no impact on its operations or business continuity. Saraswat Co-operative Bank temporarily put its mobile and internet banking on hold because of an attack. The summary we have gives no technical detail on how A I was involved. The Saraswat pause shows that an attack can take customer-facing services offline.",
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "India seeks views on pre-release checks for frontier AI",
+      "tag": "AI",
+      "text": "India's Ministry of Electronics and Information Technology is asking whether the most advanced A I models should face mandatory safety checks before release or deployment in the country. According to MediaNama, the ministry's consultation paper also proposes duties for companies, including risk assessments, inventories of their systems and due diligence when buying. For people, it proposes accessible complaint channels and meaningful review. If your organization uses A I in India, these proposals are worth reading while they are still under consultation.",
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "OpenSSH 10.7 draws attention on Hacker News",
+      "tag": "Tech",
+      "text": "And Open S S H ten point seven has reached the front page of Hacker News. The material we have doesn't say what changed in this version. If your systems rely on Open S S H, this is a version to look up.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.openssh.org/releasenotes.html"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and we'll talk again tomorrow."
+    }
+  ]
+}
