@@ -8,7 +8,7 @@
 <language>en</language>
 <copyright>© 2026 Sudhanshu Agarwal</copyright>
 <generator>briefstudio podcast.py</generator>
-<lastBuildDate>Mon, 28 Dec 2026 00:03:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:01:16 +0000</lastBuildDate>
 <itunes:type>episodic</itunes:type>
 <itunes:author>Sudhanshu Agarwal</itunes:author>
 <itunes:summary>Your 5-minute tech catch-up.</itunes:summary>
@@ -17,6 +17,20 @@
 <image><url>https://agarwal-sudhanshu.github.io/tech-on-the-go/cover.jpg</url><title>Tech On The Go with Sudhanshu</title><link>https://agarwal-sudhanshu.github.io/tech-on-the-go/</link></image>
 <itunes:category text="Technology"/>
 <itunes:owner><itunes:name>Sudhanshu Agarwal</itunes:name><itunes:email>agarwal.sudh@gmail.com</itunes:email></itunes:owner>
+<item>
+<title>Anthropic pulls Claude app system scanner after backlash</title>
+<link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-29</link>
+<description><![CDATA[<p>Anthropic has disabled a data-collecting scanner in Claude Desktop, and Ansible Galaxy is offline after a confirmed security incident. Also: Microsoft&#x27;s SMTP basic authentication cutoff, iPhone app previews in Codex, attacks on Indian banks, India&#x27;s AI consultation and OpenSSH 10.7.</p><p>Stories covered:</p><ul><li>Anthropic removes Claude Desktop system scanner &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a></li><li>Ansible Galaxy offline after security breach &mdash; Sources: <a href="https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline">The Next Web</a></li><li>Exchange Online to disable SMTP basic auth by default &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/">BleepingComputer</a></li><li>OpenAI&#x27;s Codex previews iPhone apps in the browser &mdash; Sources: <a href="https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode">The Next Web</a></li><li>Axis Bank and Saraswat Bank report cyberattacks &mdash; Sources: <a href="https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/">MediaNama</a></li><li>India seeks views on pre-release checks for frontier AI &mdash; Sources: <a href="https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/">MediaNama</a>, <a href="https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/">MediaNama</a></li><li>OpenSSH 10.7 draws attention on Hacker News &mdash; Sources: <a href="https://www.openssh.org/releasenotes.html">Hacker News</a></li></ul>]]></description>
+<content:encoded><![CDATA[<p>Anthropic has disabled a data-collecting scanner in Claude Desktop, and Ansible Galaxy is offline after a confirmed security incident. Also: Microsoft&#x27;s SMTP basic authentication cutoff, iPhone app previews in Codex, attacks on Indian banks, India&#x27;s AI consultation and OpenSSH 10.7.</p><p>Stories covered:</p><ul><li>Anthropic removes Claude Desktop system scanner &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a></li><li>Ansible Galaxy offline after security breach &mdash; Sources: <a href="https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline">The Next Web</a></li><li>Exchange Online to disable SMTP basic auth by default &mdash; Sources: <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/">BleepingComputer</a></li><li>OpenAI&#x27;s Codex previews iPhone apps in the browser &mdash; Sources: <a href="https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode">The Next Web</a></li><li>Axis Bank and Saraswat Bank report cyberattacks &mdash; Sources: <a href="https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/">MediaNama</a></li><li>India seeks views on pre-release checks for frontier AI &mdash; Sources: <a href="https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/">MediaNama</a>, <a href="https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/">MediaNama</a></li><li>OpenSSH 10.7 draws attention on Hacker News &mdash; Sources: <a href="https://www.openssh.org/releasenotes.html">Hacker News</a></li></ul>]]></content:encoded>
+<itunes:summary>Anthropic has disabled a data-collecting scanner in Claude Desktop, and Ansible Galaxy is offline after a confirmed security incident. Also: Microsoft&apos;s SMTP basic authentication cutoff, iPhone app previews in Codex, attacks on Indian banks, India&apos;s AI consultation and OpenSSH 10.7.</itunes:summary>
+<enclosure url="https://agarwal-sudhanshu.github.io/tech-on-the-go/episodes/2026-12-29.mp3" length="3176634" type="audio/mpeg"/>
+<guid isPermaLink="false">862468b9-e845-52f2-9ea7-975b2880964e</guid>
+<pubDate>Tue, 29 Dec 2026 05:31:15 +0530</pubDate>
+<itunes:duration>00:04:17</itunes:duration>
+<itunes:author>Sudhanshu Agarwal</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Google moves to stop Gemini helping break encryption</title>
 <link>https://agarwal-sudhanshu.github.io/tech-on-the-go/#2026-12-28</link>

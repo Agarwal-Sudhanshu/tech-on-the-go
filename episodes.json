@@ -1,6 +1,108 @@
 {
   "episodes": [
     {
+      "date": "2026-12-29",
+      "title": "Anthropic pulls Claude app system scanner after backlash",
+      "description": "Anthropic has disabled a data-collecting scanner in Claude Desktop, and Ansible Galaxy is offline after a confirmed security incident. Also: Microsoft's SMTP basic authentication cutoff, iPhone app previews in Codex, attacks on Indian banks, India's AI consultation and OpenSSH 10.7.",
+      "show_notes_html": "<p>Anthropic has disabled a data-collecting scanner in Claude Desktop, and Ansible Galaxy is offline after a confirmed security incident. Also: Microsoft&#x27;s SMTP basic authentication cutoff, iPhone app previews in Codex, attacks on Indian banks, India&#x27;s AI consultation and OpenSSH 10.7.</p><p>Stories covered:</p><ul><li>Anthropic removes Claude Desktop system scanner &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/\">BleepingComputer</a></li><li>Ansible Galaxy offline after security breach &mdash; Sources: <a href=\"https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline\">The Next Web</a></li><li>Exchange Online to disable SMTP basic auth by default &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/\">BleepingComputer</a></li><li>OpenAI&#x27;s Codex previews iPhone apps in the browser &mdash; Sources: <a href=\"https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode\">The Next Web</a></li><li>Axis Bank and Saraswat Bank report cyberattacks &mdash; Sources: <a href=\"https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/\">MediaNama</a></li><li>India seeks views on pre-release checks for frontier AI &mdash; Sources: <a href=\"https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/\">MediaNama</a>, <a href=\"https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/\">MediaNama</a></li><li>OpenSSH 10.7 draws attention on Hacker News &mdash; Sources: <a href=\"https://www.openssh.org/releasenotes.html\">Hacker News</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Anthropic removes Claude Desktop system scanner",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+            }
+          ]
+        },
+        {
+          "headline": "Ansible Galaxy offline after security breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline"
+            }
+          ]
+        },
+        {
+          "headline": "Exchange Online to disable SMTP basic auth by default",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI's Codex previews iPhone apps in the browser",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+            }
+          ]
+        },
+        {
+          "headline": "Axis Bank and Saraswat Bank report cyberattacks",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "MediaNama",
+              "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/"
+            }
+          ]
+        },
+        {
+          "headline": "India seeks views on pre-release checks for frontier AI",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "MediaNama",
+              "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/"
+            },
+            {
+              "name": "MediaNama",
+              "url": "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenSSH 10.7 draws attention on Hacker News",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://www.openssh.org/releasenotes.html"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "privacy",
+        "Ansible Galaxy",
+        "supply chain security",
+        "Exchange Online",
+        "OAuth",
+        "OpenAI Codex",
+        "iOS development",
+        "Indian banks",
+        "AI regulation",
+        "OpenSSH",
+        "cybersecurity"
+      ],
+      "pub_date": "2026-12-29T05:31:15+05:30",
+      "mp3": "episodes/2026-12-29.mp3",
+      "bytes": 3176634,
+      "duration": 257.3,
+      "guid": "862468b9-e845-52f2-9ea7-975b2880964e"
+    },
+    {
       "date": "2026-12-28",
       "title": "Google moves to stop Gemini helping break encryption",
       "description": "Google is adding safeguards so Gemini can't help break widely used cryptography, and Trump says he won't sign a chip export bill but will let it move forward. Also: reported AI-driven attacks on Chinese payment firms, a Claude session incident, and unauthorized access to some Mistral sandboxes.",
