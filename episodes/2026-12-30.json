@@ -1,0 +1,141 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-30",
+  "title": "Google says hackers stole Gemini 4 AI model code",
+  "description": "Google discloses the theft of Gemini 4 model code from a cloud testing environment, and Citrix says a breach may have exposed device management credentials. Also: an old Linux root flaw, AWS discount changes for AI chips, India's messaging proposals, PlayStation data used for AI, and a US House hearing on AI safety.",
+  "tags": [
+    "Google",
+    "Gemini 4",
+    "AI",
+    "cybersecurity",
+    "data breach",
+    "Citrix",
+    "Linux",
+    "glibc",
+    "AWS",
+    "cloud costs",
+    "PlayStation",
+    "privacy",
+    "India",
+    "AI regulation"
+  ],
+  "thumbnail_text": "Gemini 4 code stolen",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Google says an attacker stole Gemini model code, Citrix warns that customers' device management credentials may be exposed, and an old Linux flaw allowed root access. This is Tech On The Go with Sudhanshu, for Wednesday, the thirtieth of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Google says Gemini 4 model code was stolen",
+      "tag": "Breach",
+      "text": "Google says an unknown attacker broke into a cloud testing environment and stole code for two of its A I models, Gemini four Hydrogen and Gemini four Carbon. Both are publicly available. The intrusion happened on the twenty-fourth and twenty-fifth of December, through a flaw involving an employee credential. Google says it has blocked the access, and sees no signs of model tampering or unauthorized access to customer or training data. According to the Financial Times, Google is working with the F B I. Check which employee credentials can reach your own test environments.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/google-gemini-cyberattack-ai"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261229/p22#a261229p22"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "26-year-old glibc flaw gave local users root",
+      "tag": "Security",
+      "text": "Next, Linux. Researchers have detailed a flaw in G lib C, a core system library, that had been there for twenty-six years. According to a summary on Techmeme, it let local users gain root on major Linux distributions without a password. The attack abused a text encoding called U T F seven, through the error messages of the s u command. The bug is now patched. Update G lib C on your Linux systems, starting with machines that many people can log in to.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261229/p19#a261229p19"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Citrix breach may have exposed device management credentials",
+      "tag": "Breach",
+      "text": "Citrix says an attacker broke into its cloud device management service, Citrix Endpoint Management, on Christmas Eve and stole customer data. According to The Record, that data may include passwords, tokens, certificates and keys, along with staff details and device location histories. The attacker used a known flaw in an obsolete component, Apache Axis one point four. Attackers have also exploited it against unpatched XenMobile servers, the on premises product. All cloud customers, notified or not, should replace keys, tokens and certificates, and reset directory, Wi-Fi and V P N passwords.",
+      "sources": [
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AWS drops discounts on new AI chip bookings, report says",
+      "tag": "AI",
+      "text": "Amazon Web Services has stopped large customers from applying negotiated discounts to new A I chip reservation offers, according to The Register, as reported by The Next Web. The change covers new Capacity Blocks and Flexible Training Plans launched from the first of December. That includes bookings for Nvidia's newest chips, called Vera Rubin. Older offers are not on the excluded list. The report includes no announcement or response from A W S. Before budgeting for new A I capacity, check whether your discount still applies.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "India proposes changes for messaging apps",
+      "tag": "Tech",
+      "text": "In India, the Ministry of Electronics and I T has floated ideas that could change how messaging apps work. According to MediaNama, they include making different apps work with each other, keeping tamper resistant records of where messages came from, and setting deadlines for editing. MediaNama says key privacy questions remain unanswered. These are proposals in a consultation paper, not rules in force. If you build or run messaging services for users in India, they could affect product design.",
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-meity-online-safety-paper-messaging-apps-interoperability-proposal/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "PlayStation privacy policy allows AI training on user data",
+      "tag": "AI",
+      "text": "Sony's updated PlayStation privacy policy lets it use personal information to train A I and machine learning models. The Verge reports the change took effect on the twenty-ninth of September, but Sony notified users only recently. That means Sony may have been using the data for months. The Verge says there is no clear way to opt out, and it has asked Sony whether one will be offered. If you have a PlayStation account, assume your personal information could be covered.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261229/p12#a261229p12"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/playstation-privacy-policy-ai"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "AI leaders agree to testify to House panel on Feb. 9",
+      "tag": "AI",
+      "text": "Finally, some of the biggest names in A I are heading to Congress. The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk have agreed to testify on A I safety. The date is the ninth of February. According to The New York Times, it is the first major hearing before the new Democratic led House. If your work depends on these companies' A I tools, it is a date to watch.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261229/p8#a261229p8"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and we'll be back with more tomorrow."
+    }
+  ]
+}
