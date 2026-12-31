@@ -1,6 +1,127 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "title": "Report: SpaceX used Claude to train Grok, Musk disputes it",
+      "description": "A report says SpaceX secretly used Anthropic's models to train Grok, which Elon Musk disputes. Also, US agencies urge a faster move away from some widely used encryption, plus news on Claude data retention, an Apache breach, GitHub Actions delays, Jio Payments Bank and Meta's AI chief.",
+      "show_notes_html": "<p>A report says SpaceX secretly used Anthropic&#x27;s models to train Grok, which Elon Musk disputes. Also, US agencies urge a faster move away from some widely used encryption, plus news on Claude data retention, an Apache breach, GitHub Actions delays, Jio Payments Bank and Meta&#x27;s AI chief.</p><p>Stories covered:</p><ul><li>Report: SpaceX used Anthropic models to train Grok &mdash; Sources: <a href=\"https://www.techmeme.com/261230/p26#a261230p26\">Techmeme</a>, <a href=\"https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation\">The Next Web</a></li><li>US agencies urge faster move off vulnerable encryption &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/\">BleepingComputer</a>, <a href=\"https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027\">The Next Web</a>, <a href=\"https://www.techmeme.com/261230/p32#a261230p32\">Techmeme</a>, <a href=\"https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades\">The Record</a></li><li>Anthropic limits zero data retention on Opus 5.6 &mdash; Sources: <a href=\"https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers\">The Next Web</a></li><li>Apache Software Foundation discloses breach &mdash; Sources: <a href=\"https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/\">BleepingComputer</a></li><li>GitHub Actions jobs delayed waiting for runners &mdash; Sources: <a href=\"https://www.githubstatus.com/incidents/7tc25rmr251l\">GitHub Status</a>, <a href=\"https://www.githubstatus.com/incidents/2cybvqg9d47d\">GitHub Status</a></li><li>Jio Financial confirms cyberattack at payments bank &mdash; Sources: <a href=\"https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/\">Inc42</a></li><li>Meta AI chief apologizes for private remarks on humans &mdash; Sources: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\">The Verge</a>, <a href=\"https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\">TechCrunch</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Report: SpaceX used Anthropic models to train Grok",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261230/p26#a261230p26"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+            }
+          ]
+        },
+        {
+          "headline": "US agencies urge faster move off vulnerable encryption",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261230/p32#a261230p32"
+            },
+            {
+              "name": "The Record",
+              "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic limits zero data retention on Opus 5.6",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+            }
+          ]
+        },
+        {
+          "headline": "Apache Software Foundation discloses breach",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Actions jobs delayed waiting for runners",
+          "tag": "Outage",
+          "sources": [
+            {
+              "name": "GitHub Status",
+              "url": "https://www.githubstatus.com/incidents/7tc25rmr251l"
+            },
+            {
+              "name": "GitHub Status",
+              "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d"
+            }
+          ]
+        },
+        {
+          "headline": "Jio Financial confirms cyberattack at payments bank",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "Inc42",
+              "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/"
+            }
+          ]
+        },
+        {
+          "headline": "Meta AI chief apologizes for private remarks on humans",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "AI",
+        "SpaceX",
+        "Grok",
+        "Anthropic",
+        "Claude",
+        "NSA",
+        "post-quantum cryptography",
+        "Apache",
+        "cybersecurity",
+        "GitHub Actions",
+        "Jio Payments Bank",
+        "Meta"
+      ],
+      "pub_date": "2026-12-31T05:39:23+05:30",
+      "mp3": "episodes/2026-12-31.mp3",
+      "bytes": 3437759,
+      "duration": 279.05,
+      "guid": "bb83e5b2-a9d3-5262-ac15-b3f59ed61d0f"
+    },
+    {
       "date": "2026-12-30",
       "title": "Google says hackers stole Gemini 4 AI model code",
       "description": "Google discloses the theft of Gemini 4 model code from a cloud testing environment, and Citrix says a breach may have exposed device management credentials. Also: an old Linux root flaw, AWS discount changes for AI chips, India's messaging proposals, PlayStation data used for AI, and a US House hearing on AI safety.",
