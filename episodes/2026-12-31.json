@@ -1,0 +1,139 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2026-12-31",
+  "title": "Report: SpaceX used Claude to train Grok, Musk disputes it",
+  "description": "A report says SpaceX secretly used Anthropic's models to train Grok, which Elon Musk disputes. Also, US agencies urge a faster move away from some widely used encryption, plus news on Claude data retention, an Apache breach, GitHub Actions delays, Jio Payments Bank and Meta's AI chief.",
+  "tags": [
+    "AI",
+    "SpaceX",
+    "Grok",
+    "Anthropic",
+    "Claude",
+    "NSA",
+    "post-quantum cryptography",
+    "Apache",
+    "cybersecurity",
+    "GitHub Actions",
+    "Jio Payments Bank",
+    "Meta"
+  ],
+  "thumbnail_text": "SpaceX Used Claude: Report",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "A report says SpaceX secretly trained Grok using Anthropic's models, and US agencies want some widely used encryption replaced faster. This is Tech On The Go with Sudhanshu, for Thursday, the thirty first of December."
+    },
+    {
+      "kind": "story",
+      "headline": "Report: SpaceX used Anthropic models to train Grok",
+      "tag": "AI",
+      "text": "SpaceX covertly used Anthropic's A I models to train its Grok chatbot for more than a year, according to sources cited by the New York Times. The report says that after Anthropic complained, SpaceX shut off access to those models for its own employees and for Tesla's. Elon Musk has disputed the report on X. The Next Web says his response includes mention of a long-term deal that he says Tesla signed with Anthropic. It matters because, on this account, a dispute between suppliers and customers ended with staff losing access to A I models.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261230/p26#a261230p26"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "US agencies urge faster move off vulnerable encryption",
+      "tag": "Security",
+      "text": "Five US agencies, including the N S A, say discoveries by A I labs put some widely used public key encryption at risk. According to BleepingComputer, they want D S A, older Diffie-Hellman groups and pairing-based cryptography dealt with immediately. Common elliptic curves, such as P two fifty six and Ed two five five one nine, should also be replaced quickly. The agencies reported no exploitation and did not explain the weaknesses. Chrome will also block certain P two fifty six certificate chains from the fifteenth of March. Inventory these algorithms now, starting with high-value and internet-facing systems.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261230/p32#a261230p32"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic limits zero data retention on Opus 5.6",
+      "tag": "AI",
+      "text": "Anthropic no longer offers zero data retention by default on its newest model, Claude Opus five point six. The Next Web, citing The Information, says some business customers are angry. Without new approval, these companies can use the model only if prompts and answers can be kept for thirty days. Anthropic says it needs that data to stop attacks spread across many sessions. Older models, including Opus five point five, keep their current terms. If you rely on zero data retention, confirm your approval before switching, because direct requests may otherwise return errors.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Apache Software Foundation discloses breach",
+      "tag": "Breach",
+      "text": "The Apache Software Foundation says attackers reached some internal systems, backups and stored credentials. According to BleepingComputer, the way in was a public demo of Apache Syncope, an identity management tool, which gave out administrator logins for testing. The attackers exploited a high-severity flaw there. The foundation has replaced credentials that may have been exposed, and has found no evidence that project source code or releases were affected. If you run Syncope, upgrade to four point one point five or four point two point zero, then make sure the C M D connector file is gone and restart.",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitHub Actions jobs delayed waiting for runners",
+      "tag": "Outage",
+      "text": "Some GitHub Actions jobs have been slow to start because of delays in assigning runners. GitHub's status page said on Wednesday that it had identified a cause and was rolling out a fix more widely. Its latest update in our material reported faster run starts where the fix had been applied, but said some jobs could still be delayed. Earlier in the day, GitHub also resolved a separate problem that delayed updates to runner group settings. If your builds or deployments are sitting in the queue, check GitHub's status page before troubleshooting your own pipeline.",
+      "sources": [
+        {
+          "name": "GitHub Status",
+          "url": "https://www.githubstatus.com/incidents/7tc25rmr251l"
+        },
+        {
+          "name": "GitHub Status",
+          "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Jio Financial confirms cyberattack at payments bank",
+      "tag": "Breach",
+      "text": "Jio Financial Services has confirmed a cyberattack involving Jio Payments Bank, its subsidiary in India. The company says a vendor system used to manage the bank's agent network was affected, and was shut down within thirty two minutes of the incident being identified on the nineteenth of December. Inc42 cites reports that about thirty six million rupees was moved through unauthorised transfers. The company's filing did not confirm an amount or say whether customer data was compromised. It matters because the system at the centre of this belonged to a third-party provider handling live transactions.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Meta AI chief apologizes for private remarks on humans",
+      "tag": "AI",
+      "text": "Meta's A I chief, Alexandr Wang, has apologized for language he used at a private event. The New York Times obtained a recording in which he called humans stupid and said A I would be better than people at building businesses. According to The Verge, the Times also reports he said A I would replace human workers, though governments could redistribute the wealth. Wang says the excerpts were taken out of context from a debate about provocative scenarios. It matters because the reported remarks strike a different tone from Meta's public message about A I creating opportunity.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and we'll talk again next time."
+    }
+  ]
+}
