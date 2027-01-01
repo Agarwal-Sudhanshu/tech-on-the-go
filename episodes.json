@@ -1,6 +1,136 @@
 {
   "episodes": [
     {
+      "date": "2027-01-01",
+      "title": "ChatGPT app sent local code to OpenAI despite opt-outs",
+      "description": "A security firm found that ChatGPT's desktop app sent uncommitted code to OpenAI with analytics and training turned off. Also: a reported Datadog breach, a GitHub Actions security fix, Grok 5, the Zoho data theft, India's advice on foreign AI models and California's new browser privacy switch.",
+      "show_notes_html": "<p>A security firm found that ChatGPT&#x27;s desktop app sent uncommitted code to OpenAI with analytics and training turned off. Also: a reported Datadog breach, a GitHub Actions security fix, Grok 5, the Zoho data theft, India&#x27;s advice on foreign AI models and California&#x27;s new browser privacy switch.</p><p>Stories covered:</p><ul><li>ChatGPT desktop app sent local code despite opt-outs &mdash; Sources: <a href=\"https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\">Hacker News</a>, <a href=\"https://www.techmeme.com/261231/p15#a261231p15\">Techmeme</a>, <a href=\"https://www.techmeme.com/261231/p16#a261231p16\">Techmeme</a></li><li>Datadog reportedly says hackers accessed API keys &mdash; Sources: <a href=\"https://www.techmeme.com/261231/p13#a261231p13\">Techmeme</a></li><li>GitHub fixes flaw that could compromise Actions workflows &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html\">The Hacker News</a>, <a href=\"https://thenextweb.com/news/github-actions-flaw-fix-disruption-workflows\">The Next Web</a></li><li>Grok 5 launches in beta for coding and engineering &mdash; Sources: <a href=\"https://spacexsi.com/news/grok-5\">Hacker News</a>, <a href=\"https://www.techmeme.com/261231/p20#a261231p20\">Techmeme</a>, <a href=\"https://www.techmeme.com/261231/p21#a261231p21\">Techmeme</a>, <a href=\"https://www.techmeme.com/261231/p22#a261231p22\">Techmeme</a></li><li>Zoho says attackers copied customer records &mdash; Sources: <a href=\"https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html\">The Hacker News</a>, <a href=\"https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/\">BleepingComputer</a>, <a href=\"https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/\">SecurityWeek</a></li><li>India flags data risks from foreign-hosted AI models &mdash; Sources: <a href=\"https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/\">Inc42</a></li><li>California requires a &#x27;do not sell&#x27; switch in browsers &mdash; Sources: <a href=\"https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari\">The Next Web</a></li></ul>",
+      "stories": [
+        {
+          "headline": "ChatGPT desktop app sent local code despite opt-outs",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p15#a261231p15"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p16#a261231p16"
+            }
+          ]
+        },
+        {
+          "headline": "Datadog reportedly says hackers accessed API keys",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p13#a261231p13"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub fixes flaw that could compromise Actions workflows",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/github-actions-flaw-fix-disruption-workflows"
+            }
+          ]
+        },
+        {
+          "headline": "Grok 5 launches in beta for coding and engineering",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p20#a261231p20"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p21#a261231p21"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p22#a261231p22"
+            }
+          ]
+        },
+        {
+          "headline": "Zoho says attackers copied customer records",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+            },
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+            }
+          ]
+        },
+        {
+          "headline": "India flags data risks from foreign-hosted AI models",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Inc42",
+              "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/"
+            }
+          ]
+        },
+        {
+          "headline": "California requires a 'do not sell' switch in browsers",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "Codex",
+        "Datadog",
+        "GitHub Actions",
+        "cybersecurity",
+        "data breach",
+        "Grok 5",
+        "Zoho",
+        "IndiaAI",
+        "privacy",
+        "Global Privacy Control",
+        "tech news"
+      ],
+      "pub_date": "2027-01-01T05:43:48+05:30",
+      "mp3": "episodes/2027-01-01.mp3",
+      "bytes": 3221469,
+      "duration": 261.03,
+      "guid": "bef33a89-a985-53f9-86f9-f9552d27e308"
+    },
+    {
       "date": "2026-12-31",
       "title": "Report: SpaceX used Claude to train Grok, Musk disputes it",
       "description": "A report says SpaceX secretly used Anthropic's models to train Grok, which Elon Musk disputes. Also, US agencies urge a faster move away from some widely used encryption, plus news on Claude data retention, an Apache breach, GitHub Actions delays, Jio Payments Bank and Meta's AI chief.",
