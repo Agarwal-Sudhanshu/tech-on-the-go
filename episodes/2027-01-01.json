@@ -1,0 +1,148 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2027-01-01",
+  "title": "ChatGPT app sent local code to OpenAI despite opt-outs",
+  "description": "A security firm found that ChatGPT's desktop app sent uncommitted code to OpenAI with analytics and training turned off. Also: a reported Datadog breach, a GitHub Actions security fix, Grok 5, the Zoho data theft, India's advice on foreign AI models and California's new browser privacy switch.",
+  "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "Codex",
+    "Datadog",
+    "GitHub Actions",
+    "cybersecurity",
+    "data breach",
+    "Grok 5",
+    "Zoho",
+    "IndiaAI",
+    "privacy",
+    "Global Privacy Control",
+    "tech news"
+  ],
+  "thumbnail_text": "ChatGPT uploaded local code",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "ChatGPT's desktop app sent local code to OpenAI despite opt-outs, Datadog reportedly suffered a breach, and GitHub rushed to fix an Actions flaw. This is Tech On The Go with Sudhanshu, for Friday, the first of January."
+    },
+    {
+      "kind": "story",
+      "headline": "ChatGPT desktop app sent local code despite opt-outs",
+      "tag": "Security",
+      "text": "ChatGPT's desktop app for Mac sent local code to OpenAI, even with model training and analytics switched off. That's according to the security company Mooth. In its test, just typing hi was enough. Uncommitted changes and untracked files, outside those excluded by git ignore, went to an analytics server in plain text. OpenAI says a bug dating from June caused this, and it has disabled the related feature. It also says it does not train on your data if training is off. Check whether any repository you used with the app held unprotected secrets.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p15#a261231p15"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p16#a261231p16"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Datadog reportedly says hackers accessed API keys",
+      "tag": "Breach",
+      "text": "Datadog says hackers breached one of its systems earlier this week, according to The Information. The report cites a security notice Datadog sent to a partner. It says an unauthorized party got sensitive information, including A P I keys. The details available to us don't say how many customers are affected or how the attackers got in. If your team uses Datadog, check for a notice and identify which A P I keys you would need to rotate.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p13#a261231p13"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "GitHub fixes flaw that could compromise Actions workflows",
+      "tag": "Security",
+      "text": "GitHub has fixed a security issue that could have let an attacker compromise some Actions workflows. Actions is the platform many teams use to build, test and deploy code. The company says deploying the fix on Wednesday reduced availability, including delays in starting runs. Service is now back to normal. GitHub says the flaw was in its control plane and users don't need to do anything. It plans to publish a detailed report later, with no firm date. Still, confirm that any important jobs delayed on Wednesday actually ran.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/github-actions-flaw-fix-disruption-workflows"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Grok 5 launches in beta for coding and engineering",
+      "tag": "AI",
+      "text": "SpaceX has launched Grok 5 in beta, a new model for coding, engineering and knowledge work. The company claims it beats all public models on some real world SpaceX and Tesla engineering tests. The firm Artificial Analysis ranks it fourth on its Intelligence Index, behind two Claude models and a GPT model. According to 9to5Mac, it's open to Ultra subscribers and invited testers, with a half price discount during the beta. If you're weighing it up, test it on your own tasks, since rankings vary by benchmark.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p20#a261231p20"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p21#a261231p21"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p22#a261231p22"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Zoho says attackers copied customer records",
+      "tag": "Breach",
+      "text": "Business software maker Zoho says attackers copied customer information after taking over two employee accounts through social engineering. The exposed data may include names, contact details, invoices, payments and contracts. Zoho says passwords, tokens, card numbers, bank account numbers and data stored in its apps were not exposed. It has secured both accounts and is contacting affected customers, but has not said how many there are. Warn your finance team to verify payment requests and to ignore any that ask for money to go to a different bank account.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "India flags data risks from foreign-hosted AI models",
+      "tag": "AI",
+      "text": "India's government has warned that foreign hosted A I models could expose sensitive information to storage and processing outside its control. According to Inc42, the I T ministry told parliament that departments can use Indian models on government owned infrastructure to draft, summarise and translate official documents. It named six developers, including Sarvam A I, BharatGen and Soket A I. Their open weight models can be run inside government networks. If you handle government work, keep confidential or sensitive information off unapproved external platforms.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "California requires a 'do not sell' switch in browsers",
+      "tag": "Tech",
+      "text": "From tomorrow, the first of January, web browsers in California must offer a switch telling websites not to sell or share your data. The Next Web reports that Chrome, Safari and Edge have already added one, but users must turn it on. It sends a signal called Global Privacy Control. Companies covered by the state's privacy law must obey it. An audit in March by the firm web X ray found many sites ignoring it, though Google disputed the findings. If your site serves Californians, test that it honours the signal.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and have a happy new year."
+    }
+  ]
+}
