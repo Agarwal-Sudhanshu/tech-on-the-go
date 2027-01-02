@@ -1,0 +1,146 @@
+{
+  "channel": "Tech On The Go with Sudhanshu",
+  "date": "2027-01-02",
+  "title": "iPhone attack being tested on live websites: update iOS",
+  "description": "Hackers are testing an unfinished iPhone attack on live websites, Anthropic says it sent Claude chat titles to a fraud detection vendor, and Zapier discloses a breach. Also: River AI's large open-weight model, California's device age checks, India's UPI cap delay and higher Pixel 11 prices.",
+  "tags": [
+    "iPhone",
+    "iOS",
+    "cybersecurity",
+    "Safari",
+    "Anthropic",
+    "Claude",
+    "privacy",
+    "Zapier",
+    "data breach",
+    "open-weight AI",
+    "River AI",
+    "age verification",
+    "UPI",
+    "Pixel 11",
+    "tech news"
+  ],
+  "thumbnail_text": "iPhone web attack",
+  "segments": [
+    {
+      "kind": "intro",
+      "text": "Hackers are testing a new iPhone attack on live websites, Anthropic says it wrongly sent Claude chat titles to a vendor, and Zapier discloses a breach. This is Tech On The Go with Sudhanshu, for Saturday, the second of January."
+    },
+    {
+      "kind": "story",
+      "headline": "Hackers test d0wnp0ur iPhone attack on live websites",
+      "tag": "Security",
+      "text": "Hackers are testing an unfinished iPhone attack on real website visitors, according to The Next Web. It is called Downpour. Just opening a hacked page can be enough. The attack uses a flaw in Safari and goes after login cookies, which can let someone into your account without a password. Security firm iVerify says it often fails for now, and has not seen data stolen from anyone. Apple's fix arrived in iOS twenty seven point three. Update to twenty seven point three point one or later, and if you suspect exposure, log out on every device.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/d0wnp0ur-iphone-attack-ios-27-website-visitors"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Anthropic says it sent Claude chat titles to vendor Sift",
+      "tag": "AI",
+      "text": "Anthropic says it unintentionally sent Claude chat, project and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud. In some cases, mobile location data went too. The company's notice puts the period from June twenty twenty four to December twenty twenty six. The Verge quotes Anthropic saying Sift does not need all this data, and it should not have been sent. Engineering lead Rahul Patil apologized for two privacy incidents and listed measures including vendor audits. If your team uses Claude, check whether any titles from that period held sensitive details.",
+      "sources": [
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/270101/p10#a270101p10"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/261231/p27#a261231p27"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Zapier breach may have exposed API keys and tokens",
+      "tag": "Breach",
+      "text": "Automation platform Zapier has disclosed a breach. According to The Hacker News, an intruder used a staff member's account to query customer records and Zap configuration data between March and July of twenty twenty six. The records include names, email addresses, hashed passwords and some support ticket content. Zapier says any keys, tokens or passwords typed directly into Zap steps should be treated as exposed. It has found no evidence that credentials stored through standard App Connections were affected. Rotate and revoke anything typed into a step, using Zapier's cleanup tool to find it.",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "River AI releases 2.66T-parameter open-weight model",
+      "tag": "AI",
+      "text": "A startup called River AI has released a very large open-weight model named River One Base. It has about two point seven trillion parameters, but uses only a small fraction of them for each token. The company says four people built it in about two months. It estimates the training compute at about seven and a half million dollars. River also reports strong results on code and science tests, based on its own comparisons. The weights are on Hugging Face, and if you build on them, the license requires keeping River in your model's name.",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million"
+        },
+        {
+          "name": "Vercel Changelog",
+          "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "California now requires device-level age checks",
+      "tag": "Tech",
+      "text": "In California, phones and computers must now ask how old their user is. According to The Next Web, a new state law requires operating system makers to pass an age range to apps, never the birth date. No I D or face scan is required. Google starts sharing ranges this month for signed in Android users in the state, and Apple is starting with new accounts. Devices set up before this year have until the first of July. If you build apps for Californians, plan to request that age range when your app is downloaded and opened.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps"
+        },
+        {
+          "name": "Techmeme",
+          "url": "https://www.techmeme.com/270101/p12#a270101p12"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "India delays UPI market share cap to end of 2027",
+      "tag": "Tech",
+      "text": "India has again delayed a market share limit for apps on U P I, its instant payments system. Inc forty two reports that existing third party apps now have until the thirty first of December, twenty twenty seven. The rule caps each app at thirty percent of transaction volume. The two leaders, PhonePe and Google Pay, together still handle more than three quarters. The news came as U P I reported a record of nearly twenty six billion transactions in December. For payment teams, it means the cap need not force volume away from those two apps this year.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "headline": "Google raises Pixel 11 prices by up to $350",
+      "tag": "Tech",
+      "text": "Google has raised prices on its Pixel eleven phones. According to The Verge, the entry level Pixel eleven Pro now costs one thousand one hundred ninety nine dollars, up one hundred dollars. The biggest jumps reach three hundred fifty dollars on top storage versions. The Pro X L and Pro Fold models went up too. The Verge places this within a wider run of tech price hikes, as A I demand strains memory and storage supplies. If Pixel elevens are in your hardware budget, recheck the prices before you order.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "text": "That's the brief for today. Thanks for listening, and have a good day."
+    }
+  ]
+}
