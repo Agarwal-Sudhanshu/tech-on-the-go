@@ -1,6 +1,134 @@
 {
   "episodes": [
     {
+      "date": "2027-01-02",
+      "title": "iPhone attack being tested on live websites: update iOS",
+      "description": "Hackers are testing an unfinished iPhone attack on live websites, Anthropic says it sent Claude chat titles to a fraud detection vendor, and Zapier discloses a breach. Also: River AI's large open-weight model, California's device age checks, India's UPI cap delay and higher Pixel 11 prices.",
+      "show_notes_html": "<p>Hackers are testing an unfinished iPhone attack on live websites, Anthropic says it sent Claude chat titles to a fraud detection vendor, and Zapier discloses a breach. Also: River AI&#x27;s large open-weight model, California&#x27;s device age checks, India&#x27;s UPI cap delay and higher Pixel 11 prices.</p><p>Stories covered:</p><ul><li>Hackers test d0wnp0ur iPhone attack on live websites &mdash; Sources: <a href=\"https://thenextweb.com/news/d0wnp0ur-iphone-attack-ios-27-website-visitors\">The Next Web</a>, <a href=\"https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/\">BleepingComputer</a></li><li>Anthropic says it sent Claude chat titles to vendor Sift &mdash; Sources: <a href=\"https://www.techmeme.com/270101/p10#a270101p10\">Techmeme</a>, <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">The Verge</a>, <a href=\"https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html\">The Hacker News</a>, <a href=\"https://www.techmeme.com/261231/p27#a261231p27\">Techmeme</a></li><li>Zapier breach may have exposed API keys and tokens &mdash; Sources: <a href=\"https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html\">The Hacker News</a></li><li>River AI releases 2.66T-parameter open-weight model &mdash; Sources: <a href=\"https://river.ai/river-1-base\">Hacker News</a>, <a href=\"https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million\">The Next Web</a>, <a href=\"https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway\">Vercel Changelog</a></li><li>California now requires device-level age checks &mdash; Sources: <a href=\"https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps\">The Next Web</a>, <a href=\"https://www.techmeme.com/270101/p12#a270101p12\">Techmeme</a></li><li>India delays UPI market share cap to end of 2027 &mdash; Sources: <a href=\"https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/\">Inc42</a></li><li>Google raises Pixel 11 prices by up to $350 &mdash; Sources: <a href=\"https://www.theverge.com/tech/1063999/google-pixel-11-price-hike\">The Verge</a></li></ul>",
+      "stories": [
+        {
+          "headline": "Hackers test d0wnp0ur iPhone attack on live websites",
+          "tag": "Security",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/d0wnp0ur-iphone-attack-ios-27-website-visitors"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic says it sent Claude chat titles to vendor Sift",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/270101/p10#a270101p10"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/261231/p27#a261231p27"
+            }
+          ]
+        },
+        {
+          "headline": "Zapier breach may have exposed API keys and tokens",
+          "tag": "Breach",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+            }
+          ]
+        },
+        {
+          "headline": "River AI releases 2.66T-parameter open-weight model",
+          "tag": "AI",
+          "sources": [
+            {
+              "name": "Hacker News",
+              "url": "https://river.ai/river-1-base"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million"
+            },
+            {
+              "name": "Vercel Changelog",
+              "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway"
+            }
+          ]
+        },
+        {
+          "headline": "California now requires device-level age checks",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/270101/p12#a270101p12"
+            }
+          ]
+        },
+        {
+          "headline": "India delays UPI market share cap to end of 2027",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "Inc42",
+              "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/"
+            }
+          ]
+        },
+        {
+          "headline": "Google raises Pixel 11 prices by up to $350",
+          "tag": "Tech",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "iPhone",
+        "iOS",
+        "cybersecurity",
+        "Safari",
+        "Anthropic",
+        "Claude",
+        "privacy",
+        "Zapier",
+        "data breach",
+        "open-weight AI",
+        "River AI",
+        "age verification",
+        "UPI",
+        "Pixel 11",
+        "tech news"
+      ],
+      "pub_date": "2027-01-02T05:37:48+05:30",
+      "mp3": "episodes/2027-01-02.mp3",
+      "bytes": 3261278,
+      "duration": 264.35,
+      "guid": "04864d9c-b584-5a9d-9ede-8b9b75f159fc"
+    },
+    {
       "date": "2027-01-01",
       "title": "ChatGPT app sent local code to OpenAI despite opt-outs",
       "description": "A security firm found that ChatGPT's desktop app sent uncommitted code to OpenAI with analytics and training turned off. Also: a reported Datadog breach, a GitHub Actions security fix, Grok 5, the Zoho data theft, India's advice on foreign AI models and California's new browser privacy switch.",
